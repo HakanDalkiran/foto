@@ -39819,15 +39819,15 @@
 <Tax>1</Tax>
 <Stock>17</Stock>
 <Miad>2027-03-01</Miad>
-<Price>93.42</Price>
-<Price2>140.12</Price2>
-<Price3>140.12</Price3>
-<Price4>123.71</Price4>
-<Price5>117.01</Price5>
-<Price6>120.05</Price6>
-<Price7>290.07</Price7>
-<Price8>251.93</Price8>
-<Price9>120.05</Price9>
+<Price>66.30</Price>
+<Price2>108.83</Price2>
+<Price3>108.83</Price3>
+<Price4>89.64</Price4>
+<Price5>83.04</Price5>
+<Price6>86.99</Price6>
+<Price7>251.16</Price7>
+<Price8>163.42</Price8>
+<Price9>86.99</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKNZ8</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01102</SaticiStokKodu>
@@ -60782,7 +60782,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>42</Stock>
+<Stock>46</Stock>
 <Miad>2028-05-01</Miad>
 <Price>670.65</Price>
 <Price2>806.14</Price2>
