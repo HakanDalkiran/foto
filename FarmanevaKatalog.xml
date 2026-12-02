@@ -74252,9 +74252,9 @@
 <Tax>1</Tax>
 <Stock>62</Stock>
 <Miad></Miad>
-<Price>124.12</Price>
-<Price2>164.73</Price2>
-<Price3>164.73</Price3>
+<Price>124.10</Price>
+<Price2>164.70</Price2>
+<Price3>164.70</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74281,9 +74281,9 @@
 <Tax>1</Tax>
 <Stock>34</Stock>
 <Miad></Miad>
-<Price>128.86</Price>
-<Price2>170.06</Price2>
-<Price3>170.06</Price3>
+<Price>128.84</Price>
+<Price2>170.03</Price2>
+<Price3>170.03</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76423,7 +76423,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Yağı]]></subCategory>
 <Tax>20</Tax>
-<Stock>81</Stock>
+<Stock>31</Stock>
 <Miad></Miad>
 <Price>150.59</Price>
 <Price2>202.67</Price2>
@@ -77421,7 +77421,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>63</Stock>
 <Miad></Miad>
 <Price>586.46</Price>
 <Price2>684.41</Price2>
@@ -77727,7 +77727,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>89</Stock>
+<Stock>87</Stock>
 <Miad></Miad>
 <Price>188.86</Price>
 <Price2>237.50</Price2>
@@ -77923,7 +77923,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>146</Stock>
+<Stock>144</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -77979,9 +77979,9 @@
 <Tax>10</Tax>
 <Stock>100</Stock>
 <Miad></Miad>
-<Price>1651.02</Price>
-<Price2>1898.52</Price2>
-<Price3>1898.52</Price3>
+<Price>1648.84</Price>
+<Price2>1896.04</Price2>
+<Price3>1896.04</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78205,9 +78205,9 @@
 <Tax>1</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>345.85</Price>
-<Price2>413.96</Price2>
-<Price3>413.96</Price3>
+<Price>345.84</Price>
+<Price2>413.94</Price2>
+<Price3>413.94</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78368,7 +78368,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>249</Stock>
+<Stock>240</Stock>
 <Miad></Miad>
 <Price>229.46</Price>
 <Price2>292.85</Price2>
@@ -79878,7 +79878,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>330</Stock>
+<Stock>305</Stock>
 <Miad></Miad>
 <Price>107.60</Price>
 <Price2>149.61</Price2>
@@ -79905,7 +79905,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
 <Price>253.47</Price>
 <Price2>310.12</Price2>
@@ -80100,7 +80100,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>261</Stock>
+<Stock>259</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>416.26</Price2>
@@ -81819,7 +81819,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>185</Stock>
+<Stock>179</Stock>
 <Miad></Miad>
 <Price>204.55</Price>
 <Price2>259.47</Price2>
