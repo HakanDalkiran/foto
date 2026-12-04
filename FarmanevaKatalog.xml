@@ -3152,7 +3152,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Lens Solüsyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>41</Stock>
+<Stock>40</Stock>
 <Miad>2027-03-01</Miad>
 <Price>454.44</Price>
 <Price2>579.52</Price2>
@@ -10093,7 +10093,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>360.40</Price>
 <Price2>467.79</Price2>
@@ -10793,7 +10793,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>27</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
 <Price>139.39</Price>
 <Price2>205.18</Price2>
@@ -11323,7 +11323,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>165.66</Price>
 <Price2>236.39</Price2>
@@ -12670,7 +12670,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Efervesan Tablet]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-01-01</Miad>
 <Price>314.41</Price>
 <Price2>395.10</Price2>
@@ -12860,7 +12860,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>50</Stock>
+<Stock>51</Stock>
 <Miad>2027-08-01</Miad>
 <Price>1019.92</Price>
 <Price2>1209.14</Price2>
@@ -16355,7 +16355,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2028-02-01</Miad>
 <Price>406.30</Price>
 <Price2>501.13</Price2>
@@ -16868,8 +16868,8 @@
 <Price8>457.20</Price8>
 <Price9>261.83</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8681511091316</HepsiburadaSku>
-<SaticiStokKodu>8681511091316</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000FN5N0E</HepsiburadaSku>
+<SaticiStokKodu>HBCV0000C1HRPA</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/incia-cocuklar-icin-cilekli-dudak-besleyici-6-gr-8877.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8681511091316-1_0ckvj.webp</Image2>
@@ -17830,7 +17830,7 @@
 <category><![CDATA[Göz Pedi & Göz Bandı]]></category>
 <Tax>10</Tax>
 <Stock>2</Stock>
-<Miad>2027-02-01</Miad>
+<Miad>2028-03-01</Miad>
 <Price>288.06</Price>
 <Price2>372.69</Price2>
 <Price3>372.69</Price3>
@@ -21241,7 +21241,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad></Miad>
 <Price>594.06</Price>
 <Price2>730.67</Price2>
@@ -24866,7 +24866,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>12</Stock>
 <Miad>2028-01-01</Miad>
 <Price>560.06</Price>
 <Price2>678.54</Price2>
@@ -32148,7 +32148,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>7</Stock>
 <Miad>2028-02-01</Miad>
 <Price>403.66</Price>
 <Price2>498.08</Price2>
@@ -32337,7 +32337,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>80</Stock>
+<Stock>77</Stock>
 <Miad>2027-01-01</Miad>
 <Price>411.31</Price>
 <Price2>506.91</Price2>
@@ -33069,15 +33069,15 @@
 <Tax>1</Tax>
 <Stock>4</Stock>
 <Miad>2028-04-01</Miad>
-<Price>552.49</Price>
-<Price2>669.81</Price2>
-<Price3>669.81</Price3>
-<Price4>700.44</Price4>
-<Price5>691.99</Price5>
-<Price6>679.74</Price6>
-<Price7>954.28</Price7>
-<Price8>903.00</Price8>
-<Price9>679.74</Price9>
+<Price>560.04</Price>
+<Price2>678.52</Price2>
+<Price3>678.52</Price3>
+<Price4>709.93</Price4>
+<Price5>701.45</Price5>
+<Price6>688.95</Price6>
+<Price7>965.12</Price7>
+<Price8>913.53</Price8>
+<Price9>688.95</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKX6T</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00917</SaticiStokKodu>
@@ -33376,7 +33376,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>82</Stock>
+<Stock>80</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1317.41</Price>
 <Price2>1552.39</Price2>
@@ -38692,7 +38692,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad>2028-10-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -42669,7 +42669,7 @@
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2028-12-01</Miad>
+<Miad>2027-10-01</Miad>
 <Price>296.64</Price>
 <Price2>374.60</Price2>
 <Price3>374.60</Price3>
@@ -50560,7 +50560,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>10</Tax>
-<Stock>126</Stock>
+<Stock>130</Stock>
 <Miad>2029-04-01</Miad>
 <Price>977.42</Price>
 <Price2>1179.15</Price2>
@@ -51368,7 +51368,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-04-01</Miad>
 <Price>301.66</Price>
 <Price2>380.39</Price2>
@@ -53991,7 +53991,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>18</Stock>
 <Miad>2028-04-01</Miad>
 <Price>548.16</Price>
 <Price2>690.88</Price2>
@@ -56093,7 +56093,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>73</Stock>
+<Stock>72</Stock>
 <Miad></Miad>
 <Price>907.80</Price>
 <Price2>1118.21</Price2>
@@ -57709,7 +57709,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>53</Stock>
+<Stock>55</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -60867,7 +60867,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>32</Stock>
 <Miad>2028-04-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
@@ -64787,7 +64787,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2029-04-01</Miad>
 <Price>424.91</Price>
 <Price2>522.60</Price2>
@@ -65686,7 +65686,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>44</Stock>
+<Stock>46</Stock>
 <Miad>2030-12-01</Miad>
 <Price>97.33</Price>
 <Price2>149.56</Price2>
@@ -65772,7 +65772,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Pişik Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>40</Stock>
+<Stock>41</Stock>
 <Miad>2029-06-01</Miad>
 <Price>178.41</Price>
 <Price2>251.54</Price2>
@@ -66672,7 +66672,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>40</Stock>
 <Miad>2029-10-01</Miad>
 <Price>292.40</Price>
 <Price2>386.99</Price2>
@@ -67578,16 +67578,16 @@
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2029-02-01</Miad>
-<Price>462.31</Price>
-<Price2>565.75</Price2>
-<Price3>565.75</Price3>
-<Price4>587.15</Price4>
-<Price5>579.04</Price5>
-<Price6>569.80</Price6>
-<Price7>824.90</Price7>
-<Price8>777.26</Price8>
-<Price9>569.80</Price9>
+<Miad>2028-06-01</Miad>
+<Price>466.56</Price>
+<Price2>570.66</Price2>
+<Price3>570.66</Price3>
+<Price4>592.49</Price4>
+<Price5>584.37</Price5>
+<Price6>574.98</Price6>
+<Price7>831.00</Price7>
+<Price8>783.19</Price8>
+<Price9>574.98</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>33984017108</HepsiburadaSku>
 <SaticiStokKodu>33984017108</SaticiStokKodu>
@@ -67635,7 +67635,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>37</Stock>
+<Stock>36</Stock>
 <Miad>2028-06-01</Miad>
 <Price>258.40</Price>
 <Price2>330.48</Price2>
@@ -67832,7 +67832,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>165</Stock>
+<Stock>164</Stock>
 <Miad>2028-07-01</Miad>
 <Price>356.06</Price>
 <Price2>443.16</Price2>
@@ -69584,7 +69584,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>40</Stock>
+<Stock>42</Stock>
 <Miad>2029-09-01</Miad>
 <Price>378.25</Price>
 <Price2>468.76</Price2>
@@ -69613,7 +69613,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>67</Stock>
+<Stock>69</Stock>
 <Miad>2029-08-01</Miad>
 <Price>498.01</Price>
 <Price2>606.95</Price2>
@@ -71913,7 +71913,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-05-01</Miad>
 <Price>609.45</Price>
 <Price2>735.53</Price2>
@@ -80161,7 +80161,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -81817,7 +81817,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>13</Stock>
 <Miad>2029-07-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -84864,7 +84864,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2029-10-01</Miad>
 <Price>145.27</Price>
 <Price2>205.64</Price2>
@@ -85508,7 +85508,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>26</Stock>
+<Stock>28</Stock>
 <Miad>2029-10-01</Miad>
 <Price>514.25</Price>
 <Price2>625.68</Price2>
@@ -85536,7 +85536,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>13</Stock>
 <Miad>2028-10-01</Miad>
 <Price>501.41</Price>
 <Price2>610.87</Price2>
@@ -85995,6 +85995,34 @@
 <Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8683229901604_4ddcf4a3ae.webp</Image2>
 <Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8683229901604_03a8858a5b.jpg</Image3>
 <Description><![CDATA[<section><p><strong>VeNatura Kreatin Monohidrat 150 gr</strong>, kreatin monohidrat içeren toz formunda bir takviye edici gıdadır. 150 gramlık kutusu, ölçekle hazırlanarak suyla tüketilecek şekilde sunulur ve günlük rutine kolayca eklenebilir.</p><h2>VeNatura Kreatin Monohidrat 150 gr Özellikleri</h2><ul><li>150 gram toz formunda takviye edici gıda</li><li>Etken bileşen kreatin monohidrattır</li><li>3 ölçekte 3 g kreatin monohidrat bulunur</li><li>3 ölçek 2,64 g kreatin sağlar</li><li>Ölçekle porsiyonlanır</li><li>Suyla karıştırılarak tüketilir</li><li>11 yaş ve üzeri bireylerin kullanımına yöneliktir</li><li>Üretim Türkiye'de yapılır</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 3 kez 1 gram (1 ölçek) ürünün bir bardak su (200 ml) ile karıştırılarak tüketilmesi önerilir.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük kullanım miktarını aşmayınız. Takviye edici gıdalar normal beslenmenin yerine geçemez. Hamilelik ve emzirme döneminde ya da hastalık ve ilaç kullanımı durumunda doktorunuza danışınız. İlaç değildir. Çocukların ulaşamayacağı yerde, 25 °C altında, serin ve kuru ortamda saklayınız. Kullanmadan önce ambalaj üzerindeki açıklamaları okuyunuz, son tüketim tarihini kontrol ediniz ve ürünü orijinal ambalajında muhafaza ediniz.</p><p>Günlük beslenmesinde kreatin desteğine yer vermek isteyenler ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02348]]></Product_code>
+<Barcode>8683229902274</Barcode>
+<Name><![CDATA[VeNatura Çinko Asetat 30 Pastil]]></Name>
+<Brand><![CDATA[VeNatura]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Çinko]]></subCategory>
+<Tax>1</Tax>
+<Stock>8</Stock>
+<Miad>2029-11-01</Miad>
+<Price>279.56</Price>
+<Price2>354.89</Price2>
+<Price3>354.89</Price3>
+<Price4>357.56</Price4>
+<Price5>350.15</Price5>
+<Price6>346.99</Price6>
+<Price7>562.70</Price7>
+<Price8>522.45</Price8>
+<Price9>346.99</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8683229902274</HepsiburadaSku>
+<SaticiStokKodu>8683229902274</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://static.ticimax.cloud/79673/uploads/urunresimleri/buyuk/cinko-asetat-pastil-1-47d0.jpg</Image1>
+<Image2>https://static.ticimax.cloud/79673/uploads/urunresimleri/buyuk/cinko-asetat-pastil-2-adet-81d4ad.jpg</Image2>
+<Description><![CDATA[<section><p><strong>VeNatura Çinko Asetat 30 Pastil</strong>, çinko asetat içeren, çilek aromalı pastil formunda bir takviye edici gıdadır. Kutuda 30 pastil bulunur; her pastil 15 mg çinko sağlar.</p><h2>VeNatura Çinko Asetat 30 Pastil Özellikleri</h2><ul><li>30 pastillik kutu</li><li>1 pastilde 15 mg çinko bulunur</li><li>15 mg çinko, beslenme referans değerinin %150'sidir</li><li>Çinko kaynağı çinko asetat dihidrattır</li><li>Çilek ve mentol aroması içerir</li><li>Tatlandırıcı olarak sorbitol, mannitol ve stevia kullanılır</li><li>Pastil formu sayesinde susuz tüketilebilir</li><li>11 yaş ve üzeri bireyler içindir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 pastil alınması önerilir. Pastili ağızda yavaşça eriterek tüketebilirsiniz.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük miktarı aşmayınız. Takviye edici gıdalar normal beslenmenin yerine geçemez. Aşırı tüketimi laksatif etki gösterebilir. Hamilelik ve emzirme döneminde ya da hastalık ve ilaç kullanımı durumunda doktorunuza danışınız. İlaç değildir. Çocukların ulaşamayacağı yerde, 25 °C altında saklayınız. Kullanmadan önce ambalaj üzerindeki açıklamaları okuyunuz, son tüketim tarihini kontrol ediniz ve ürünü orijinal ambalajında muhafaza ediniz.</p><p>Beslenmesine pastil formunda çinko eklemek isteyenler ürününü Farmaneva'da bulabilir.</p></section><p>Takviye edici gıdadır. İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız; çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI100-071603150003]]></Product_code>
@@ -101251,6 +101279,33 @@
 <Description><![CDATA[<section><p><strong>Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50 50 ml</strong>, güneşe karşı hassas ciltler için geliştirilmiş, çok yönlü koruyucu güneş kremidir. Yüz ve vücudun güneşe açık bölgelerinde kullanılmaya uygundur.</p><h2>Sebamed Sun Care SPF50 Özellikleri</h2><ul><li>50 ml tüp ambalajdadır.</li><li>SPF50 çok yüksek koruma faktörüne sahiptir.</li><li>UVA ve UVB filtreleri içerir.</li><li>E vitamini içerir.</li><li>Hassas ciltler için pH 5,5 değerine sahiptir.</li><li>Güneşe karşı hassas ciltler için tasarlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Güneşe çıkmadan 15-20 dakika önce güneşe açık bölgelere bolca uygulayın; yüzme, terleme ve havlu ile kurulanma sonrası tekrarlayın.</p><h2>Uyarılar</h2><p>İlk kullanımdan önce küçük bir bölgede deneme yapmanız önerilir. Ürünü kullanmadan önce ambalaj üzerindeki kullanım talimatını okuyun. Hassasiyet veya tahriş görülürse kullanımı bırakın. Yalnızca haricen kullanım içindir. Ambalajı hasarlı ürünü kullanmayın. Kullanım sırasında ürünün temiz kalmasına özen gösterin. Ürünü orijinal ambalajında saklayın. Yalnızca haricen kullanılır. Göz ile temasından kaçının. Bebekleri ve küçük çocukları doğrudan güneş ışığına maruz bırakmayın. Güneşte aşırı uzun süre kalmaktan kaçının. Tahriş olursa kullanımı bırakın.</p><p>Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50 50 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[YI30-6975675760181]]></Product_code>
+<Barcode>YI-6975675760181</Barcode>
+<Name><![CDATA[Voltaheat Isı Bandı 2’li 30 Adet]]></Name>
+<Brand><![CDATA[VoltaHeat]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<Tax>20</Tax>
+<Stock>8</Stock>
+<Miad>2029-04-01</Miad>
+<Price>4050.00</Price>
+<Price2>5033.34</Price2>
+<Price3>5033.34</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://itriyatcim.com/Resim/Minik/1500x1500_thumb_st09080.jpg</Image1>
+<Image2>https://www.narecza.com/voltaheat-isi-bandi-2-li-88987-42-O.jpg</Image2>
+<Description><![CDATA[<section><p><strong>VoltaHeat Isıtıcı Bant 2'li</strong>, ısıtıcı etki sağlayan, tek kullanımlık bantlardan oluşan bir pakettir. Kutuda 2 adet bant bulunur. Ambalaj bilgisine göre bant 8 saate varan süreyle ısı verir. Evde, işte ya da seyahatte yanınızda bulundurabileceğiniz pratik bir formata sahiptir; her bant ayrı olarak kullanılır.</p><h2>VoltaHeat Isıtıcı Bant 2'li Özellikleri</h2><ul><li>Isıtıcı etkili bant formunda üründür.</li><li>Kutu içeriği 2 adet banttır.</li><li>Ambalaj bilgisine göre ısı süresi 8 saate kadardır.</li><li>Haleon ürünü olan VoltaHeat markasını taşır.</li><li>Tek kullanımlık bant yapısı sayesinde kullanım sonrası temizlik gerektirmez.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Kullanmadan önce kutu içindeki kullanma talimatını okuyun.</li><li>Uygulanacak cilt bölgesinin temiz, kuru ve sağlam olduğundan emin olun.</li><li>Bandı kullanacağınız anda poşetinden çıkarın ve talimatta gösterilen biçimde yerleştirin.</li><li>Süre dolduğunda ya da rahatsızlık hissettiğinizde bandı çıkarın.</li></ul><h2>Uyarılar</h2><ul><li>Yalnız haricen kullanılır.</li><li>Tahriş olmuş, yaralı ya da hasarlı cilt üzerine uygulamayın.</li><li>Isıtıcı ürünler ciltte kızarıklık, tahriş veya yanığa yol açabilir; kullanım sırasında cildinizi kontrol edin.</li><li>Başka bir ısı kaynağı ile birlikte kullanmayın.</li><li>Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın.</li><li>Sağlık durumunuzla ilgili bir sorunuz varsa kullanmadan önce hekiminize veya eczacınıza danışın.</li></ul><p>VoltaHeat Isıtıcı Bant 2'li, iki adetlik kutusuyla ihtiyaç anında kullanıma hazırdır. Ürünü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[YI10-850081345060]]></Product_code>
 <Barcode>YI-850081345060</Barcode>
 <Name><![CDATA[Ocean Extramag 90 Tablet 10 Adet]]></Name>
@@ -101402,8 +101457,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.narecza.com/brofar-hamambocegi-ve-karinca-yemi-6-li-87813-41-O.jpg</Image1>
-<Image2>https://itriyatcim.com/Resim/Minik/1000x1000_thumb_st08682.jpg</Image2>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999944_3a5cbcdaf0.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999944_43ea35f5a0.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Brofar Hamamböceği ve Karınca Yemi 6'lı</strong>, ev ve benzeri kapalı alanlarda hamam böceği ve karıncalara karşı kullanılmak üzere hazırlanmış yem istasyonu paketidir. Her kutuda 6 adet istasyon bulunur ve istasyonlar farklı noktalara ayrı ayrı yerleştirilebilir.</p><h2>Brofar Yem Özellikleri</h2><ul><li>Kutu içinde 6 adet yem istasyonu bulunur.</li><li>Kapalı istasyon formundadır; yem, istasyonun içinde yer alır.</li><li>Hamam böceği ve karınca için hazırlanmıştır.</li><li>Küçük yapısı sayesinde dar köşelere yerleştirilebilir.</li><li>Sprey veya sıvı uygulaması gerektirmeyen kullanıma hazır bir formdur.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>İstasyonları mutfak, banyo, süpürgelik kenarı ve dolap arkası gibi haşere geçiş noktalarına yerleştirin.</li><li>Yerleştirme sayısı ve değiştirme süresi için ambalaj üzerindeki talimatı esas alın.</li><li>İstasyonların içini açmayın ve yeme elle dokunmayın; uygulamadan sonra ellerinizi yıkayın.</li></ul><h2>Uyarılar</h2><ul><li>Biyosidal ürünleri güvenli şekilde kullanın; kullanmadan önce etiketi ve ürün bilgilerini okuyun.</li><li>Çocukların ve evcil hayvanların ulaşamayacağı yerlerde bulundurun.</li><li>Gıda maddeleri ve mutfak gereçleriyle temas ettirmeyin.</li><li>Boş ambalajı etikette belirtilen şekilde uzaklaştırın.</li></ul><p>Evinizin farklı noktalarında kullanabileceğiniz altılı Brofar yem istasyonu paketini Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -101429,8 +101484,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://itriyatcim.com/Resim/Minik/1000x1000_thumb_st08684.jpg</Image1>
-<Image2>https://go-upc.s3.amazonaws.com/images/478293062.jpeg</Image2>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999951_97767c6282.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999951_e9c0435231.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Brofar Hamam Böceği ve Karınca Jeli 5 gr</strong>, hamam böceği ve karıncalara karşı noktasal uygulama için şırınga biçimli tüpte sunulan 5 gramlık jel yemdir. İnce uçlu tasarımı jelin çatlak ve köşe gibi dar alanlara küçük noktalar halinde bırakılmasını sağlar.</p><h2>Brofar Jel Özellikleri</h2><ul><li>Net miktarı 5 gramdır.</li><li>Şırınga biçimli uygulama tüpünde sunulur.</li><li>Hamam böceği ve karınca için hazırlanmış jel formundadır.</li><li>İnce ucu sayesinde dar aralıklara noktasal uygulanabilir.</li><li>Askılı karton ambalaj içinde satılır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Uygulamadan önce ambalaj üzerindeki talimatı okuyun ve belirtilen miktarı esas alın.</li><li>Jeli çatlak, süpürgelik kenarı ve dolap arkası gibi haşere geçiş noktalarına küçük noktalar halinde uygulayın.</li><li>Uygulama sonrasında tüpün kapağını kapatın ve ellerinizi yıkayın.</li></ul><h2>Uyarılar</h2><ul><li>Biyosidal ürünleri güvenli şekilde kullanın; kullanmadan önce etiketi ve ürün bilgilerini okuyun.</li><li>Çocukların ve evcil hayvanların ulaşamayacağı yerlerde bulundurun.</li><li>Gıda maddeleri ve mutfak gereçleriyle temas ettirmeyin.</li><li>Boş ambalajı etikette belirtilen şekilde uzaklaştırın.</li></ul><p>Dar alanlarda noktasal uygulamaya uygun 5 gramlık Brofar jeli Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -101566,5 +101621,34 @@
 <Image1>https://www.erkentmed.com/UserFiles/Fotograflar/org/94170-damla-alci-alti-pamugu-10cmx150cm-11250-damla-alci-alti-pamugu-10cmx150cm-5906-jpg-damla-alci-alti-pamugu-10cmx150cm-5906.jpg</Image1>
 <Image2>https://cdn.myikas.com/images/9c3f2e0b-367c-49e4-b91d-46a33e41dbc0/470842ea-547c-4256-a566-3d972aa4c973/image_1080.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10 cm x 150 cm</strong>, alçı veya atel uygulamalarında alçının altına sarılmak üzere hazırlanmış sentetik pamuk rulodur. Rulonun genişliği 10 cm, uzunluk bilgisi 150 cm olarak belirtilir. Tekli şeffaf ambalaj içindedir.</p><h2>Damla Sağlık Alçı Altı Pamuğu Özellikleri</h2><ul><li>Sentetik elyaftan üretilmiş rulo formundadır.</li><li>Ölçüsü 10 cm x 150 cm olarak belirtilir.</li><li>Alçı ve atel altında dolgu katmanı olarak kullanılmak üzere hazırlanmıştır.</li><li>Beyaz renklidir ve rulo halinde sarılıdır.</li><li>Tek rulo halinde ambalajlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Ürün alçı veya atel uygulamasını yapan sağlık personeli tarafından kullanılmalıdır.</li><li>Ruloyu ambalajından çıkarıp uygulanacak bölgeye katlar halinde ve kırışıksız sarın.</li><li>Gerekli kat sayısını uygulama bölgesine göre belirleyin ve ardından alçı ya da atel uygulamasına geçin.</li></ul><h2>Uyarılar</h2><ul><li>Ambalajı açılmış veya hasar görmüş ruloyu kullanmadan önce kontrol edin.</li><li>Kuru, temiz ve doğrudan güneş almayan bir yerde saklayın.</li><li>Son kullanma tarihini ve ambalaj üzerindeki bilgileri kullanımdan önce okuyun.</li></ul><p>Alçı uygulaması hazırlığınız için 10 cm genişliğindeki Damla Sağlık sentetik pamuk rulosunu Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI100-8699721224066]]></Product_code>
+<Barcode>YI-8699721224066</Barcode>
+<Name><![CDATA[Cansın Nasır Bandı 6’lı 100 Adet]]></Name>
+<Brand><![CDATA[Cansın]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[El & Ayak Bakımı]]></category>
+<subCategory><![CDATA[Ayak Bakımı]]></subCategory>
+<Tax>10</Tax>
+<Stock>2</Stock>
+<Miad>2030-12-01</Miad>
+<Price>7005.60</Price>
+<Price2>8486.07</Price2>
+<Price3>8486.07</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699721224066_6e83320b71.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699721224066_52f9677004.webp</Image2>
+<Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699721224066_cb415d8cac.jpg</Image3>
+<Description><![CDATA[<section><p><strong>Cansın Plast Salisilik Asitli Nasır Bandı 6'lı</strong>, ayakta nasır bölgesine uygulanmak üzere hazırlanmış, ortasında salisilik asit içeren yeşil ped bulunan yapışkanlı bir banttır. Kutuda 6 adet bant yer alır. Pedin çevresindeki koruyucu halka ve elastik kumaş taşıyıcı sayesinde bant uygulanan noktaya yerleştirilir.</p><h2>Cansın Plast Salisilik Asitli Nasır Bandı 6'lı Özellikleri</h2><ul><li>Ortasında salisilik asit içeren yeşil ped bulunur.</li><li>Pedin çevresinde koruyucu halka yer alır.</li><li>Elastik kumaş taşıyıcılı ve kendinden yapışkanlıdır.</li><li>Kutuda 6 adet bant vardır.</li><li>Ambalajda CE işareti ve tıbbi cihaz (MD) ibaresi bulunur.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Uygulama bölgesini ılık suda bekletin ve iyice kurulayın.</li><li>Yeşil pedi nasırın üzerine ortalayarak bandı yapıştırın.</li><li>Pedin sağlam cilde temas etmemesine dikkat edin.</li><li>Bandı her gün yenileyin; kesintisiz kullanım 14 günü geçmemelidir.</li></ul><h2>Uyarılar</h2><ul><li>Yalnız haricen kullanılır.</li><li>Yetişkinler içindir; çocuklarda kullanmayın.</li><li>Açık, tahriş olmuş veya enfekte yaralara uygulamayın.</li><li>Salisilik asite duyarlılığınız varsa kullanmayın.</li><li>Diyabet veya dolaşım sorununuz varsa, gebelik ya da emzirme döneminde kullanmadan önce hekiminize danışın.</li><li>Tahriş oluşursa kullanımı bırakın.</li><li>Çocukların erişemeyeceği yerde saklayın ve kutudaki talimata uyun.</li></ul><p>Cansın Plast Salisilik Asitli Nasır Bandı 6'lı, altı adetlik kutusuyla evde ayak bakım dolabında bulundurulabilir. Ürünü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 </Products>
