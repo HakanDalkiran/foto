@@ -34174,8 +34174,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2028-07-01</Miad>
+<Stock>1</Stock>
+<Miad>2027-10-01</Miad>
 <Price>288.06</Price>
 <Price2>364.70</Price2>
 <Price3>364.70</Price3>
@@ -38800,7 +38800,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>8</Stock>
 <Miad>2027-07-01</Miad>
 <Price>488.66</Price>
 <Price2>596.16</Price2>
@@ -44836,7 +44836,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>20</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>1181.41</Price>
 <Price2>1443.32</Price2>
@@ -71192,7 +71192,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>93</Stock>
+<Stock>92</Stock>
 <Miad>2031-04-01</Miad>
 <Price>101.92</Price>
 <Price2>154.93</Price2>
@@ -85644,7 +85644,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>32</Stock>
 <Miad>2027-01-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
