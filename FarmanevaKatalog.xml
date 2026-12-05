@@ -3152,7 +3152,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Lens Solüsyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>28</Stock>
+<Stock>27</Stock>
 <Miad>2027-03-01</Miad>
 <Price>454.44</Price>
 <Price2>579.52</Price2>
@@ -9327,7 +9327,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>170</Stock>
+<Stock>171</Stock>
 <Miad></Miad>
 <Price>161.41</Price>
 <Price2>231.34</Price2>
@@ -10872,7 +10872,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>68</Stock>
+<Stock>67</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -22127,7 +22127,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>43</Stock>
+<Stock>44</Stock>
 <Miad></Miad>
 <Price>44.11</Price>
 <Price2>91.97</Price2>
@@ -22220,7 +22220,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>35</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>38.92</Price>
 <Price2>85.80</Price2>
@@ -31460,7 +31460,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>97</Stock>
+<Stock>95</Stock>
 <Miad>2028-12-01</Miad>
 <Price>291.46</Price>
 <Price2>368.62</Price2>
@@ -31684,7 +31684,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad>2029-03-01</Miad>
 <Price>891.57</Price>
 <Price2>1061.05</Price2>
@@ -32877,7 +32877,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>105</Stock>
+<Stock>104</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -43654,7 +43654,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>100</Stock>
+<Stock>99</Stock>
 <Miad>2027-07-01</Miad>
 <Price>279.56</Price>
 <Price2>354.89</Price2>
@@ -51436,7 +51436,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>37</Stock>
+<Stock>36</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -53483,15 +53483,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54229,7 +54229,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>44</Stock>
+<Stock>45</Stock>
 <Miad>2029-10-01</Miad>
 <Price>247.26</Price>
 <Price2>333.35</Price2>
@@ -57622,7 +57622,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>54</Stock>
+<Stock>53</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -66967,7 +66967,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>26</Stock>
+<Stock>24</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -71082,7 +71082,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
 <Price>764.06</Price>
 <Price2>947.42</Price2>
@@ -71714,7 +71714,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>36</Stock>
+<Stock>34</Stock>
 <Miad>2029-09-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -81868,7 +81868,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>63</Stock>
+<Stock>67</Stock>
 <Miad></Miad>
 <Price>38.16</Price>
 <Price2>84.90</Price2>
@@ -85941,6 +85941,33 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-d-zinc-15-15-efervesan-tablet-ikili-kofre-57441.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Nutraxin Vitamin C D Zinc 15+15 Efervesan Tablet - &#304;kili Kofre</strong>, C vitamini, D vitamini ve &#231;inko i&#231;eren efervesan takviye edici g&#305;dad&#305;r. &#304;kili kofre olarak sunulur ve suda &#231;&#246;z&#252;nerek t&#252;ketilen tablet formundad&#305;r.</p><h2>Nutraxin Vitamin C D Zinc Efervesan Tablet &#214;zellikleri</h2><ul><li>C vitamini, D vitamini ve &#231;inko bir arada bulunur.</li><li>Efervesan formdad&#305;r; suda &#231;&#246;z&#252;nerek i&#231;ilir.</li><li>&#304;kili kofre paketi, iki kutuyla uzun s&#252;reli kullan&#305;m sunar.</li><li>Yeti&#351;kinlere y&#246;nelik takviye edici g&#305;dad&#305;r.</li><li>Pratik efervesan tablet formu su ile h&#305;zla haz&#305;rlan&#305;r.</li><li>Nutraxin Vitamin C D Zinc serisinin ikili avantaj paketidir.</li><li>Kutular kofre i&#231;inde bir arada sunulur.</li><li>Tek kutu se&#231;ene&#287;ine g&#246;re daha ekonomik bir paket sunar.</li><li>Efervesan tabletler nemden korunmas&#305; i&#231;in kullan&#305;m sonras&#305; ambalaj&#305; kapal&#305; tutulmal&#305;d&#305;r.</li><li>Aile bireyleri ve d&#252;zenli kullan&#305;c&#305;lar i&#231;in stok yapmaya uygun bir paketleme sa&#287;lar.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Ambalaj&#305;ndaki &#246;neriye uygun olarak g&#252;nde 1 efervesan tableti bir bardak suda tamamen &#231;&#246;z&#252;lene kadar bekleyip t&#252;ketin. Kullan&#305;m sonras&#305; ambalaj&#305; s&#305;k&#305;ca kapat&#305;n.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dad&#305;r; dengeli ve &#231;e&#351;itli beslenmenin yerine ge&#231;mez. &#214;nerilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>Nutraxin Vitamin C D Zinc 15+15 Efervesan Tablet - &#304;kili Kofre Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02213]]></Product_code>
+<Barcode>8699680150161</Barcode>
+<Name><![CDATA[Wellcare Provim Shape 30 Kapsül]]></Name>
+<Brand><![CDATA[Wellcare]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Genel Takviye Edici Gıda]]></category>
+<Tax>1</Tax>
+<Stock>220</Stock>
+<Miad>2027-04-01</Miad>
+<Price>530.31</Price>
+<Price2>644.21</Price2>
+<Price3>644.21</Price3>
+<Price4>672.58</Price4>
+<Price5>664.21</Price5>
+<Price6>652.70</Price6>
+<Price7>922.46</Price7>
+<Price8>872.07</Price8>
+<Price9>652.70</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699680150161</HepsiburadaSku>
+<SaticiStokKodu>8699680150161</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699680150161-0_3d28p.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8699680150161-1_zlpia.jpg</Image2>
+<Description><![CDATA[<section><p><strong>Wellcare Provim Shape 30 Kaps&#252;l</strong>, Wellcare markal&#305;, probiyotik mikroorganizma i&#231;eren takviye edici g&#305;dad&#305;r. Her kaps&#252;lde 10 milyar CFU patentli Bifidobacterium animalis subsp. lactis B420 su&#351;u bulunur. Kutuda 30 kaps&#252;l yer al&#305;r ve yeti&#351;kinlere y&#246;neliktir.</p><h2>Wellcare Provim Shape &#214;zellikleri</h2><ul><li>Kutuda 30 kaps&#252;l bulunur; g&#252;nl&#252;k 1 kaps&#252;l kullan&#305;m&#305;na g&#246;re 30 g&#252;nl&#252;k pakettir.</li><li>Her kaps&#252;lde 10 x 10<sup>9</sup> CFU Bifidobacterium animalis subsp. lactis B420 yer al&#305;r.</li><li>Probiyotik su&#351;, patentli B420 formundad&#305;r.</li><li>Kutu &#252;zerinde gluten i&#231;ermez ibaresi bulunur.</li><li>Takviye edici g&#305;da stat&#252;s&#252;ndedir; ila&#231; de&#287;ildir.</li><li>Wellcare, &#304;lko &#304;la&#231; b&#252;nyesindeki t&#252;ketici sa&#287;l&#305;&#287;&#305; markas&#305;d&#305;r.</li><li>Kompakt kutu yap&#305;s&#305; sayesinde &#231;antada veya masada kolayca ta&#351;&#305;n&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>&#220;retici bilgisine g&#246;re yeti&#351;kinler g&#252;nde 1 kaps&#252;l&#252;, tercih ettikleri bir &#246;&#287;&#252;nden yakla&#351;&#305;k yar&#305;m saat &#246;nce al&#305;r. Kaps&#252;l&#252; yeterli miktarda su ile yutun.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dalar dengeli ve &#231;e&#351;itli beslenmenin yerini tutmaz; t&#305;bbi tedavi amac&#305;yla kullan&#305;lmaz. &#214;nerilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n. Hamilelik, emzirme, kronik rahats&#305;zl&#305;k veya d&#252;zenli ila&#231; kullan&#305;m&#305; durumunda kullanmadan &#246;nce hekiminize veya eczac&#305;n&#305;za dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305;, serin ve kuru yerde saklay&#305;n.</p><p>Wellcare Provim Shape 30 Kaps&#252;l Farmaneva'da bulabilirsiniz.</p></section><p>Takviye edici g&#305;dad&#305;r. &#304;la&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Normal beslenmenin yerine ge&#231;mez. &#214;nerilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n&#305;z; &#231;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde saklay&#305;n&#305;z.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02230]]></Product_code>
