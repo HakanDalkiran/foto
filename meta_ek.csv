@@ -399,6 +399,7 @@ FRMNV00444,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00445,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00449,Kişisel Bakım > Saç Bakımı > Kepek Önleyici Şampuan,2441,Kişisel Bakım,G-C
 FRMNV00450,Medikal Ürünler > Cilt & Yara Problem Ürünleri,508,Medikal Ürünler,G-C
+FRMNV00451,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-B
 FRMNV00452,Anne & Bebek > Anne Bakımı > Çatlak Bakım Ürünleri,2592,Anne & Bebek,G-A
 FRMNV00453,Kişisel Bakım > Kadın Hijyen Ürünleri > Genital Bölge Temizliği,485,Kişisel Bakım,G-C
 FRMNV00454,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
@@ -1123,6 +1124,7 @@ FRMNV01221,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
 FRMNV01222,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01223,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
 FRMNV01224,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV01225,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01226,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01227,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV01228,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-A
@@ -2461,6 +2463,7 @@ CC21-6934439737722,Medikal Ürünler > Cinsel Sağlık Ürünleri,491,Medikal Ü
 CC21-8680512627012,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye,G-D
 CC21-8697595871003,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 CC21-4015672114227,Medikal Ürünler > Ateş Ölçer,501,Medikal Ürünler,G-C
+CC21-8680512634140,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-C
 FRMNV02230,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
 CC21-8699177824261,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-D
 FRMNV02225,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
@@ -2473,7 +2476,6 @@ FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
-CC21-8680512634140,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-C
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 CC21-8681291340536,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 CC21-8680176001432,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
