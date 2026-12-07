@@ -2280,7 +2280,6 @@ FRMNV02182,Kişisel Bakım > Saç Bakımı > Saç Serumu,486,Kişisel Bakım,G-D
 CC21-5011546487663,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-C
 CC21-2000100030004,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-C
 FRMNV02183,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-C
-FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02185,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02186,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02187,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
@@ -2459,6 +2458,7 @@ CC21-8680512627012,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye
 CC21-8697595871003,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 CC21-4015672114227,Medikal Ürünler > Ateş Ölçer,501,Medikal Ürünler,G-C
 CC21-8680512634140,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-C
+FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02230,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
 CC21-8699177824261,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-D
 FRMNV02225,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
