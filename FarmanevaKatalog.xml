@@ -3152,7 +3152,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Lens Solüsyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad>2027-03-01</Miad>
 <Price>454.44</Price>
 <Price2>579.52</Price2>
@@ -12342,7 +12342,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad>2027-11-01</Miad>
 <Price>679.15</Price>
 <Price2>815.95</Price2>
@@ -16384,7 +16384,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2028-02-01</Miad>
 <Price>406.30</Price>
 <Price2>501.13</Price2>
@@ -20994,7 +20994,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>253</Stock>
+<Stock>247</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -21864,7 +21864,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Stetoskop]]></category>
 <Tax>10</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>121.55</Price>
 <Price2>177.89</Price2>
@@ -24885,36 +24885,6 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/nbt-life-duosvit-vmo-30-duokapsul-9363.webp</Image1>
 <Description><![CDATA[<section><p><strong>NBT Life Duosvit Vmo 30 Duokapsül</strong>, vitamin, mineral ve omega yağ asitlerini duo kapsül formunda bir arada sunan bir takviye edici gıdadır. Normal beslenmeye ek olarak kullanılmak üzere hazırlanmıştır; bileşenlerin porsiyon başına miktarları ambalaj etiketinde yer alır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Vitaminler, mineraller ve omega yağ asitleri tek üründe</li><li>Duo kapsül formundadır</li><li>Kutuda 30 duo kapsül bulunur</li><li>Bileşen miktarları ambalaj etiketinde yer alır</li><li>Nbt Life markasıdır</li><li>Bileşen miktarları ve tam içerik listesi ambalaj etiketinde yer alır</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>NBT Life Duosvit Vmo 30 Duokapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00684]]></Product_code>
-<Barcode>8680645530968</Barcode>
-<Name><![CDATA[NBT Life Endofer 30 Kapsül]]></Name>
-<Brand><![CDATA[Nbt Life]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Mineraller]]></category>
-<subCategory><![CDATA[Demir]]></subCategory>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2028-01-01</Miad>
-<Price>560.06</Price>
-<Price2>678.54</Price2>
-<Price3>678.54</Price3>
-<Price4>709.96</Price4>
-<Price5>701.47</Price5>
-<Price6>688.97</Price6>
-<Price7>965.14</Price7>
-<Price8>913.56</Price8>
-<Price9>688.97</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQL10L</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00684</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8680645530968-0_jyq48.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8680645530968-1_i5dgc.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8680645530968-2_mdzip.webp</Image3>
-<Image4>https://www.farmaneva.com/uploads/urunler/8680645530968-3_rzb97.webp</Image4>
-<Description><![CDATA[<section><p><strong>NBT Life Endofer 30 Kapsül</strong>, demir ve C vitamini içeren, kapsül formunda bir takviye edici gıdadır. Her kapsülde ferrik pirofosfat formunda 17 mg demir ve 100 mg C vitamini bulunur; NBT İlaç tarafından üretilen ürün günde tek kapsül kullanım için hazırlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Her kapsülde ferrik pirofosfat formunda 17 mg demir bulunur</li><li>Her kapsülde L-askorbik asit formunda 100 mg C vitamini bulunur</li><li>DRcaps teknolojisiyle üretilmiş bitkisel (HPMC) kapsül yapısındadır</li><li>Günde tek kapsül kullanım için hazırlanmıştır</li><li>Kutuda 30 kapsül bulunur</li><li>11 yaş ve üzeri bireyler için uygundur</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler günde 1 kapsülü, tercihen yemekten 2 saat önce bir bardak su ile alabilir. Kutu üzerinde belirtilen günlük kullanım miktarı aşılmamalıdır.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. 25 °C altında saklayın; tavsiye edilen tüketim tarihinden önce tüketin.</p><h2>Sık Sorulan Sorular</h2><h3>Endofer bir kapsülde ne kadar demir var?</h3><p>Her kapsülde ferrik pirofosfat formunda 17 mg demir ve 100 mg C vitamini bulunur.</p><h3>Endofer ne zaman alınır?</h3><p>11 yaş ve üzeri bireyler günde 1 kapsülü, tercihen yemekten 2 saat önce bir bardak su ile alabilir.</p><h3>Endofer kapsülü bitkisel mi?</h3><p>Evet, DRcaps teknolojisiyle üretilmiş bitkisel (HPMC) kapsül yapısındadır. Kutuda 30 kapsül bulunur.</p><p>NBT Life Endofer 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00686]]></Product_code>
@@ -32736,7 +32706,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2028-09-01</Miad>
 <Price>126.56</Price>
 <Price2>178.36</Price2>
@@ -32938,7 +32908,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>94</Stock>
+<Stock>93</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33377,7 +33347,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>20</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1185.75</Price>
 <Price2>1400.48</Price2>
@@ -35229,7 +35199,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2028-11-01</Miad>
 <Price>1147.41</Price>
 <Price2>1356.24</Price2>
@@ -39517,7 +39487,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>275</Stock>
+<Stock>262</Stock>
 <Miad>2030-07-01</Miad>
 <Price>108.72</Price>
 <Price2>162.88</Price2>
@@ -40059,7 +40029,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2027-03-01</Miad>
 <Price>66.30</Price>
 <Price2>108.83</Price2>
@@ -41559,7 +41529,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>71</Stock>
+<Stock>70</Stock>
 <Miad>2027-02-01</Miad>
 <Price>322.06</Price>
 <Price2>403.93</Price2>
@@ -42295,7 +42265,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-02-01</Miad>
 <Price>703.71</Price>
 <Price2>844.29</Price2>
@@ -43715,7 +43685,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>89</Stock>
+<Stock>88</Stock>
 <Miad>2027-07-01</Miad>
 <Price>279.56</Price>
 <Price2>354.89</Price2>
@@ -43920,7 +43890,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad>2030-02-01</Miad>
 <Price>752.16</Price>
 <Price2>900.19</Price2>
@@ -47891,7 +47861,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>23</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -50756,7 +50726,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>28</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
 <Price>1274.07</Price>
 <Price2>1526.19</Price2>
@@ -50950,7 +50920,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2027-04-01</Miad>
 <Price>1495.91</Price>
 <Price2>1758.35</Price2>
@@ -51497,7 +51467,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>34</Stock>
+<Stock>32</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -53544,15 +53514,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53883,15 +53853,15 @@
 <Tax>20</Tax>
 <Stock>30</Stock>
 <Miad>2028-04-01</Miad>
-<Price>382.50</Price>
-<Price2>494.04</Price2>
-<Price3>494.04</Price3>
-<Price4>512.80</Price4>
-<Price5>502.97</Price5>
-<Price6>494.02</Price6>
-<Price7>806.78</Price7>
-<Price8>746.30</Price8>
-<Price9>494.02</Price9>
+<Price>424.79</Price>
+<Price2>544.29</Price2>
+<Price3>544.29</Price3>
+<Price4>568.62</Price4>
+<Price5>558.58</Price5>
+<Price6>547.80</Price6>
+<Price7>872.85</Price7>
+<Price8>809.98</Price8>
+<Price9>547.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCBMT0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01534</SaticiStokKodu>
@@ -60841,7 +60811,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2028-04-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
@@ -64818,7 +64788,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-02-01</Miad>
 <Price>548.16</Price>
 <Price2>664.81</Price2>
@@ -67028,7 +66998,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -67252,7 +67222,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Sporcu Ürünleri]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad>2029-09-01</Miad>
 <Price>586.41</Price>
 <Price2>708.94</Price2>
@@ -68860,7 +68830,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>58</Stock>
+<Stock>59</Stock>
 <Miad>2027-09-01</Miad>
 <Price>554.64</Price>
 <Price2>684.55</Price2>
@@ -71747,7 +71717,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>44</Stock>
+<Stock>43</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -71775,7 +71745,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>16</Stock>
 <Miad>2029-09-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -73419,7 +73389,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Leke Karşıtı Bakım]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>636.65</Price>
 <Price2>796.03</Price2>
@@ -81847,7 +81817,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>209</Stock>
+<Stock>207</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -82333,7 +82303,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2029-09-01</Miad>
 <Price>169.15</Price>
 <Price2>240.54</Price2>
@@ -82883,7 +82853,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2029-07-01</Miad>
 <Price>2813.50</Price>
 <Price2>3327.11</Price2>
