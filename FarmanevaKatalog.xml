@@ -1853,6 +1853,33 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00062]]></Product_code>
+<Barcode>8682408684338</Barcode>
+<Name><![CDATA[Argivit Focus 30 Tablet]]></Name>
+<Brand><![CDATA[Argivit]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
+<Tax>1</Tax>
+<Stock>10</Stock>
+<Miad>2027-10-01</Miad>
+<Price>407.00</Price>
+<Price2>520.74</Price2>
+<Price3>495.00</Price3>
+<Price4>517.66</Price4>
+<Price5>509.77</Price5>
+<Price6>502.37</Price6>
+<Price7>647.00</Price7>
+<Price8>647.00</Price8>
+<Price9>502.37</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKZ70</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00062</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/argivit-focus-30-tablet-7862.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/argivit-focus-30-tablet-7863.webp</Image2>
+<Description><![CDATA[<section><p><strong>Argivit Focus 30 Tablet</strong>, L-arginin ve fosfatidilserini 12 vitamin ve 7 mineral ile bir araya getiren, tablet formunda bir takviye edici gıdadır. 11 yaş ve üzeri çocuklar ile yetişkinlerin günlük beslenmesini tamamlamak amacıyla geliştirilmiştir; 30 tabletlik kutusu bir aylık kullanım sunar.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-arginin ve fosfatidilserin içerir</li><li>A, C, D, E vitaminleri ile B grubu vitaminlerinden oluşan 12 vitamin içerir</li><li>Çinko, demir, manganez, selenyum, krom, iyot ve molibden gibi mineraller içerir</li><li>Günde tek tablet ile pratik kullanım sunar</li><li>11 yaş ve üzeri çocuklar ile yetişkinlere uygundur</li><li>Kutuda 30 tablet bulunur; günde 1 tablet kullanımda bir ay yeter</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş üzeri çocuklar ve yetişkinler için önerilen kullanım günde 1 tablettir. Tableti bir bardak su ile, tercihen yemekten sonra alabilirsiniz. Kesin kullanım miktarı ve süresi için ambalaj bilgisine ve hekiminizin önerisine uyun.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Argivit ürünleri arasındaki farkları <a href="https://www.farmaneva.com/argivit-focus-mi-classic-mi">Argivit Focus mu Classic mi?</a> yazımızda bulabilirsiniz.</p><p>Argivit Focus 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00064]]></Product_code>
 <Barcode>8680618036695</Barcode>
 <Name><![CDATA[Argivit Focus Şurup 150 ml]]></Name>
@@ -1860,7 +1887,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>21</Stock>
 <Miad>2027-10-01</Miad>
 <Price>368.81</Price>
 <Price2>497.00</Price2>
@@ -1868,7 +1895,7 @@
 <Price4>469.69</Price4>
 <Price5>461.93</Price5>
 <Price6>455.80</Price6>
-<Price7>599.00</Price7>
+<Price7>690.75</Price7>
 <Price8>599.00</Price8>
 <Price9>455.80</Price9>
 <CurrencyType>TRL</CurrencyType>
@@ -3152,7 +3179,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Lens Solüsyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>17</Stock>
 <Miad>2027-03-01</Miad>
 <Price>454.44</Price>
 <Price2>579.52</Price2>
@@ -3815,7 +3842,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>23</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6050,7 +6077,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>174</Stock>
+<Stock>173</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -7764,7 +7791,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Protez Bakım]]></subCategory>
 <Tax>10</Tax>
-<Stock>312</Stock>
+<Stock>308</Stock>
 <Miad>2028-04-01</Miad>
 <Price>148.66</Price>
 <Price2>209.61</Price2>
@@ -9646,7 +9673,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad></Miad>
 <Price>271.15</Price>
 <Price2>361.74</Price2>
@@ -10872,7 +10899,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>67</Stock>
+<Stock>64</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -12342,7 +12369,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>17</Stock>
 <Miad>2027-11-01</Miad>
 <Price>679.15</Price>
 <Price2>815.95</Price2>
@@ -12792,7 +12819,7 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8685.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8686.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8687.webp</Image4>
-<Description><![CDATA[<section><p><strong>Enterogermina Family 5 ml x 20 Flakon</strong>, Bacillus clausii sporları içeren, içmeye hazır 5 ml'lik flakonlarda sunulan probiyotik bir takviye edici gıdadır. Her flakonda 4 milyar (4x10⁹) CFU Bacillus clausii bulunur; ailenin farklı bireylerinin günlük kullanımına yönelik hazırlanmıştır ve 20 flakonluk kutuda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Flakon başına 4 milyar CFU Bacillus clausii sporu içerir</li><li>İçmeye hazır 5 ml sıvı flakon formundadır</li><li>Ailenin farklı bireylerinin kullanımına uygun hazırlanmıştır</li><li>Glutensiz ve laktozsuz formüle sahiptir</li><li>Oda sıcaklığında saklanabilir, buzdolabı gerektirmez</li><li>Tek kullanımlık flakonlar seyahatte kolayca taşınır</li><li>Kutuda 20 flakon bulunur</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle günde 1 flakon (5 ml) kullanılması önerilir. Flakonu kullanmadan önce çalkalayın, kapağını açın ve içeriğini doğrudan için ya da su, süt veya meyve suyu gibi bir içeceğe ekleyin. Çocuklarda kullanım miktarı için ambalaj üzerindeki talimatı izleyin ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açılan flakonu bekletmeden tüketin.</p><p>Probiyotik ürünler arasında seçim yaparken nelere bakılacağını <a href="https://www.farmaneva.com/probiyotik-nasil-secilir">Probiyotik Nasıl Seçilir?</a> yazımızda bulabilirsiniz.</p><p>Enterogermina Family 5 ml x 20 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Enterogermina Family 5 ml x 20 Flakon</strong>, Bacillus clausii sporları içeren, içmeye hazır 5 ml'lik flakonlarda sunulan probiyotik bir takviye edici gıdadır. Her flakonda 4 milyar (4x10⁹) CFU Bacillus clausii bulunur; ailenin farklı bireylerinin günlük kullanımına yönelik hazırlanmıştır ve 20 flakonluk kutuda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Flakon başına 4 milyar CFU Bacillus clausii sporu içerir</li><li>İçmeye hazır 5 ml sıvı flakon formundadır</li><li>Ailenin farklı bireylerinin kullanımına uygun hazırlanmıştır</li><li>Glutensiz ve laktozsuz formüle sahiptir</li><li>Oda sıcaklığında saklanabilir, buzdolabı gerektirmez</li><li>Tek kullanımlık flakonlar seyahatte kolayca taşınır</li><li>Kutuda 20 flakon bulunur</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle günde 1 flakon (5 ml) kullanılması önerilir. Flakonu kullanmadan önce çalkalayın, kapağını açın ve içeriğini doğrudan için ya da su, süt veya meyve suyu gibi bir içeceğe ekleyin. Çocuklarda kullanım miktarı için ambalaj üzerindeki talimatı izleyin ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açılan flakonu bekletmeden tüketin.</p><p>Probiyotik ürünler arasında seçim yaparken nelere bakılacağını <a href="https://www.farmaneva.com/probiyotik-nasil-secilir">Probiyotik Nasıl Seçilir?</a> yazımızda bulabilirsiniz.</p><h2>Sık Sorulan Sorular</h2><h3>Enterogermina Family bir flakonda ne kadar Bacillus clausii var?</h3><p>Her 5 ml flakonda 4 milyar (4x10⁹) CFU Bacillus clausii sporu bulunur. Kutuda 20 flakon vardır.</p><h3>Enterogermina Family nasıl içilir?</h3><p>Flakon çalkalanır, kapağı açılır; içerik doğrudan içilebilir ya da su, süt veya meyve suyuna eklenebilir. Genellikle günde 1 flakon önerilir.</p><h3>Enterogermina Family buzdolabında mı saklanır?</h3><p>Hayır, oda sıcaklığında saklanabilir. Açılan flakon bekletilmeden tüketilmelidir.</p><p>Enterogermina Family 5 ml x 20 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00356]]></Product_code>
@@ -16384,7 +16411,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2028-02-01</Miad>
 <Price>406.30</Price>
 <Price2>501.13</Price2>
@@ -16810,7 +16837,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>95</Stock>
+<Stock>92</Stock>
 <Miad>2027-01-01</Miad>
 <Price>118.06</Price>
 <Price2>179.83</Price2>
@@ -20994,7 +21021,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>250</Stock>
+<Stock>253</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -24914,7 +24941,7 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/8680645530968-1_i5dgc.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/8680645530968-2_mdzip.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/8680645530968-3_rzb97.webp</Image4>
-<Description><![CDATA[<section><p><strong>NBT Life Endofer 30 Kapsül</strong>, demir ve C vitamini içeren, kapsül formunda bir takviye edici gıdadır. Her kapsülde ferrik pirofosfat formunda 17 mg demir ve 100 mg C vitamini bulunur; NBT İlaç tarafından üretilen ürün günde tek kapsül kullanım için hazırlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Her kapsülde ferrik pirofosfat formunda 17 mg demir bulunur</li><li>Her kapsülde L-askorbik asit formunda 100 mg C vitamini bulunur</li><li>DRcaps teknolojisiyle üretilmiş bitkisel (HPMC) kapsül yapısındadır</li><li>Günde tek kapsül kullanım için hazırlanmıştır</li><li>Kutuda 30 kapsül bulunur</li><li>11 yaş ve üzeri bireyler için uygundur</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler günde 1 kapsülü, tercihen yemekten 2 saat önce bir bardak su ile alabilir. Kutu üzerinde belirtilen günlük kullanım miktarı aşılmamalıdır.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. 25 °C altında saklayın; tavsiye edilen tüketim tarihinden önce tüketin.</p><p>NBT Life Endofer 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>NBT Life Endofer 30 Kapsül</strong>, demir ve C vitamini içeren, kapsül formunda bir takviye edici gıdadır. Her kapsülde ferrik pirofosfat formunda 17 mg demir ve 100 mg C vitamini bulunur; NBT İlaç tarafından üretilen ürün günde tek kapsül kullanım için hazırlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Her kapsülde ferrik pirofosfat formunda 17 mg demir bulunur</li><li>Her kapsülde L-askorbik asit formunda 100 mg C vitamini bulunur</li><li>DRcaps teknolojisiyle üretilmiş bitkisel (HPMC) kapsül yapısındadır</li><li>Günde tek kapsül kullanım için hazırlanmıştır</li><li>Kutuda 30 kapsül bulunur</li><li>11 yaş ve üzeri bireyler için uygundur</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler günde 1 kapsülü, tercihen yemekten 2 saat önce bir bardak su ile alabilir. Kutu üzerinde belirtilen günlük kullanım miktarı aşılmamalıdır.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. 25 °C altında saklayın; tavsiye edilen tüketim tarihinden önce tüketin.</p><h2>Sık Sorulan Sorular</h2><h3>Endofer bir kapsülde ne kadar demir var?</h3><p>Her kapsülde ferrik pirofosfat formunda 17 mg demir ve 100 mg C vitamini bulunur.</p><h3>Endofer ne zaman alınır?</h3><p>11 yaş ve üzeri bireyler günde 1 kapsülü, tercihen yemekten 2 saat önce bir bardak su ile alabilir.</p><h3>Endofer kapsülü bitkisel mi?</h3><p>Evet, DRcaps teknolojisiyle üretilmiş bitkisel (HPMC) kapsül yapısındadır. Kutuda 30 kapsül bulunur.</p><p>NBT Life Endofer 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00686]]></Product_code>
@@ -26047,7 +26074,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Deodorant]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>113.47</Price>
 <Price2>174.38</Price2>
@@ -31521,7 +31548,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>48</Stock>
 <Miad>2028-12-01</Miad>
 <Price>291.46</Price>
 <Price2>368.62</Price2>
@@ -32475,7 +32502,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad>2027-06-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -32820,7 +32847,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>108</Stock>
+<Stock>106</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -32938,7 +32965,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>92</Stock>
+<Stock>94</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33377,7 +33404,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>21</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1185.75</Price>
 <Price2>1400.48</Price2>
@@ -39043,7 +39070,7 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/rohto-dry-aid-goz-damlasi-10-ml-10255.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/4987241198245-1_pig1m.webp</Image2>
-<Description><![CDATA[<section> <p><strong>Rohto Dry Aid Göz Damlası 10 ml</strong>, kuru göz hissine yönelik geliştirilmiş, kayganlaştırıcı bir göz damlasıdır. Hipromelloz, glikol ve gliserin içeren formülü ile gözün yüzeyinde koruyucu bir tabaka oluşturmayı hedefler. Gün içinde ihtiyaç duyuldukça kullanılabilen 10 ml'lik pratik bir şişede sunulur.</p> <h2>Öne Çıkan Özellikler</h2> <ul> <li>Kuru gözler için kayganlaştırıcı göz damlasıdır.</li> <li>Hipromelloz, glikol ve gliserin içerir.</li> <li>Sodyum, potasyum ve klorür gibi elektrolitler içerir.</li> <li>Koruyucu olarak benzalkonyum klorür içerir.</li> <li>Göz yüzeyinde nem kaybını azaltmayı hedefleyen koruyucu bir tabaka oluşturur.</li> <li>Çok dozlu 10 ml'lik şişede sunulur.</li> <li>Açıldıktan sonra 30 gün içinde kullanılmalıdır.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Eller yıkandıktan sonra baş hafifçe geriye yatırılır, alt göz kapağı nazikçe aşağı çekilerek damla uygulanır; şişe ucunun göze değmemesine dikkat edilir. Kesin doz ve kullanım için ambalajdaki kullanma talimatı esas alınır. Kontakt lens kullanıyorsanız talimatı kontrol edin.</p> <h2>Uyarılar</h2> <p>Yalnızca haricen, göz için kullanılır. Gözde rahatsızlık, görme değişikliği veya şikâyetlerin sürmesi hâlinde kullanım bırakılmalı ve bir sağlık uzmanına danışılmalıdır. 25 °C'nin altında, güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklanmalıdır.</p> <p>Rohto Dry Aid Göz Damlası 10 ml ürününü Farmaneva'da bulabilirsiniz.</p> </section>]]></Description>
+<Description><![CDATA[<section><p><strong>Rohto Dry Aid Göz Damlası 10 ml</strong>, kuru göz hissine yönelik geliştirilmiş, kayganlaştırıcı bir göz damlasıdır. Hipromelloz, glikol ve gliserin içeren formülü ile gözün yüzeyinde koruyucu bir tabaka oluşturmayı hedefler. Gün içinde ihtiyaç duyuldukça kullanılabilen 10 ml'lik pratik bir şişede sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Kuru gözler için kayganlaştırıcı göz damlasıdır.</li><li>Hipromelloz, glikol ve gliserin içerir.</li><li>Sodyum, potasyum ve klorür gibi elektrolitler içerir.</li><li>Koruyucu olarak benzalkonyum klorür içerir.</li><li>Göz yüzeyinde nem kaybını azaltmayı hedefleyen koruyucu bir tabaka oluşturur.</li><li>Çok dozlu 10 ml'lik şişede sunulur.</li><li>Açıldıktan sonra 30 gün içinde kullanılmalıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Eller yıkandıktan sonra baş hafifçe geriye yatırılır, alt göz kapağı nazikçe aşağı çekilerek damla uygulanır; şişe ucunun göze değmemesine dikkat edilir. Kesin doz ve kullanım için ambalajdaki kullanma talimatı esas alınır. Kontakt lens kullanıyorsanız talimatı kontrol edin.</p><h2>Uyarılar</h2><p>Yalnızca haricen, göz için kullanılır. Gözde rahatsızlık, görme değişikliği veya şikâyetlerin sürmesi hâlinde kullanım bırakılmalı ve bir sağlık uzmanına danışılmalıdır. 25 °C'nin altında, güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklanmalıdır.</p><h2>Sık Sorulan Sorular</h2><h3>Rohto Dry Aid içinde ne var?</h3><p>Hipromelloz, glikol ve gliserin ile sodyum, potasyum ve klorür gibi elektrolitler bulunur; koruyucu madde olarak benzalkonyum klorür vardır.</p><h3>Rohto Dry Aid açıldıktan sonra ne kadar kullanılır?</h3><p>Açıldıktan sonra 30 gün içinde kullanılmalıdır. 25 °C altında, güneş ışığından uzakta saklanır.</p><h3>Rohto Dry Aid kontakt lensle kullanılır mı?</h3><p>Benzalkonyum klorür içerdiği için kontakt lens kullanıyorsanız ambalajdaki kullanma talimatını kontrol edin.</p><p>Rohto Dry Aid Göz Damlası 10 ml ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01075]]></Product_code>
@@ -43705,7 +43732,7 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/supradyn-focus-30-tablet-10477.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8699546094134-1_rw7f8.webp</Image2>
-<Description><![CDATA[<section><p><strong>Supradyn Focus 30 Tablet</strong>, vitamin ve minerallerin yanı sıra ginseng ekstresi ve polifenoller içeren, yetişkinlere yönelik bir takviye edici gıdadır. B grubu vitaminleri ve C vitamini içeren formülü, yoğun bir günlük tempoya sahip yetişkinlerin dengeli beslenmesini tamamlamak için günde tek tablet kullanım sunar.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Vitamin ve mineral kombinasyonu içerir</li><li>Ginseng ekstresi ve polifenoller içerir</li><li>B grubu vitaminleri ve C vitamini bulunur</li><li>Günde tek tablet ile pratik kullanım sunar</li><li>Kutuda 30 tablet bulunur; günde 1 tablet kullanımda 30 gün yeter</li><li>Yetişkinlerin kullanımına yöneliktir</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için günde 1 tabletin tok karnına, bir bardak su ile alınması önerilir. Tableti çiğnemeden yutun. Günlük porsiyon ve kullanım ayrıntıları için ambalaj üzerindeki talimatları esas alın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Diyabet ya da süregelen bir sağlık durumu olanlar kullanmadan önce sağlık profesyoneline danışmalıdır.</p><p>Supradyn Focus 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Supradyn Focus 30 Tablet</strong>, vitamin ve minerallerin yanı sıra ginseng ekstresi ve polifenoller içeren, yetişkinlere yönelik bir takviye edici gıdadır. B grubu vitaminleri ve C vitamini içeren formülü, yoğun bir günlük tempoya sahip yetişkinlerin dengeli beslenmesini tamamlamak için günde tek tablet kullanım sunar.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Vitamin ve mineral kombinasyonu içerir</li><li>Ginseng ekstresi ve polifenoller içerir</li><li>B grubu vitaminleri ve C vitamini bulunur</li><li>Günde tek tablet ile pratik kullanım sunar</li><li>Kutuda 30 tablet bulunur; günde 1 tablet kullanımda 30 gün yeter</li><li>Yetişkinlerin kullanımına yöneliktir</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için günde 1 tabletin tok karnına, bir bardak su ile alınması önerilir. Tableti çiğnemeden yutun. Günlük porsiyon ve kullanım ayrıntıları için ambalaj üzerindeki talimatları esas alın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Diyabet ya da süregelen bir sağlık durumu olanlar kullanmadan önce sağlık profesyoneline danışmalıdır.</p><h2>Sık Sorulan Sorular</h2><h3>Supradyn Focus içinde neler var?</h3><p>Vitamin ve mineral kombinasyonunun yanında ginseng ekstresi ve polifenoller bulunur; B grubu vitaminleri ve C vitamini formülde yer alır.</p><h3>Supradyn Focus günde kaç tablet kullanılır?</h3><p>Yetişkinler için günde 1 tablet, tok karnına bir bardak su ile önerilir. 30 tabletlik kutu bu kullanımla 30 gün yeter.</p><h3>Supradyn Focus kimler için uygundur?</h3><p>Yetişkinlerin kullanımına yöneliktir. Hamilelik, emzirme, düzenli ilaç kullanımı ya da süregelen bir sağlık durumunda önce hekime danışılmalıdır.</p><p>Supradyn Focus 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01216]]></Product_code>
@@ -43715,7 +43742,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>94</Stock>
+<Stock>89</Stock>
 <Miad>2027-07-01</Miad>
 <Price>279.56</Price>
 <Price2>354.89</Price2>
@@ -44127,7 +44154,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>16</Stock>
 <Miad>2028-01-01</Miad>
 <Price>760.66</Price>
 <Price2>910.00</Price2>
@@ -47724,7 +47751,7 @@
 <SaticiStokKodu>8681738150025</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8681738150025-0_dhaf9.webp</Image1>
-<Description><![CDATA[<section><p><strong>Cebrolux S + Sitikolin Vitamin 30 Kapsül</strong>, sitikolini A, E ve B6 vitaminleriyle bir arada sunan, kapsül formunda bir takviye edici gıdadır. Ürün bilgisine göre günlük porsiyon olan 2 kapsülde 500 mg sitikolin bulunur; Cebrolux markasının 30 kapsüllük kutusunda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>2 kapsülde 500 mg sitikolin içerir</li><li>A vitamini içerir</li><li>E vitamini ve B6 vitamini içerir</li><li>Kapsül formundadır, kolay yutulur</li><li>Kutuda 30 kapsül bulunur; günde 2 kapsül kullanımda 15 gün yeter</li><li>Cebrolux markasının ürünüdür</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Cebrolux S + Sitikolin Vitamin 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Cebrolux S + Sitikolin Vitamin 30 Kapsül</strong>, sitikolini A, E ve B6 vitaminleriyle bir arada sunan, kapsül formunda bir takviye edici gıdadır. Ürün bilgisine göre günlük porsiyon olan 2 kapsülde 500 mg sitikolin bulunur; Cebrolux markasının 30 kapsüllük kutusunda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>2 kapsülde 500 mg sitikolin içerir</li><li>A vitamini içerir</li><li>E vitamini ve B6 vitamini içerir</li><li>Kapsül formundadır, kolay yutulur</li><li>Kutuda 30 kapsül bulunur; günde 2 kapsül kullanımda 15 gün yeter</li><li>Cebrolux markasının ürünüdür</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><h2>Sık Sorulan Sorular</h2><h3>Cebrolux S içinde ne kadar sitikolin var?</h3><p>Ürün bilgisine göre günlük porsiyon olan 2 kapsülde 500 mg sitikolin bulunur; formülde A, E ve B6 vitaminleri de yer alır.</p><h3>Cebrolux S bir kutu kaç gün yeter?</h3><p>Kutuda 30 kapsül bulunur; günde 2 kapsül kullanımda 15 gün yeter.</p><h3>Cebrolux S nasıl kullanılır?</h3><p>Kapsül bir bardak su ile çiğnemeden yutulur. Günlük miktar ve kullanım zamanı için ambalajdaki talimat esas alınır.</p><p>Cebrolux S + Sitikolin Vitamin 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01349]]></Product_code>
@@ -49225,7 +49252,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>10</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-03-01</Miad>
 <Price>530.40</Price>
 <Price2>656.19</Price2>
@@ -51525,7 +51552,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>101</Stock>
+<Stock>106</Stock>
 <Miad>2029-03-01</Miad>
 <Price>250.66</Price>
 <Price2>321.55</Price2>
@@ -53070,7 +53097,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>14</Stock>
 <Miad>2028-05-01</Miad>
 <Price>720.71</Price>
 <Price2>895.91</Price2>
@@ -53795,7 +53822,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>174</Stock>
+<Stock>175</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -54193,7 +54220,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Renkli Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-03-01</Miad>
 <Price>446.16</Price>
 <Price2>569.69</Price2>
@@ -57683,7 +57710,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>50</Stock>
+<Stock>51</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -61031,7 +61058,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>44</Stock>
+<Stock>45</Stock>
 <Miad>2028-05-01</Miad>
 <Price>670.65</Price>
 <Price2>806.14</Price2>
@@ -62907,7 +62934,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Boyası]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>403.66</Price>
 <Price2>519.19</Price2>
@@ -65835,7 +65862,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>106</Stock>
+<Stock>105</Stock>
 <Miad>2029-05-01</Miad>
 <Price>262.65</Price>
 <Price2>351.64</Price2>
@@ -67028,7 +67055,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>4</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -67198,7 +67225,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-06-01</Miad>
 <Price>450.41</Price>
 <Price2>552.02</Price2>
@@ -67463,7 +67490,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>46</Stock>
+<Stock>44</Stock>
 <Miad>2029-03-01</Miad>
 <Price>354.36</Price>
 <Price2>450.25</Price2>
@@ -67806,7 +67833,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>152</Stock>
+<Stock>153</Stock>
 <Miad>2028-07-01</Miad>
 <Price>356.06</Price>
 <Price2>443.16</Price2>
@@ -68444,7 +68471,7 @@
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
 <Stock>10</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2029-10-01</Miad>
 <Price>3612.50</Price>
 <Price2>4200.53</Price2>
 <Price3>4200.53</Price3>
@@ -69644,7 +69671,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>18</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -71143,7 +71170,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>764.06</Price>
 <Price2>947.42</Price2>
@@ -71747,7 +71774,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>47</Stock>
+<Stock>44</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -71775,7 +71802,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>18</Stock>
 <Miad>2029-09-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -72191,7 +72218,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>148</Stock>
+<Stock>149</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -72652,7 +72679,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2028-03-01</Miad>
 <Price>106.17</Price>
 <Price2>154.83</Price2>
@@ -72680,7 +72707,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>12</Stock>
 <Miad>2028-03-01</Miad>
 <Price>106.17</Price>
 <Price2>154.83</Price2>
@@ -73560,7 +73587,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>20</Stock>
 <Miad>2029-07-01</Miad>
 <Price>395.16</Price>
 <Price2>488.27</Price2>
@@ -81741,7 +81768,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>8</Stock>
 <Miad>2029-07-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -82150,7 +82177,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>450.41</Price>
 <Price2>574.74</Price2>
@@ -82337,7 +82364,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad>2029-09-01</Miad>
 <Price>169.15</Price>
 <Price2>240.54</Price2>
@@ -83272,9 +83299,9 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Göz Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>628.90</Price>
+<Price>628.91</Price>
 <Price2>786.83</Price2>
 <Price3>786.83</Price3>
 <Price4>838.05</Price4>
@@ -83282,7 +83309,7 @@
 <Price6>807.36</Price6>
 <Price7>1191.79</Price7>
 <Price8>1117.39</Price8>
-<Price9>807.35</Price9>
+<Price9>807.36</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>30197411</HepsiburadaSku>
 <SaticiStokKodu>30197411</SaticiStokKodu>
@@ -85291,7 +85318,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>0</Stock>
 <Miad>2027-07-01</Miad>
 <Price>812.33</Price>
 <Price2>969.62</Price2>
@@ -102211,7 +102238,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://itriyatcim.com/Resim/ozn04033.jpg</Image1>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8682887961760_7c5781885d.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Biçer Antipaulum Ready To Use Sprey 500 ml</strong>, tetikli pompası sayesinde seyreltme gerektirmeden doğrudan uygulanan, kullanıma hazır bir haşere spreyidir. Permetrin ve tetrametrin etken maddelerini içeren formülü, evde ve kapalı alanlarda haşere sorunu yaşayanlar için pratik bir çözüm sunar.</p><h2>Biçer Antipaulum Sprey Özellikleri</h2><ul><li>Kullanıma hazır (ready to use) formdadır, sulandırılmadan uygulanır.</li><li>Etken maddeleri permetrin ve tetrametrindir.</li><li>Etiketinde sivrisinek, karasinek, tatarcık, kene ve karınca hedef haşereler olarak belirtilir.</li><li>Tetikli sprey başlığı ile hedeflenen yüzeye kolayca uygulanır.</li><li>500 ml hacimli plastik şişede sunulur.</li><li>Biçer Kimya tarafından üretilen biyosidal bir üründür.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanmadan önce etiketi dikkatle okuyun. Şişeyi dik tutarak tetiğe basın ve ürünü haşerelerin bulunduğu ya da geçtiği köşelere, çatlaklara ve yüzeylere uygulayın. Uygulama sırasında ve sonrasında ortamda insan ve evcil hayvan bulundurmayın; etikette belirtilen süre kadar bekledikten sonra alanı iyice havalandırın.</p><h2>Uyarılar</h2><p>Çocukların ulaşamayacağı yerde saklayın. Gıda, içecek, yemek kapları ve hayvan yemlerinden uzak tutun. Göz ve cilt ile temasından kaçının, uygulama sırasında yiyip içmeyin. Akvaryum ve kafes hayvanlarının bulunduğu ortamlarda kullanmayın. Kullandıktan sonra ellerinizi yıkayın ve boş ambalajı yeniden kullanmayın.</p><p>Evinde pratik bir haşere spreyi arayanlar Biçer Antipaulum Ready To Use Sprey 500 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -102450,8 +102477,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://itriyatcim.com/Resim/st08681.jpg</Image1>
-<Image2>https://www.kbrfarma.com/idea/ij/54/myassets/products/417/bocek-ilaci-maxi-sprey-4939.jpeg</Image2>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496000039_fcf2232b1e.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496000039_6b84262a41.webp</Image2>
 <Description><![CDATA[<section><p><strong>Brofar Maxi Sprey Haşere Spreyi 450 ml</strong>, tetikli sprey tabancasıyla doğrudan uygulanan, kullanıma hazır bir haşere spreyidir. Üretici bilgisine göre yürüyen ve uçan haşerelere karşı geliştirilmiştir; evde haşere sorunu yaşayanlar için seyreltme gerektirmeyen pratik bir seçenektir.</p><h2>Brofar Maxi Sprey Özellikleri</h2><ul><li>Kullanıma hazır formdadır, sulandırılmadan uygulanır.</li><li>Etiketinde sivrisinek, karasinek, tahtakurusu, karınca, pire ve hamamböceği hedef haşereler olarak belirtilir.</li><li>Etken maddeleri sipermetrin, tetrametrin ve piperonil butoksittir.</li><li>Tetikli sprey başlığı ile köşe ve çatlaklara kolayca uygulanır.</li><li>450 ml hacimli plastik şişede sunulur.</li><li>As İlaç tarafından üretilen biyosidal bir üründür.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanmadan önce etiketi dikkatle okuyun ve şişeyi iyice çalkalayın. Şişeyi dik tutarak tetiğe basın ve ürünü haşerelerin bulunduğu ya da geçtiği köşelere, çatlaklara ve yüzeylere uygulayın. Uygulama sırasında ortamda insan ve evcil hayvan bulundurmayın; etikette belirtilen süre kadar bekledikten sonra alanı iyice havalandırın.</p><h2>Uyarılar</h2><p>Çocukların ulaşamayacağı yerde saklayın. Gıda, içecek, yemek kapları ve hayvan yemlerinden uzak tutun. Göz ve cilt ile temasından kaçının, uygulama sırasında yiyip içmeyin. Akvaryum ve kafes hayvanlarının bulunduğu ortamlarda kullanmayın. Kullandıktan sonra ellerinizi yıkayın ve boş ambalajı yeniden kullanmayın.</p><p>Evinde pratik bir haşere spreyi arayanlar Brofar Maxi Sprey Haşere Spreyi 450 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -102531,7 +102558,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.narecza.com/brofar-sinek-yapiskani-tup-4-adet-87817-41-B.jpg</Image1>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496050683_d94000aecf.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Brofar Sinek Yapışkanı Tüp 4 Adet</strong>, kapsül içinde sarılı, ipten çekilerek açılan yapışkan sinek bandı paketidir. Kutuda 4 adet kapsül bulunur; her biri ayrı bir noktaya asılabilir. Ambalajındaki 'zehir yok, koku yok' ibaresiyle sprey kullanmak istemeyenler için mekanik bir tuzak seçeneğidir.</p><h2>Brofar Sinek Yapışkanı Özellikleri</h2><ul><li>Kutuda 4 adet kapsül bulunur.</li><li>Her kapsülde sarılı yapışkan bant vardır.</li><li>Ambalaja göre zehir ve koku içermez.</li><li>Asılarak kullanılan mekanik tuzaktır.</li><li>Kapalı alanlarda kullanım için uygundur.</li><li>Kırmızı-sarı Brofar kutusunda sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kapsülün ucundaki ipi tutun ve ipi çekerken kapsülü çevirerek yapışkan bandı açın. Açılan bandı ipinden, sineklerin yoğun olduğu ve insanların temas etmeyeceği bir noktaya asın. Bant dolduğunda veya yapışkanlığı azaldığında yenisiyle değiştirin.</p><h2>Uyarılar</h2><p>Yapışkan yüzeye çıplak elle dokunmayın; temas hâlinde yağ ya da sabunlu su ile temizleyin. Saç, giysi ve evcil hayvanların temas edebileceği yerlere asmayın. Gıda hazırlanan yüzeylerin hemen üstüne yerleştirmeyin. Kullanılmış bandı kapalı bir poşette atın. Çocukların ulaşamayacağı yerde, ısı kaynaklarından uzakta saklayın.</p><p>Zehirsiz, asılarak kullanılan bir sinek yapışkanı arayanlar Brofar Sinek Yapışkanı Tüp 4 Adet ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -102557,8 +102584,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://itriyatcim.com/Resim/st08680.jpg</Image1>
-<Image2>https://asilac.com/wp-content/uploads/2026/02/ASYEM-SPREY.png</Image2>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999913_967c343bdb.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8690496999913_d27c51e87c.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Asyem Mikro-Sav Sprey 450 ml</strong>, tetikli sprey başlığıyla doğrudan uygulanan, kullanıma hazır bir haşere spreyidir. Üretici bilgisine göre yürüyen ve uçan haşerelere karşı geliştirilmiştir; evde haşere sorunu yaşayanlar için seyreltme gerektirmeyen pratik bir seçenektir.</p><h2>Asyem Mikro-Sav Sprey Özellikleri</h2><ul><li>Kullanıma hazır formdadır, sulandırılmadan uygulanır.</li><li>Etiketinde hamamböceği, akrep, kene, örümcek, pire, sivrisinek, karasinek ve tahtakurusu hedef haşereler olarak belirtilir.</li><li>Tetikli sprey başlığı ile köşe ve çatlaklara kolayca uygulanır.</li><li>450 ml hacimli plastik şişede sunulur.</li><li>Sıvı formdadır, püskürtülerek kullanılır.</li><li>As İlaç tarafından üretilen biyosidal bir üründür.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanmadan önce etiketi dikkatle okuyun ve şişeyi iyice çalkalayın. Şişeyi dik tutarak tetiğe basın ve ürünü haşerelerin bulunduğu ya da geçtiği köşelere, çatlaklara ve yüzeylere uygulayın. Uygulama sırasında ortamda insan ve evcil hayvan bulundurmayın; etikette belirtilen süre kadar bekledikten sonra alanı iyice havalandırın.</p><h2>Uyarılar</h2><p>Çocukların ulaşamayacağı yerde saklayın. Gıda, içecek, yemek kapları ve hayvan yemlerinden uzak tutun. Göz ve cilt ile temasından kaçının, uygulama sırasında yiyip içmeyin. Akvaryum ve kafes hayvanlarının bulunduğu ortamlarda kullanmayın. Kullandıktan sonra ellerinizi yıkayın ve boş ambalajı yeniden kullanmayın.</p><p>Evinde pratik bir haşere spreyi arayanlar Asyem Mikro-Sav Sprey 450 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -102916,5 +102943,117 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.dermomarket.com/colgate-advanced-white-aktif-komur-dis-macunu-75-ml-colgate-11533361-12-B.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Colgate Advanced White Charcoal Diş Macunu 75 ml</strong>, aktif kömür tozu içeren, florürlü bir diş macunudur. Köpüren formülü, yüzey lekelerinin giderilmesine yardımcı olarak dişlerin doğal beyazlığını desteklemek isteyenler için günlük ağız bakım rutininde kullanılmak üzere hazırlanmıştır.</p><h2>Colgate Advanced White Charcoal Özellikleri</h2><ul><li>Bileşiminde aktif kömür tozu (charcoal powder) bulunur.</li><li>Sodyum florür içeren bir diş macunudur.</li><li>Yüzey lekelerinin giderilmesine yardımcı olur.</li><li>Köpüren yapısıyla diş yüzeyine kolayca yayılır.</li><li>Ferah bir nefes hissi bırakır.</li><li>Günlük kullanıma uygundur.</li><li>75 ml tüpte sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Diş fırçanıza bezelye büyüklüğünde macun sürün. Dişlerinizi günde en az iki kez, tercihen sabah ve akşam, yaklaşık iki dakika boyunca tüm yüzeyleri kapsayacak şekilde fırçalayın. Fırçalamadan sonra ağzınızdaki macun artıklarını tükürün; macunu yutmayın.</p><h2>Uyarılar</h2><p>Florür içerir. Yutmayınız. Altı yaş altı çocuklarda kullanılması önerilmez; çocukların ulaşamayacağı yerde saklayın. Hassasiyet veya tahriş görülürse kullanımı bırakın ve diş hekiminize danışın. Başka kaynaklardan florür alıyorsanız diş hekiminizin görüşünü alın. Serin ve kuru yerde, kapağı kapalı olarak saklayın.</p><p>Günlük ağız bakımı için aktif kömürlü bir diş macunu arayanlar Colgate Advanced White Charcoal Diş Macunu 75 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI10-3583316027505]]></Product_code>
+<Barcode>YI-3583316027505</Barcode>
+<Name><![CDATA[Symbiosys Alflorex Probiyotik 30 Kapsül 10 Adet]]></Name>
+<Brand><![CDATA[Symbiosys]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Probiyotik]]></category>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2027-11-01</Miad>
+<Price>5940.00</Price>
+<Price2>6992.41</Price2>
+<Price3>6992.41</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-3583316027505-0_ywltl.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-3583316027505-1_tlamf.jpg</Image2>
+<Description><![CDATA[<section><p><strong>Symbiosys Alflorex Probiyotik 30 Kapsül</strong>, Bifidobacterium longum 35624 probiyotik mikroorganizma içeren bir takviye edici gıdadır. 30 kapsüllük kutu, günde 1 kapsül kullanımla 1 aylık kullanım sunar.</p><h2>Alflorex Özellikleri</h2><ul><li>Probiyotik mikroorganizma içeren takviye edici gıda</li><li>Her kapsülde 1 milyar canlı hücre Bifidobacterium longum 35624</li><li>Kutuda 30 kapsül, 1 aylık kullanım</li><li>Gluten içermez</li><li>Oda sıcaklığında saklanabilir, buzdolabı gerekmez</li><li>Günde tek kapsül ile pratik kullanım</li><li>Kapsül formunda, bir bardak su ile kolayca alınır</li><li>Biocodex tarafından sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 kapsülün bir bardak su ile alınması önerilir. Ürünün en az 1 ay boyunca kullanılması tavsiye edilir. Meyve suları asidik olduğundan kapsülü su ile almak daha uygundur.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar çeşitli ve dengeli beslenmenin yerine geçmez. Önerilen günlük miktarı aşmayın. Buzdolabında saklamayın, oda sıcaklığında ve çocukların erişemeyeceği yerde tutun. Hamilelik, emzirme veya sürekli ilaç kullanımında kullanmadan önce hekime danışın.</p><p>Symbiosys Alflorex Probiyotik 30 Kapsül ürününü probiyotik takviyeler arasında Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI10-8683060010220]]></Product_code>
+<Barcode>YI-8683060010220</Barcode>
+<Name><![CDATA[Pharmaton Vitality 30 Tablet 10 Adet]]></Name>
+<Brand><![CDATA[Pharmaton]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2027-02-01</Miad>
+<Price>4626.00</Price>
+<Price2>5476.28</Price2>
+<Price3>5476.28</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-0_xjsb3.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-1_41acf.webp</Image2>
+<Description><![CDATA[<section><p><strong>Pharmaton Vitality 30 Tablet</strong>, Kore ginsengi (Ginseng G115®), vitaminler ve mineraller içeren tablet formunda bir takviye edici gıdadır.</p><h2>Pharmaton Vitality Özellikleri</h2><ul><li>Standardize Kore ginsengi ekstresi Ginseng G115® içerir.</li><li>C, B1, B2, B3, B5, B6, B12 vitaminleri ile biotin, demir, magnezyum, manganez ve bakır içerir.</li><li>Tablet formundadır; günde 1 tablet kullanılır.</li><li>Gluten içermez.</li><li>Kutuda 30 tablet bulunur.</li><li>B vitaminleri normal enerji oluşum metabolizmasına katkıda bulunur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 tablet, sabahları tercihen kahvaltıda su ile alınması önerilir. 3-4 aylık kullanımın ardından 1-2 hafta ara verilmesi önerilir.</p><h2>Uyarılar</h2><p>Bu ürün bir takviye edici gıdadır; dengeli ve çeşitli beslenmenin yerini tutmaz. Ürünü orijinal ambalajında saklayın. Ambalajı hasarlı ürünü kullanmayın. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik ve emzirme döneminde, bir hastalığınız varsa veya düzenli ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Takviye edici gıdalar normal beslenmenin yerine geçmez. Serin ve kuru yerde, doğrudan güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın. İlaç değildir.</p><p>Pharmaton Vitality 30 Tablet ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI20-8699546090396]]></Product_code>
+<Barcode>YI-8699546090396</Barcode>
+<Name><![CDATA[Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet 20 Adet]]></Name>
+<Brand><![CDATA[Supradyn]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Koenzim Q10]]></category>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2027-06-01</Miad>
+<Price>8316.00</Price>
+<Price2>9733.90</Price2>
+<Price3>9733.90</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-0_qygn7.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-1_zkg0j.png</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-2_gf92s.png</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-3_iiwxq.png</Image4>
+<Image5>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-4_xrum8.png</Image5>
+<Description><![CDATA[<section><p><strong>Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet</strong>, günlük enerji ihtiyacını karşılamak isteyen yetişkinler için geliştirilmiştir. Koenzim Q10 içeriği ile vücudun genel zindelik seviyesini korumaya yardımcı olur.</p><h2>Supradyn Daily Özellikleri</h2><ul><li>Günlük yaşamın getirdiği yorgunluk hissinin azalmasına yardımcı olan takviye edici gıdadır.</li><li>Film kaplı tablet formu sayesinde kolayca yutulabilir ve hızlıca emilir.</li><li>Modern yaşamın stresine karşı vücut direncini artırmaya yardımcı olan bir üründür.</li><li>Besin takviyesi olarak kullanılarak günlük vitamin ve mineral eksikliklerini tamamlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürünün kullanım dozajı ve zamanlaması hakkında en doğru bilgi için doktorunuza veya eczacınıza danışınız. Genellikle günde bir tablet şeklinde, bol su ile birlikte tüketilmesi önerilmektedir.</p><h2>Uyarılar</h2><p>Serin ve kuru bir ortamda, güneş ışığından uzakta muhafaza edilmelidir. Çocukların erişemeyeceği yerlerde saklanmalı ve takviye edici gıda olduğu unutulmamalıdır. Herhangi bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışınız.</p><p>Enerji ve zindelik arayan yetişkinler bu ürünü Farmaneva'da bulabilir.</p></section><p>Takviye edici gıdadır. İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız; çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI30-8699080202354]]></Product_code>
+<Barcode>YI-8699080202354</Barcode>
+<Name><![CDATA[Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10x150 cm (400lü) 30 Adet]]></Name>
+<Brand><![CDATA[Damla Sağlık]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<Tax>10</Tax>
+<Stock>0</Stock>
+<Miad>2028-11-01</Miad>
+<Price>403.65</Price>
+<Price2>5408.83</Price2>
+<Price3>5408.83</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699080202354_03b546c1b0.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699080202354_693d694f40.webp</Image2>
+<Description><![CDATA[<section><p><strong>Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10 cm x 150 cm</strong>, alçı veya atel uygulamalarında alçının altına sarılmak üzere hazırlanmış sentetik pamuk rulodur. Rulonun genişliği 10 cm, uzunluk bilgisi 150 cm olarak belirtilir. Tekli şeffaf ambalaj içindedir.</p><h2>Damla Sağlık Alçı Altı Pamuğu Özellikleri</h2><ul><li>Sentetik elyaftan üretilmiş rulo formundadır.</li><li>Ölçüsü 10 cm x 150 cm olarak belirtilir.</li><li>Alçı ve atel altında dolgu katmanı olarak kullanılmak üzere hazırlanmıştır.</li><li>Beyaz renklidir ve rulo halinde sarılıdır.</li><li>Tek rulo halinde ambalajlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Ürün alçı veya atel uygulamasını yapan sağlık personeli tarafından kullanılmalıdır.</li><li>Ruloyu ambalajından çıkarıp uygulanacak bölgeye katlar halinde ve kırışıksız sarın.</li><li>Gerekli kat sayısını uygulama bölgesine göre belirleyin ve ardından alçı ya da atel uygulamasına geçin.</li></ul><h2>Uyarılar</h2><ul><li>Ambalajı açılmış veya hasar görmüş ruloyu kullanmadan önce kontrol edin.</li><li>Kuru, temiz ve doğrudan güneş almayan bir yerde saklayın.</li><li>Son kullanma tarihini ve ambalaj üzerindeki bilgileri kullanımdan önce okuyun.</li></ul><p>Alçı uygulaması hazırlığınız için 10 cm genişliğindeki Damla Sağlık sentetik pamuk rulosunu Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 </Products>
