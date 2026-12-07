@@ -801,7 +801,9 @@ FRMNV00870,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-D
 FRMNV00871,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-A
 FRMNV00872,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00873,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV00874,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 FRMNV00875,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV00876,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
 FRMNV00877,Vitamin & Takviye > Kadın Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00878,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00879,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
@@ -1344,6 +1346,7 @@ FRMNV01461,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bak
 FRMNV01462,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV01463,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV01464,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-A
+FRMNV01465,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01467,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 FRMNV01468,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV01469,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
@@ -1614,6 +1617,7 @@ FRMNV01748,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
 FRMNV01749,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-D
 FRMNV01750,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 FRMNV01751,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
+FRMNV01752,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV01753,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-D
 FRMNV01754,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye,G-D
 FRMNV01755,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-A
@@ -2447,6 +2451,7 @@ FRMNV02343,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler
 CC21-8680702301517,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-B
 FRMNV02347,Kişisel Bakım > Sporcu Ürünleri,2915,Kişisel Bakım,G-C
 FRMNV02348,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye,G-D
+FRMNV02349,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
 CC21-637740949414,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
 CC21-041388260013,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
 CC21-041388210216,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
@@ -3015,7 +3020,6 @@ YI50-6938799212066,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürün
 YI5-6940657923267,Anne & Bebek > Anne Bakımı > Göğüs Bakımı,561,Anne & Bebek,G-C
 YI10-6972040117359,Medikal Ürünler > Ateş Ölçer,501,Medikal Ürünler,G-C
 YI30-6975675760181,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-A
-YI10-850081345060,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 YI30-8596149000565,Kişisel Bakım > Ağız & Diş Bakımı > Protez Bakım,5824,Kişisel Bakım,G-C
 YI20-8680512627364,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-C
 YI10-8680512631149,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
@@ -3053,6 +3057,7 @@ YI100-8699336432726,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104
 YI50-8699512849041,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
 YI100-8699721224066,Kişisel Bakım > El & Ayak Bakımı > Ayak Bakımı,515,Kişisel Bakım,G-C
 YI50-8718951537057,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-A
+YI10-850081345060,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 YI10-3583316027505,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 YI10-8683060010220,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
 YI20-8699546090396,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
