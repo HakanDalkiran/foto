@@ -45,7 +45,6 @@ FRMNV00057,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-A
 FRMNV00058,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-B
 FRMNV00059,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-A
 FRMNV00060,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-D
-FRMNV00064,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-B
 FRMNV00065,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV00066,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-D
 FRMNV00067,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-A
@@ -2146,7 +2145,7 @@ CC21-4005900253330,Cilt Bakımı > Güneş Bakımı > Güneş Losyon & Sprey,284
 CC21-4005900253972,Cilt Bakımı > Güneş Bakımı > Güneş Losyon & Sprey,2844,Cilt Bakımı,G-C
 CC21-4006000246031,Cilt Bakımı > Güneş Bakımı > Güneş Kremi,2844,Cilt Bakımı,G-A
 CC21-4005900467898,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
-CC21-8699177823127,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-B
+CC21-8699177823127,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-D
 CC21-8699177824438,Anne & Bebek > Bebek Bakımı > Bebek Yağı,6104,Anne & Bebek,G-B
 CC21-8699177824490,Kişisel Bakım > Deodorant & Parfüm > Parfüm,479,Kişisel Bakım,G-D
 CC21-8699177824506,Medikal Ürünler > Medikal Krem & Sprey,491,Medikal Ürünler,G-B
@@ -3022,6 +3021,9 @@ YI50-6938799212066,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürün
 YI5-6940657923267,Anne & Bebek > Anne Bakımı > Göğüs Bakımı,561,Anne & Bebek,G-C
 YI10-6972040117359,Medikal Ürünler > Ateş Ölçer,501,Medikal Ürünler,G-C
 YI30-6975675760181,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-A
+YI50-8001090741691,Kişisel Bakım > Kadın Hijyen Ürünleri,485,Kişisel Bakım,G-A
+YI50-8001090869593,Kişisel Bakım > Kadın Hijyen Ürünleri,485,Kişisel Bakım,G-A
+YI50-8006540493861,Kişisel Bakım > Kadın Hijyen Ürünleri,485,Kişisel Bakım,G-A
 YI30-8596149000565,Kişisel Bakım > Ağız & Diş Bakımı > Protez Bakım,5824,Kişisel Bakım,G-C
 YI20-8680512627364,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-C
 YI10-8680512631149,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
@@ -3029,7 +3031,10 @@ YI30-8680512631590,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Tak
 YI20-8680512632108,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 YI100-8680525622905,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-D
 YI30-8681144604990,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-C
+YI100-8681317201773,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-D
+YI50-8681438468512,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
 YI100-8681457002254,Medikal Ürünler > Yara Bakımı,508,Medikal Ürünler,G-D
+YI20-8681717007050,Kişisel Bakım > Ağda & Epilasyon,4507,Kişisel Bakım,G-C
 YI50-8682276810204,Anne & Bebek > Anne Bakımı > Göğüs Bakımı,561,Anne & Bebek,G-B
 YI50-8682276819504,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-A
 YI30-8682887961760,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-D
@@ -3040,7 +3045,9 @@ YI50-8684008381006,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,
 YI50-8684008381013,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-C
 YI50-8684008381020,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
 YI100-8684198247182,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-B
+YI100-8684408000064,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-A
 YI50-8684468262174,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürünler,G-A
+YI50-8684468262259,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürünler,G-A
 YI30-8690496000039,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-D
 YI100-8690496028019,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-A
 YI100-8690496050553,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-D
@@ -3050,6 +3057,8 @@ YI30-8690496999944,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-D
 YI50-8690496999951,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-A
 YI30-8690570557145,Kişisel Bakım > Ağda & Epilasyon > Tüy Dökücü Krem,4508,Kişisel Bakım,G-D
 YI50-8694357340890,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-A
+YI10-8697229802014,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-A
+YI100-8697429223107,Medikal Ürünler > Cilt & Yara Problem Ürünleri,508,Medikal Ürünler,G-A
 YI100-8698846067886,Medikal Ürünler > Yara Bakımı > Gazlı Bez & Kompres,509,Medikal Ürünler,G-D
 YI30-8698846067909,Medikal Ürünler > Yara Bakımı > Gazlı Bez & Kompres,509,Medikal Ürünler,G-A
 YI50-8698973761046,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-D
@@ -3059,6 +3068,7 @@ YI30-8699080202354,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal �
 YI100-8699336432726,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-A
 YI50-8699512849041,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
 YI100-8699721224066,Kişisel Bakım > El & Ayak Bakımı > Ayak Bakımı,515,Kişisel Bakım,G-C
+YI30-8699721534011,Medikal Ürünler > Göz Pedi & Göz Bandı,509,Medikal Ürünler,G-A
 YI50-8718951537057,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-A
 YI10-850081345060,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 YI10-3583316027505,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
