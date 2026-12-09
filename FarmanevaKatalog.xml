@@ -262,7 +262,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2028-05-01</Miad>
 <Price>357.84</Price>
 <Price2>454.32</Price2>
@@ -74252,9 +74252,9 @@
 <Tax>1</Tax>
 <Stock>61</Stock>
 <Miad></Miad>
-<Price>124.00</Price>
-<Price2>164.59</Price2>
-<Price3>164.59</Price3>
+<Price>123.99</Price>
+<Price2>164.58</Price2>
+<Price3>164.58</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74281,9 +74281,9 @@
 <Tax>1</Tax>
 <Stock>27</Stock>
 <Miad></Miad>
-<Price>128.74</Price>
-<Price2>169.92</Price2>
-<Price3>169.92</Price3>
+<Price>128.73</Price>
+<Price2>169.91</Price2>
+<Price3>169.91</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74450,7 +74450,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>304</Stock>
+<Stock>290</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74478,7 +74478,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>79</Stock>
+<Stock>76</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74698,7 +74698,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>78</Stock>
+<Stock>77</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -75511,7 +75511,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>273</Stock>
+<Stock>271</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -75800,7 +75800,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>364</Stock>
+<Stock>362</Stock>
 <Miad></Miad>
 <Price>124.23</Price>
 <Price2>172.52</Price2>
@@ -76620,9 +76620,9 @@
 <Tax>1</Tax>
 <Stock>6</Stock>
 <Miad></Miad>
-<Price>107.87</Price>
-<Price2>146.46</Price2>
-<Price3>146.46</Price3>
+<Price>107.35</Price>
+<Price2>145.88</Price2>
+<Price3>145.88</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77421,7 +77421,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>57</Stock>
+<Stock>56</Stock>
 <Miad></Miad>
 <Price>586.46</Price>
 <Price2>684.41</Price2>
@@ -77448,7 +77448,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>20</Tax>
-<Stock>334</Stock>
+<Stock>333</Stock>
 <Miad></Miad>
 <Price>842.91</Price>
 <Price2>994.29</Price2>
@@ -77502,7 +77502,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>463</Stock>
+<Stock>461</Stock>
 <Miad></Miad>
 <Price>261.62</Price>
 <Price2>319.28</Price2>
@@ -77923,7 +77923,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>360</Stock>
+<Stock>359</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -78395,7 +78395,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>61</Stock>
+<Stock>60</Stock>
 <Miad></Miad>
 <Price>367.86</Price>
 <Price2>451.10</Price2>
@@ -78591,7 +78591,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>414</Stock>
+<Stock>412</Stock>
 <Miad></Miad>
 <Price>210.19</Price>
 <Price2>270.82</Price2>
@@ -78760,7 +78760,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>158</Stock>
+<Stock>157</Stock>
 <Miad></Miad>
 <Price>129.22</Price>
 <Price2>178.23</Price2>
@@ -80972,7 +80972,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>195.82</Price>
 <Price2>245.32</Price2>
@@ -86090,7 +86090,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>412</Stock>
+<Stock>402</Stock>
 <Miad></Miad>
 <Price>271.26</Price>
 <Price2>330.12</Price2>
