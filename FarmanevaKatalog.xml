@@ -6499,7 +6499,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>198</Stock>
+<Stock>195</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -6700,7 +6700,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>12</Stock>
 <Miad>2028-01-01</Miad>
 <Price>586.09</Price>
 <Price2>708.57</Price2>
@@ -7011,7 +7011,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad></Miad>
 <Price>679.06</Price>
 <Price2>846.42</Price2>
@@ -7155,7 +7155,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>650.16</Price>
 <Price2>812.08</Price2>
@@ -12833,16 +12833,16 @@
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
 <Stock>16</Stock>
-<Miad>2027-07-01</Miad>
-<Price>309.31</Price>
-<Price2>389.22</Price2>
-<Price3>389.22</Price3>
-<Price4>394.93</Price4>
-<Price5>387.41</Price5>
-<Price6>383.26</Price6>
-<Price7>605.39</Price7>
-<Price8>563.93</Price8>
-<Price9>383.26</Price9>
+<Miad>2027-08-01</Miad>
+<Price>305.06</Price>
+<Price2>384.31</Price2>
+<Price3>384.31</Price3>
+<Price4>389.60</Price4>
+<Price5>382.09</Price5>
+<Price6>378.08</Price6>
+<Price7>599.29</Price7>
+<Price8>558.01</Price8>
+<Price9>378.08</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL5RA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00358</SaticiStokKodu>
@@ -13255,7 +13255,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2027-10-01</Miad>
 <Price>148.66</Price>
 <Price2>209.61</Price2>
@@ -13394,7 +13394,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2028-04-01</Miad>
 <Price>135.91</Price>
 <Price2>194.69</Price2>
@@ -16226,6 +16226,36 @@
 <p>Bu bir t&#305;bbi cihazd&#305;r ve t&#305;bbi te&#351;his veya tedavinin yerini tutmaz; kullan&#305;m &#246;ncesi k&#305;lavuzu okuyun. Yaln&#305;zca haricen kullan&#305;l&#305;r, &#351;ikayetler s&#252;rer veya kanama olursa hekiminize ba&#351;vurun.</p>
 <p>Hemopropin Merhem, Farmaneva g&#252;vencesiyle sunulur.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00451]]></Product_code>
+<Barcode>8689415912812</Barcode>
+<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
+<Brand><![CDATA[Hhs]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Bitkisel Ürünler]]></category>
+<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
+<Tax>1</Tax>
+<Stock>124</Stock>
+<Miad>2029-07-01</Miad>
+<Price>440.00</Price>
+<Price2>1100.00</Price2>
+<Price3>800.00</Price3>
+<Price4>1100.00</Price4>
+<Price5>1100.00</Price5>
+<Price6>1100.00</Price6>
+<Price7>1100.00</Price7>
+<Price8>1100.00</Price8>
+<Price9>1100.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8689415912812</HepsiburadaSku>
+<SaticiStokKodu>8689415912812</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
+<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
@@ -21243,7 +21273,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>21</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>594.06</Price>
 <Price2>730.67</Price2>
@@ -24991,7 +25021,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-05-01</Miad>
 <Price>695.21</Price>
 <Price2>834.48</Price2>
@@ -31494,7 +31524,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>49</Stock>
+<Stock>48</Stock>
 <Miad>2028-12-01</Miad>
 <Price>291.46</Price>
 <Price2>368.62</Price2>
@@ -32592,7 +32622,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad>2029-02-01</Miad>
 <Price>160.56</Price>
 <Price2>217.59</Price2>
@@ -32620,7 +32650,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-07-01</Miad>
 <Price>395.16</Price>
 <Price2>488.27</Price2>
@@ -34181,7 +34211,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>7</Stock>
 <Miad>2029-06-01</Miad>
 <Price>365.41</Price>
 <Price2>453.95</Price2>
@@ -34814,7 +34844,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Burun Bakımı]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>20</Stock>
 <Miad>2028-10-01</Miad>
 <Price>220.15</Price>
 <Price2>301.14</Price2>
@@ -35288,7 +35318,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2028-11-01</Miad>
 <Price>1147.41</Price>
 <Price2>1356.24</Price2>
@@ -36517,7 +36547,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>203.15</Price>
 <Price2>280.94</Price2>
@@ -39602,7 +39632,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>247</Stock>
+<Stock>246</Stock>
 <Miad>2030-04-01</Miad>
 <Price>78.12</Price>
 <Price2>127.09</Price2>
@@ -40757,21 +40787,21 @@
 <Image3>https://www.farmaneva.com/uploads/urunler/sesu-tuy-dokucu-krem-sprey-150-ml-hasas-ciltler-10333.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/sesu-tuy-dokucu-krem-sprey-150-ml-hasas-ciltler-10334.webp</Image4>
 <Description><![CDATA[<section>
-<p><strong>Sesu Tüy Dökücü Krem Sprey 150 ml - Hassas Ciltler</strong>, sprey formuyla kolay uygulanan, hassas ciltler için geliştirilmiş ağrısız bir tüy dökücü kremdir. Cilde nazik, hızlı ve pratik bir tüy alma deneyimi arayanlar için tasarlanmıştır.</p>
-<h2>Sesu Tüy Dökücü Krem Sprey (Hassas) Özellikleri</h2>
+<p><strong>Sesu T&#252;y D&#246;k&#252;c&#252; Krem Sprey 150 ml - Hassas Ciltler</strong>, sprey formuyla kolay uygulanan, hassas ciltler i&#231;in geli&#351;tirilmi&#351; a&#287;r&#305;s&#305;z bir t&#252;y d&#246;k&#252;c&#252; kremdir. Cilde nazik, h&#305;zl&#305; ve pratik bir t&#252;y alma deneyimi arayanlar i&#231;in tasarlanm&#305;&#351;t&#305;r.</p>
+<h2>Sesu T&#252;y D&#246;k&#252;c&#252; Krem Sprey (Hassas) &#214;zellikleri</h2>
 <ul>
-<li>Sprey formuyla kolay ve eşit uygulama sağlar.</li>
-<li>Hassas ciltler için geliştirilmiş nazik formüle sahiptir.</li>
-<li>E vitamini ve panthenol ile cildi nemlendirmeye yardımcı olur.</li>
-<li>Boswellia serrata içeriğiyle cilt tahrişini azaltmaya destek olur.</li>
-<li>Bacak, kol, koltuk altı ve bikini bölgesinde kullanılabilir.</li>
-<li>150 ml ambalajıyla uzun ömürlü kullanım sunar.</li>
+<li>Sprey formuyla kolay ve e&#351;it uygulama sa&#287;lar.</li>
+<li>Hassas ciltler i&#231;in geli&#351;tirilmi&#351; nazik form&#252;le sahiptir.</li>
+<li>E vitamini ve panthenol ile cildi nemlendirmeye yard&#305;mc&#305; olur.</li>
+<li>Boswellia serrata i&#231;eri&#287;iyle cilt tahri&#351;ini azaltmaya destek olur.</li>
+<li>Bacak, kol, koltuk alt&#305; ve bikini b&#246;lgesinde kullan&#305;labilir.</li>
+<li>150 ml ambalaj&#305;yla uzun &#246;m&#252;rl&#252; kullan&#305;m sunar.</li>
 </ul>
-<h2>Nasıl Kullanılır?</h2>
-<p>Cilde tüyleri kapatacak şekilde püskürtün, yayın ve 3-6 dakika bekleyin. Küçük bir alanı kontrol ettikten sonra tüyleri spatulayla temizleyip durulayın (en fazla 10 dakika).</p>
-<h2>Uyarılar</h2>
-<p>Yalnızca harici kullanım içindir. Yaralı, tahriş olmuş, güneş yanığı olan ya da son 72 saatte tıraş edilmiş ciltte kullanmayın. Yüz, genital bölge ve göğüste kullanmayın. İlk kullanımdan önce küçük bir bölgede deneyin. Çocukların erişemeyeceği yerde saklayın.</p>
-<p>Hassas ciltlerde pratik bir tüy dökücü arayanlar Sesu Tüy Dökücü Krem Sprey'i Farmaneva güvencesiyle edinebilir.</p>
+<h2>Nas&#305;l Kullan&#305;l&#305;r?</h2>
+<p>Cilde t&#252;yleri kapatacak &#351;ekilde p&#252;sk&#252;rt&#252;n, yay&#305;n ve 3-6 dakika bekleyin. K&#252;&#231;&#252;k bir alan&#305; kontrol ettikten sonra t&#252;yleri spatulayla temizleyip durulay&#305;n (en fazla 10 dakika).</p>
+<h2>Uyar&#305;lar</h2>
+<p>Yaln&#305;zca harici kullan&#305;m i&#231;indir. Yaral&#305;, tahri&#351; olmu&#351;, g&#252;ne&#351; yan&#305;&#287;&#305; olan ya da son 72 saatte t&#305;ra&#351; edilmi&#351; ciltte kullanmay&#305;n. Y&#252;z, genital b&#246;lge ve g&#246;&#287;&#252;ste kullanmay&#305;n. &#304;lk kullan&#305;mdan &#246;nce k&#252;&#231;&#252;k bir b&#246;lgede deneyin. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p>
+<p>Hassas ciltlerde pratik bir t&#252;y d&#246;k&#252;c&#252; arayanlar Sesu T&#252;y D&#246;k&#252;c&#252; Krem Sprey'i Farmaneva g&#252;vencesiyle edinebilir.</p>
 </section>]]></Description>
 </Product>
 <Product>
@@ -41900,7 +41930,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2027-05-01</Miad>
 <Price>764.91</Price>
 <Price2>914.90</Price2>
@@ -42780,7 +42810,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2028-03-01</Miad>
 <Price>1018.22</Price>
 <Price2>1207.18</Price2>
@@ -43821,7 +43851,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>53</Stock>
+<Stock>55</Stock>
 <Miad>2027-07-01</Miad>
 <Price>279.56</Price>
 <Price2>354.89</Price2>
@@ -51111,7 +51141,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2028-01-01</Miad>
 <Price>295.71</Price>
 <Price2>373.53</Price2>
@@ -51659,7 +51689,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>29</Stock>
 <Miad>2029-03-01</Miad>
 <Price>250.66</Price>
 <Price2>321.55</Price2>
@@ -53678,15 +53708,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -61031,7 +61061,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>45</Stock>
+<Stock>43</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -66613,7 +66643,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tens Cihazı Aksesuarları]]></category>
 <Tax>10</Tax>
-<Stock>265</Stock>
+<Stock>261</Stock>
 <Miad>2027-11-01</Miad>
 <Price>55.17</Price>
 <Price2>100.24</Price2>
@@ -67653,7 +67683,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>26</Stock>
+<Stock>27</Stock>
 <Miad>2029-03-01</Miad>
 <Price>354.36</Price>
 <Price2>450.25</Price2>
@@ -67828,7 +67858,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2028-01-01</Miad>
 <Price>567.71</Price>
 <Price2>687.37</Price2>
@@ -69748,7 +69778,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>34</Stock>
 <Miad>2029-09-01</Miad>
 <Price>378.25</Price>
 <Price2>468.76</Price2>
@@ -70648,7 +70678,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Yarabandı]]></subCategory>
 <Tax>10</Tax>
-<Stock>202</Stock>
+<Stock>201</Stock>
 <Miad>2031-09-01</Miad>
 <Price>67.06</Price>
 <Price2>114.15</Price2>
@@ -71937,7 +71967,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>28</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -72381,7 +72411,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>136</Stock>
+<Stock>128</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -72790,7 +72820,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>8</Stock>
 <Miad>2028-06-01</Miad>
 <Price>186.91</Price>
 <Price2>247.99</Price2>
@@ -72870,7 +72900,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -73750,7 +73780,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-07-01</Miad>
 <Price>395.16</Price>
 <Price2>488.27</Price2>
@@ -80297,7 +80327,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2029-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -84280,7 +84310,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2029-04-01</Miad>
 <Price>73.87</Price>
 <Price2>127.33</Price2>
