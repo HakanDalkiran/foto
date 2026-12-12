@@ -14,7 +14,7 @@ FRMNV00014,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-D
 FRMNV00015,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-B
 FRMNV00016,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 FRMNV00017,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
-FRMNV00018,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
+FRMNV00018,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00019,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV00020,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV00021,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-B
@@ -317,7 +317,7 @@ FRMNV00353,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takvi
 FRMNV00354,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00356,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
 FRMNV00357,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
-FRMNV00358,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
+FRMNV00358,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00362,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00364,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
 FRMNV00365,Kişisel Bakım > Deodorant & Parfüm > Kolonya,479,Kişisel Bakım,G-B
@@ -619,7 +619,7 @@ FRMNV00679,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00680,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00681,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00682,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
-FRMNV00683,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
+FRMNV00683,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
 FRMNV00684,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV00686,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 FRMNV00687,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
@@ -1140,7 +1140,7 @@ FRMNV01233,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vita
 FRMNV01234,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV01235,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-C
 FRMNV01236,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
-FRMNV01237,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-C
+FRMNV01237,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV01238,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-A
 FRMNV01241,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-B
 FRMNV01242,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-A
@@ -2148,7 +2148,7 @@ CC21-4005900253330,Cilt Bakımı > Güneş Bakımı > Güneş Losyon & Sprey,284
 CC21-4005900253972,Cilt Bakımı > Güneş Bakımı > Güneş Losyon & Sprey,2844,Cilt Bakımı,G-C
 CC21-4006000246031,Cilt Bakımı > Güneş Bakımı > Güneş Kremi,2844,Cilt Bakımı,G-A
 CC21-4005900467898,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
-CC21-8699177823127,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-D
+CC21-8699177823127,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-B
 CC21-8699177824438,Anne & Bebek > Bebek Bakımı > Bebek Yağı,6104,Anne & Bebek,G-B
 CC21-8699177824490,Kişisel Bakım > Deodorant & Parfüm > Parfüm,479,Kişisel Bakım,G-D
 CC21-8699177824506,Medikal Ürünler > Medikal Krem & Sprey,491,Medikal Ürünler,G-B
@@ -2482,6 +2482,7 @@ FRMNV02224,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
 FRMNV02351,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-C
+FRMNV02352,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
