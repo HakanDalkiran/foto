@@ -5935,8 +5935,8 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Şurup]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2026-11-01</Miad>
+<Stock>3</Stock>
+<Miad>2028-02-01</Miad>
 <Price>278.19</Price>
 <Price2>353.32</Price2>
 <Price3>353.32</Price3>
@@ -5945,7 +5945,7 @@
 <Price6>345.33</Price6>
 <Price7>560.75</Price7>
 <Price8>520.55</Price8>
-<Price9>345.32</Price9>
+<Price9>450.00</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL4SM</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00170</SaticiStokKodu>
@@ -12475,11 +12475,11 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2027-09-01</Miad>
-<Price>600.00</Price>
+<Stock>1</Stock>
+<Miad>2028-06-01</Miad>
+<Price>550.00</Price>
 <Price2>724.62</Price2>
-<Price3>724.62</Price3>
+<Price3>699.00</Price3>
 <Price4>760.13</Price4>
 <Price5>751.50</Price5>
 <Price6>737.67</Price6>
@@ -21106,7 +21106,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Medikal Krem & Sprey]]></category>
 <Tax>10</Tax>
-<Stock>15</Stock>
+<Stock>10</Stock>
 <Miad>2027-03-01</Miad>
 <Price>400.00</Price>
 <Price2>700.00</Price2>
