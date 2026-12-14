@@ -2286,7 +2286,6 @@ FRMNV02183,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-C
 FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02185,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02186,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
-FRMNV02187,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV02188,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02189,Cilt Bakımı > Yüz Bakımı > Yağlı & Akneli Ciltler İçin Nemlendirici,2592,Cilt Bakımı,G-C
 FRMNV02190,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
@@ -2429,7 +2428,7 @@ FRMNV02329,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 CC21-8699910802433,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-C
 FRMNV02330,Kişisel Bakım > Deodorant & Parfüm > Roll On,484,Kişisel Bakım,G-B
 FRMNV02331,Cilt Bakımı > Yüz Bakımı > Maske & Peeling,6262,Cilt Bakımı,G-B
-CC21-8681161100017,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
+CC21-8681161100017,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-D
 FRMNV02332,Cilt Bakımı > Yüz Bakımı,567,Cilt Bakımı,G-C
 FRMNV02333,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-C
 FRMNV02334,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-C
@@ -2464,6 +2463,7 @@ CC21-7640178392090,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitami
 CC21-8685276883261,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,Kişisel Bakım,G-A
 CC21-8685276883278,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,Kişisel Bakım,G-A
 FRMNV02350,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
+FRMNV02187,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 CC21-8699037121110,Kişisel Bakım > Kadın Hijyen Ürünleri > Gebelik Testi,1680,Kişisel Bakım,G-B
 FRMNV02218,Kişisel Bakım > Saç Bakımı > Saç Boyası,2814,Kişisel Bakım,G-D
 FRMNV02231,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
