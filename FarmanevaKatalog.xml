@@ -3814,7 +3814,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6525,7 +6525,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>150</Stock>
+<Stock>148</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -14969,7 +14969,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad></Miad>
 <Price>120.44</Price>
 <Price2>182.66</Price2>
@@ -16011,7 +16011,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>24</Stock>
 <Miad>2029-01-01</Miad>
 <Price>657.81</Price>
 <Price2>791.33</Price2>
@@ -20793,7 +20793,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>86</Stock>
+<Stock>85</Stock>
 <Miad>2029-03-01</Miad>
 <Price>537.12</Price>
 <Price2>652.07</Price2>
@@ -32789,7 +32789,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>59</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -36333,7 +36333,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Parfüm]]></subCategory>
 <Tax>20</Tax>
-<Stock>48</Stock>
+<Stock>47</Stock>
 <Miad></Miad>
 <Price>284.66</Price>
 <Price2>377.79</Price2>
@@ -43097,7 +43097,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-05-01</Miad>
 <Price>265.20</Price>
 <Price2>345.95</Price2>
@@ -71752,7 +71752,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>13</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -72196,7 +72196,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>112</Stock>
+<Stock>107</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -85232,7 +85232,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>19</Stock>
 <Miad>2029-04-01</Miad>
 <Price>295.80</Price>
 <Price2>373.63</Price2>
