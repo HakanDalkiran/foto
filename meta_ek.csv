@@ -2430,7 +2430,7 @@ FRMNV02329,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 CC21-8699910802433,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-C
 FRMNV02330,Kişisel Bakım > Deodorant & Parfüm > Roll On,484,Kişisel Bakım,G-B
 FRMNV02331,Cilt Bakımı > Yüz Bakımı > Maske & Peeling,6262,Cilt Bakımı,G-B
-CC21-8681161100017,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-D
+CC21-8681161100017,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
 FRMNV02332,Cilt Bakımı > Yüz Bakımı,567,Cilt Bakımı,G-C
 FRMNV02333,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-C
 FRMNV02334,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-C
@@ -2466,6 +2466,8 @@ CC21-8685276883261,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampua
 CC21-8685276883278,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,Kişisel Bakım,G-A
 FRMNV02350,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02352,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
+FRMNV02353,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
+FRMNV02354,Vitamin & Takviye > Genel Takviye Edici Gıda,525,Vitamin & Takviye,G-C
 FRMNV02187,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV02218,Kişisel Bakım > Saç Bakımı > Saç Boyası,2814,Kişisel Bakım,G-D
 FRMNV02231,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
@@ -2482,12 +2484,10 @@ FRMNV02224,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
 FRMNV02351,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-C
-FRMNV02353,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 CC21-8681291340536,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
-FRMNV02354,Vitamin & Takviye > Genel Takviye Edici Gıda,525,Vitamin & Takviye,G-C
 CC21-8680176001432,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 YI100-071603150003,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
 YI100-071603163195,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
