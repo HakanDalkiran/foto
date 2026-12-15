@@ -5306,7 +5306,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>322.91</Price>
 <Price2>423.24</Price2>
@@ -6357,7 +6357,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>764.91</Price>
 <Price2>948.43</Price2>
@@ -10871,7 +10871,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>63</Stock>
+<Stock>66</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -16011,7 +16011,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>12</Stock>
 <Miad>2029-01-01</Miad>
 <Price>657.81</Price>
 <Price2>791.33</Price2>
@@ -16164,36 +16164,6 @@
 <p>Bu bir t&#305;bbi cihazd&#305;r ve t&#305;bbi te&#351;his veya tedavinin yerini tutmaz; kullan&#305;m &#246;ncesi k&#305;lavuzu okuyun. Yaln&#305;zca haricen kullan&#305;l&#305;r, &#351;ikayetler s&#252;rer veya kanama olursa hekiminize ba&#351;vurun.</p>
 <p>Hemopropin Merhem, Farmaneva g&#252;vencesiyle sunulur.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00451]]></Product_code>
-<Barcode>8689415912812</Barcode>
-<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
-<Brand><![CDATA[Hhs]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
-<Tax>1</Tax>
-<Stock>118</Stock>
-<Miad>2029-07-01</Miad>
-<Price>440.00</Price>
-<Price2>1100.00</Price2>
-<Price3>798.00</Price3>
-<Price4>1100.00</Price4>
-<Price5>1100.00</Price5>
-<Price6>1100.00</Price6>
-<Price7>1100.00</Price7>
-<Price8>1100.00</Price8>
-<Price9>1100.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8689415912812</HepsiburadaSku>
-<SaticiStokKodu>8689415912812</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
-<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
@@ -20662,7 +20632,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -25578,7 +25548,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2028-11-01</Miad>
 <Price>1316.57</Price>
 <Price2>1551.42</Price2>
@@ -27628,7 +27598,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>13</Stock>
 <Miad>2027-04-01</Miad>
 <Price>291.46</Price>
 <Price2>368.62</Price2>
@@ -32227,7 +32197,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2029-02-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -32819,7 +32789,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>57</Stock>
+<Stock>64</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -34504,15 +34474,15 @@
 <Tax>1</Tax>
 <Stock>12</Stock>
 <Miad>2030-01-01</Miad>
-<Price>299.44</Price>
-<Price2>377.83</Price2>
-<Price3>377.83</Price3>
-<Price4>382.53</Price4>
-<Price5>375.05</Price5>
-<Price6>371.23</Price6>
-<Price7>591.23</Price7>
-<Price8>550.17</Price8>
-<Price9>371.23</Price9>
+<Price>329.71</Price>
+<Price2>412.76</Price2>
+<Price3>412.76</Price3>
+<Price4>420.56</Price4>
+<Price5>412.96</Price5>
+<Price6>408.13</Price6>
+<Price7>634.66</Price7>
+<Price8>592.38</Price8>
+<Price9>408.13</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKRQ1</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00956</SaticiStokKodu>
@@ -39513,7 +39483,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>199</Stock>
+<Stock>239</Stock>
 <Miad>2030-07-01</Miad>
 <Price>108.72</Price>
 <Price2>162.88</Price2>
@@ -41571,35 +41541,6 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/sjomann-s-omega-3-high-30-cignenebilir-jel-tablet-10363.webp</Image1>
 <Description><![CDATA[<section><p><strong>Sjomann’s Omega-3 High Çiğnenebilir Jel 30 Adet</strong>, omega-3 yağ asitleri ve D3 vitamini içeren, çiğnenebilir jel formunda bir takviye edici gıdadır. Şekersiz formülüyle kapsül yutmak yerine çiğnenebilir bir form tercih edenler için hazırlanmıştır; kutuda 30 adet çiğnenebilir jel bulunur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Omega-3 yağ asitleri içerir</li><li>D3 vitamini içerir</li><li>Şekersizdir</li><li>Çiğnenebilir jel formundadır</li><li>Porsiyon başına miktarlar ambalaj etiketinde yer alır</li><li>Kutuda 30 adet çiğnenebilir jel bulunur</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı için ambalaj üzerindeki talimatı izleyin. Jeli iyice çiğneyerek tüketin. Kullanım şekli hakkında sorunuz varsa eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Balık içerir; balık alerjisi olanlar kullanmamalıdır. Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Sjomann’s Omega-3 High Çiğnenebilir Jel 30 Adet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01142]]></Product_code>
-<Barcode>7613287246981</Barcode>
-<Name><![CDATA[SMA Comfort 1 Bebek Sütü 400 gr]]></Name>
-<Brand><![CDATA[Sma]]></Brand>
-<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
-<category><![CDATA[Beslenme]]></category>
-<subCategory><![CDATA[Bebek Maması]]></subCategory>
-<Tax>1</Tax>
-<Stock>4</Stock>
-<Miad>2028-03-01</Miad>
-<Price>679.91</Price>
-<Price2>816.83</Price2>
-<Price3>816.83</Price3>
-<Price4>860.52</Price4>
-<Price5>851.59</Price5>
-<Price6>835.09</Price6>
-<Price7>1137.10</Price7>
-<Price8>935.71</Price8>
-<Price9>835.09</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQL9MO</HepsiburadaSku>
-<SaticiStokKodu>FRMNV01142</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/sma-comfort-1-bebek-sutu-400-gr-10366.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/7613287246981-1_53dlg.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/7613287246981-2_ruf2w.webp</Image3>
-<Description><![CDATA[<section><p><strong>Sma Comfort 1 Numara 400 gr</strong>, 0-6 aylık bebekler için hazırlanmış, peynir altı suyu ve kazein proteinleri, prebiyotik lifler (FOS ve GOS), DHA ve Limosilactobacillus reuteri kültürü içeren bir başlangıç bebek sütüdür. Ürün tek kutuda 400 gr toz bebek sütü olarak sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>0-6 ay dönemine yönelik başlangıç bebek sütü</li><li>Peynir altı suyu ve kazein proteinleri (70/30 oran)</li><li>Prebiyotik lifler (FOS ve GOS) içerir</li><li>DHA ve ARA yağ asitlerini içerir</li><li>Limosilactobacillus reuteri kültürü içerir</li><li>Temel vitamin ve mineralleri içerir</li><li>Kutuda 400 gr toz bebek sütü bulunur</li><li>Süt ve soya içerir</li></ul><h2>Nasıl Kullanılır?</h2><p>Kaynatılıp uygun sıcaklığa getirilmiş su ile, ambalajdaki tabloda belirtilen ölçü ve oranlara göre hazırlanır. Her öğün için taze mama hazırlayın ve bekleyen mamayı kullanmayın; kesin hazırlama miktarı ve öğün sayısı için kutu üzerindeki kullanım talimatını izleyin.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en iyi besindir; bu ürünü kullanmadan önce doktor, ebe veya sağlık danışmanınıza başvurun. Yanlış hazırlama ve saklama bebeğin sağlığını olumsuz etkileyebilir; hazırlama talimatına titizlikle uyun ve açılmış kutuyu belirtilen sürede tüketin.</p><h2>Sık Sorulan Sorular</h2><h3>SMA Comfort 1 hangi yaş dönemi için uygundur?</h3><p>0-6 aylık bebeklere yönelik bir başlangıç bebek sütüdür. Kullanmadan önce doktor, ebe veya sağlık danışmanınıza başvurmanız önerilir.</p><h3>İçeriğinde neler var?</h3><p>Peynir altı suyu ve kazein proteinleri, prebiyotik lifler (FOS ve GOS), DHA, ARA, Limosilactobacillus reuteri kültürü ile vitamin ve mineraller içerir.</p><p>SMA Comfort 1 Bebek Sütü 400 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01144]]></Product_code>
@@ -43730,7 +43671,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2027-12-01</Miad>
 <Price>339.06</Price>
 <Price2>423.54</Price2>
@@ -47409,7 +47350,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>10</Tax>
-<Stock>4</Stock>
+<Stock>10</Stock>
 <Miad>2029-04-01</Miad>
 <Price>401.11</Price>
 <Price2>504.94</Price2>
@@ -65072,7 +65013,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2027-11-01</Miad>
 <Price>781.91</Price>
 <Price2>934.52</Price2>
@@ -65816,7 +65757,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad>2027-06-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -68699,7 +68640,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Sporcu Ürünleri]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-09-01</Miad>
 <Price>611.91</Price>
 <Price2>738.37</Price2>
@@ -68926,7 +68867,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>40</Stock>
+<Stock>41</Stock>
 <Miad>2027-09-01</Miad>
 <Price>554.64</Price>
 <Price2>684.55</Price2>
@@ -69848,7 +69789,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>13</Stock>
 <Miad>2029-01-01</Miad>
 <Price>223.54</Price>
 <Price2>290.25</Price2>
@@ -71811,7 +71752,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -72255,7 +72196,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>114</Stock>
+<Stock>112</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
