@@ -27165,7 +27165,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>119.00</Price>
 <Price2>180.95</Price2>
@@ -27462,7 +27462,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -60877,7 +60877,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>30</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -81599,7 +81599,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2029-10-01</Miad>
 <Price>202.22</Price>
 <Price2>265.65</Price2>
@@ -86450,7 +86450,11 @@
 <HepsiburadaSku>HBCV0000OH422S</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02190</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/3600542661706-0_z8kwf.jpg</Image1>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/garnier-salisilik-micellar-makyaj-temizleme-suyu-400-ml-55081.jpg</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/garnier-salisilik-micellar-makyaj-temizleme-suyu-400-ml-55176.jpg</Image2>
+<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/garnier-salisilik-micellar-makyaj-temizleme-suyu-400-ml-55304.jpg</Image3>
+<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/garnier-salisilik-micellar-makyaj-temizleme-suyu-400-ml-55305.jpg</Image4>
+<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/garnier-salisilik-micellar-makyaj-temizleme-suyu-400-ml-55453.jpg</Image5>
 <Description><![CDATA[<section><p><strong>Garnier Salisilik Micellar Makyaj Temizleme Suyu 400 ml</strong>, Garnier'in salisilik asit içeren, yüz, göz ve dudaklardaki makyaj ve kirin ovalamadan temizlenmesi için tasarlanmış 400 ml'lik micellar temizleme suyudur. Durulama gerektirmeyen formülü günlük temizlik rutininde pamukla kullanılır.</p><h2>Salisilik Micellar Temizleme Suyu Özellikleri</h2><ul><li>Formülünde salisilik asit, gliserin ve askorbil glukozit bulunur.</li><li>Micellar teknolojisiyle makyajı ve günlük kiri ovalamadan temizlemek üzere tasarlanmıştır.</li><li>Yüz, göz ve dudak bölgesinde kullanılabilir.</li><li>Durulama gerektirmez; pamukla uygulanır.</li><li>Yağlı ve karma ciltlere yönelik Garnier Salisilik serisindendir.</li><li>400 ml'lik ekonomik şişe boyutundadır.</li><li>Tekrar kullanılabilir pamuklarla birlikte kullanılabilir.</li><li>Alkol denat. içerir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Pamuğa uygun miktarda dökün. Yüz, göz ve dudaklara ovalamadan uygulayın. Durulamaya gerek yoktur; günde iki kez kullanılabilir.</p><h2>Uyarılar</h2><p>Yalnızca dış kullanım içindir. Gözle temasında bol suyla yıkayın. Tahriş görülürse kullanımı bırakın. Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın.</p><p>Garnier Salisilik Micellar Makyaj Temizleme Suyu 400 ml Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
