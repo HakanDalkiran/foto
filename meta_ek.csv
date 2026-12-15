@@ -823,7 +823,6 @@ FRMNV00889,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-A
 FRMNV00890,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-A
 FRMNV00891,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 FRMNV00892,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
-FRMNV00893,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-A
 FRMNV00894,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV00895,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-B
 FRMNV00896,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-D
@@ -1141,9 +1140,7 @@ FRMNV01233,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vita
 FRMNV01234,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV01235,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-C
 FRMNV01236,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
-FRMNV01237,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV01238,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-A
-FRMNV01240,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-D
 FRMNV01241,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-B
 FRMNV01242,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-A
 FRMNV01243,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-A
@@ -1354,6 +1351,7 @@ FRMNV01462,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakı
 FRMNV01463,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV01464,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-A
 FRMNV01465,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV01466,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 FRMNV01468,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV01469,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
 FRMNV01470,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Yağlar,525,Vitamin & Takviye,G-B

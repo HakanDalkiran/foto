@@ -131,7 +131,7 @@
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <subCategory><![CDATA[Spacer]]></subCategory>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
@@ -1887,7 +1887,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>5</Stock>
 <Miad>2027-10-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -6553,7 +6553,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>153</Stock>
+<Stock>149</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -10899,7 +10899,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>68</Stock>
+<Stock>66</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -16020,7 +16020,7 @@
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <subCategory><![CDATA[Şeker Ölçüm Çubukları]]></subCategory>
 <Tax>10</Tax>
-<Stock>52</Stock>
+<Stock>51</Stock>
 <Miad></Miad>
 <Price>371.36</Price>
 <Price2>470.14</Price2>
@@ -27685,7 +27685,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2029-05-01</Miad>
 <Price>231.88</Price>
 <Price2>299.88</Price2>
@@ -32110,7 +32110,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2027-08-01</Miad>
 <Price>403.75</Price>
 <Price2>498.19</Price2>
@@ -32952,7 +32952,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>76</Stock>
+<Stock>74</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -33070,7 +33070,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>62</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33200,7 +33200,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-04-01</Miad>
 <Price>560.04</Price>
 <Price2>678.52</Price2>
@@ -34799,7 +34799,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Şurup]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad>2028-04-01</Miad>
 <Price>152.91</Price>
 <Price2>208.76</Price2>
@@ -44477,34 +44477,6 @@
 </section><p>Takviye edici gıdadır. İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız; çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV01237]]></Product_code>
-<Barcode>3662042005282</Barcode>
-<Name><![CDATA[Thea Resvega 60 Kapsül]]></Name>
-<Brand><![CDATA[Thea]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Göz Sağlığı]]></category>
-<Tax>1</Tax>
-<Stock>4</Stock>
-<Miad>2027-04-01</Miad>
-<Price>790.41</Price>
-<Price2>978.47</Price2>
-<Price3>978.47</Price3>
-<Price4>1036.52</Price4>
-<Price5>1027.05</Price5>
-<Price6>1005.89</Price6>
-<Price7>1338.09</Price7>
-<Price8>1275.99</Price8>
-<Price9>969.81</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQL43H</HepsiburadaSku>
-<SaticiStokKodu>FRMNV01237</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/thea-resvega-60-kapsul-10505.webp</Image1>
-<Description><![CDATA[<section><p><strong>Thea Resvega 60 Kapsül</strong>, resveratrol, lutein, zeaksantin, omega-3 yağ asitleri, vitamin ve mineralleri bir araya getiren bir takviye edici gıdadır. Göze yönelik bileşenleri günlük beslenmesinde tek üründe almak isteyen yetişkinler için hazırlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>60 kapsüllük ambalaj</li><li>Lutein, zeaksantin ve resveratrol içeren formül</li><li>DHA ve EPA içeren omega-3 yağ asitleri</li><li>C ve E vitaminleri ile çinko ve bakır mineralleri</li><li>Günde 2 kapsül kullanımda bir aylık miktar</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için günde 2 kapsül, tercihen yemekle birlikte bir bardak su ile alınması tavsiye edilir. Miktarlar ve tam içerik listesi için ürün ambalajındaki etiketi inceleyin.</p>
-<p>Günlük kullanım düzenini <a href="https://www.farmaneva.com/resvega-nasil-kullanilir">Resvega nasıl kullanılır</a> yazımızda bulabilirsiniz.</p>
-<h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Thea Resvega 60 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV01238]]></Product_code>
 <Barcode>3662042002847</Barcode>
 <Name><![CDATA[Thea Thealoz Duo Gel 30 Flakon]]></Name>
@@ -44530,33 +44502,6 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/thea-thealoz-duo-gel-30-flakon-10506.webp</Image1>
 <Description><![CDATA[<section><p><strong>Thea Thealoz Duo Gel 30 Flakon</strong>, trehaloz, sodyum hiyalüronat ve karbomer içeren, koruyucu madde içermeyen tek doz bir göz jelidir. Göz yüzeyini nemlendirmeye ve kayganlaştırmaya yardımcı olur; yoğun jel yapısı uzun süreli konfor arayanlar için pratik bir seçenek sunar.</p><h2>Öne Çıkan Özellikler</h2><ul><li>%3 trehaloz içerir.</li><li>%0,15 sodyum hiyalüronat içerir.</li><li>%0,25 karbomer içeren jel formundadır.</li><li>Koruyucu madde içermez.</li><li>Her biri 0,4 gram olan 30 tek doz flakon içerir.</li><li>Tek doz flakonlar açıldıktan sonra tekrar kullanılmaz.</li></ul><h2>Nasıl Kullanılır?</h2><p>Elleri yıkadıktan sonra tek doz flakonu açın ve alt göz kapağını hafifçe aşağı çekerek göz ile kapak arasına 1 damla uygulayın. Kullanım sıklığı için ürünün kullanma talimatını veya göz doktorunun önerisini esas alın.</p><h2>Uyarılar</h2><p>Kullanmadan önce kullanım kılavuzunu okuyun. Yalnızca göze uygulamak içindir. Jel kısa süreli bulanık görmeye neden olabileceğinden görüş netleşene kadar araç kullanmayın. Kontakt lens kullanımı ve başka göz ürünleriyle uygulama aralığı için kullanma talimatını izleyin. Açılan flakonu tekrar kullanmayın. </p><h2>Sık Sorulan Sorular</h2><h3>Thealoz Duo Gel içeriğinde neler var?</h3><p>%3 trehaloz, %0,15 sodyum hiyalüronat ve %0,25 karbomer içerir. Koruyucu madde içermez.</p><h3>Thealoz Duo Gel flakon kaç adet ve nasıl kullanılır?</h3><p>Kutuda her biri 0,4 gram olan 30 tek doz flakon bulunur. Flakon açılıp alt göz kapağı hafifçe aşağı çekilerek göz ile kapak arasına 1 damla uygulanır; açılan flakon tekrar kullanılmaz.</p><p>Thea Thealoz Duo Gel 30 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01240]]></Product_code>
-<Barcode>3662042004193</Barcode>
-<Name><![CDATA[Thea Thealoz Duo Göz Damlası 10 ml]]></Name>
-<Brand><![CDATA[Thea]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Göz Bakımı]]></category>
-<subCategory><![CDATA[Göz Damlası]]></subCategory>
-<Tax>10</Tax>
-<Stock>48</Stock>
-<Miad>2028-05-01</Miad>
-<Price>413.94</Price>
-<Price2>519.95</Price2>
-<Price3>519.95</Price3>
-<Price4>539.26</Price4>
-<Price5>530.39</Price5>
-<Price6>521.56</Price6>
-<Price7>800.93</Price7>
-<Price8>747.92</Price8>
-<Price9>521.56</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>3662042004193</HepsiburadaSku>
-<SaticiStokKodu>3662042004193</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/thea-thealoz-duo-goz-damlasi-10-ml-10508.webp</Image1>
-<Description><![CDATA[<section><p><strong>Thea Thealoz Duo Göz Damlası 10 ml</strong>, %3 trehaloz ve %0,15 sodyum hiyalüronat içeren, koruyucu madde bulunmayan bir göz damlasıdır. Kuru ve gergin hisseden gözler için hazırlanmıştır; 10 ml'lik şişede sunulur ve gün içinde ihtiyaca göre kullanılabilir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>%3 trehaloz içerir</li><li>%0,15 sodyum hiyalüronat ile göz yüzeyini nemlendirmeye yönelik formül</li><li>Koruyucu madde bulunmaz</li><li>Kontakt lenslerle uyumludur</li><li>10 ml'lik pratik şişede sunulur</li><li>Gün içinde ihtiyaca göre kullanılabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Uygulamadan önce ellerinizi iyice yıkayın. Başınızı hafifçe geriye eğip alt göz kapağınızı nazikçe aşağı çekin. Her göze 1 damla, günde 4-6 kez damlatılır. Ambalajdaki ve kullanım kılavuzundaki talimatlara uyun.</p><h2>Uyarılar</h2><p>Yalnızca göze uygulama içindir. Damlalık ucunun göze veya başka bir yüzeye temas etmemesine dikkat edin. Şişeyi açtıktan sonra ambalajda belirtilen süre içinde kullanın. Bileşenlerine hassasiyeti olanlar kullanmamalıdır. Gözde kalıcı kızarıklık ya da görme değişikliği olursa kullanımı bırakıp bir göz hekimine danışın. Çocukların erişemeyeceği yerde saklayın.</p><p>Thea Thealoz Duo Göz Damlası 10 ml ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01241]]></Product_code>
@@ -50766,7 +50711,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>36</Stock>
+<Stock>35</Stock>
 <Miad>2029-04-01</Miad>
 <Price>415.56</Price>
 <Price2>521.85</Price2>
@@ -51719,6 +51664,56 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/ocean-extramag-90-tablet-11278.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/ocean-extramag-90-tablet-11279.webp</Image2>
 <Description><![CDATA[<section><p><strong>Ocean Extramag 90 Tablet</strong>, sitrat, bisglisinat ve malat olmak üzere üç farklı magnezyum formunu bir arada içeren bir takviye edici gıdadır.</p><h2>Ocean Extramag 90 Tablet Özellikleri</h2><ul><li>90 tabletlik ambalajda sunulur.</li><li>Magnezyum sitrat, magnezyum bisglisinat ve magnezyum malat içerir.</li><li>Tablet başına toplam 200 mg elementel magnezyum sağlar.</li><li>Elementel magnezyumun 100 mg'ı sitrattan, 50 mg'ı bisglisinattan, 50 mg'ı malattan gelir.</li><li>Magnezyum, normal kas fonksiyonuna katkıda bulunur.</li><li>Magnezyum, yorgunluk ve bitkinliğin azalmasına katkıda bulunur.</li><li>Magnezyum, normal sinir sistemi fonksiyonuna katkıda bulunur.</li><li>11 yaş ve üzeri bireylere yöneliktir.</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler için tavsiye edilen günlük miktar, tok karnına günde 1 tablettir; bir bardak su ile alınabilir. Ambalaj üzerindeki talimatı izleyin ve önerilen günlük miktarı aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük miktarı aşmayın. Böbrek rahatsızlığı olanlar, sürekli ilaç kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Çocukların erişemeyeceği yerde saklayın.</p><p>Sitrat, bisglisinat ve malat formlu magnezyum arayanlar Ocean Extramag'ı Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01466]]></Product_code>
+<Barcode>8697595873724</Barcode>
+<Name><![CDATA[Ocean Gummies Multivitamin Kids 60 Adet Çiğnenebilir Jel]]></Name>
+<Brand><![CDATA[Ocean]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2028-01-01</Miad>
+<Price>464.00</Price>
+<Price2>567.70</Price2>
+<Price3>567.70</Price3>
+<Price4>589.27</Price4>
+<Price5>581.16</Price5>
+<Price6>571.86</Price6>
+<Price7>827.32</Price7>
+<Price8>779.62</Price8>
+<Price9>571.86</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000H0FHYZ</HepsiburadaSku>
+<SaticiStokKodu>8697595873724</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/ocean-gummies-multivitamin-kids-60-cignenebilir-jel-form-11280.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/ocean-gummies-multivitamin-kids-60-cignenebilir-jel-form-11281.webp</Image2>
+<Description><![CDATA[<section>
+<p><strong>Ocean Gummies Multivitamin Kids 60 Adet Çiğnenebilir Jel</strong>, çocuklar için hazırlanmış, çiğnenebilir jel formda multivitamin takviye edici gıdadır.</p>
+<h2>Özellikler</h2>
+<ul>
+<li>9 vitamin ve 3 mineral içerir.</li>
+<li>İnositol içerir.</li>
+<li>Portakal ve çilek aromalıdır.</li>
+<li>Glikoz şurubu içermez.</li>
+<li>Jelatin içermez.</li>
+<li>Yapay tatlandırıcı, koruyucu ve renklendirici içermez.</li>
+<li>Kutuda 60 adet çiğnenebilir jel bulunur.</li>
+</ul>
+<h2>İçerik</h2>
+<p>9 vitamin, 3 mineral ve inositol. Vitamin ve mineral türleri ile miktarları için ürün ambalajındaki içindekiler listesine bakın.</p>
+<h2>Nasıl Kullanılır?</h2>
+<p>Ambalaj üzerinde belirtilen günlük miktar çiğnenerek tüketilir. Çocuklarda kullanmadan önce hekiminize danışın; kullanım sırasında yetişkin gözetiminde olmasına dikkat edin.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal beslenmenin ve sağlıklı yaşam biçiminin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya düzenli ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın. Ambalajı hasarlı ürünü kullanmayın.</p>
+<h2>Sık Sorulan Sorular</h2>
+<p><strong>Ocean Gummies Multivitamin Kids hangi aromalarda?</strong><br>Portakal ve çilek aromalıdır.</p>
+<p><strong>Jelatin içerir mi?</strong><br>Hayır, jelatin içermez.</p>
+<p><strong>Kutuda kaç adet var?</strong><br>60 adet çiğnenebilir jel bulunur.</p>
+</section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01468]]></Product_code>
@@ -53720,15 +53715,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53942,7 +53937,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Tonik]]></subCategory>
 <Tax>20</Tax>
-<Stock>41</Stock>
+<Stock>40</Stock>
 <Miad>2028-04-01</Miad>
 <Price>420.66</Price>
 <Price2>539.39</Price2>
@@ -53971,7 +53966,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>160</Stock>
+<Stock>158</Stock>
 <Miad>2028-01-01</Miad>
 <Price>469.96</Price>
 <Price2>597.97</Price2>
@@ -59053,7 +59048,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>169.91</Price>
 <Price2>241.44</Price2>
@@ -61022,7 +61017,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>32</Stock>
+<Stock>30</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -64886,7 +64881,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2029-10-01</Miad>
 <Price>189.47</Price>
 <Price2>250.94</Price2>
@@ -65246,7 +65241,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2027-07-01</Miad>
 <Price>585.65</Price>
 <Price2>708.07</Price2>
@@ -65546,7 +65541,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2028-05-01</Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -69742,7 +69737,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>3</Stock>
 <Miad>2029-09-01</Miad>
 <Price>378.25</Price>
 <Price2>468.76</Price2>
@@ -69828,7 +69823,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>240</Stock>
+<Stock>239</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -69967,7 +69962,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad>2029-01-01</Miad>
 <Price>223.54</Price>
 <Price2>290.25</Price2>
@@ -70250,7 +70245,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>46</Stock>
+<Stock>44</Stock>
 <Miad>2029-07-01</Miad>
 <Price>197.97</Price>
 <Price2>260.75</Price2>
@@ -72834,7 +72829,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -81156,7 +81151,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>46</Stock>
+<Stock>42</Stock>
 <Miad></Miad>
 <Price>424.91</Price>
 <Price2>544.44</Price2>
@@ -82371,7 +82366,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2029-09-01</Miad>
 <Price>169.15</Price>
 <Price2>240.54</Price2>
@@ -85410,7 +85405,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>20</Stock>
 <Miad>2029-04-01</Miad>
 <Price>295.80</Price>
 <Price2>373.63</Price2>
