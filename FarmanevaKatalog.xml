@@ -27626,7 +27626,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>7</Stock>
 <Miad>2027-04-01</Miad>
 <Price>291.46</Price>
 <Price2>368.62</Price2>
@@ -74149,7 +74149,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>128.66</Price>
 <Price2>169.83</Price2>
@@ -74650,7 +74650,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>270</Stock>
+<Stock>265</Stock>
 <Miad></Miad>
 <Price>36.72</Price>
 <Price2>72.46</Price2>
@@ -77178,9 +77178,9 @@
 <Tax>20</Tax>
 <Stock>370</Stock>
 <Miad></Miad>
-<Price>157.72</Price>
-<Price2>210.82</Price2>
-<Price3>210.82</Price3>
+<Price>157.64</Price>
+<Price2>210.73</Price2>
+<Price3>210.73</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79748,9 +79748,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.48</Price>
-<Price2>148.34</Price2>
-<Price3>148.34</Price3>
+<Price>106.40</Price>
+<Price2>148.25</Price2>
+<Price3>148.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -86320,7 +86320,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>963.06</Price>
 <Price2>1107.71</Price2>
