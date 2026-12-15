@@ -12769,18 +12769,18 @@
 <Brand><![CDATA[Enterogermina]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
-<Tax>1</Tax>
+<Tax>10</Tax>
 <Stock>0</Stock>
 <Miad>2027-08-01</Miad>
 <Price>327.49</Price>
-<Price2>410.19</Price2>
-<Price3>410.19</Price3>
-<Price4>417.77</Price4>
-<Price5>410.18</Price5>
-<Price6>405.43</Price6>
-<Price7>631.47</Price7>
-<Price8>589.28</Price8>
-<Price9>405.43</Price9>
+<Price2>418.82</Price2>
+<Price3>418.82</Price3>
+<Price4>428.12</Price4>
+<Price5>419.62</Price5>
+<Price6>414.06</Price6>
+<Price7>671.90</Price7>
+<Price8>622.99</Price8>
+<Price9>414.06</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL5RA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00358</SaticiStokKodu>
@@ -34528,7 +34528,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad>2030-07-01</Miad>
 <Price>734.00</Price>
 <Price2>879.24</Price2>
@@ -72741,7 +72741,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>207.31</Price>
 <Price2>285.88</Price2>
