@@ -3814,7 +3814,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6525,7 +6525,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>134</Stock>
+<Stock>127</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -10871,7 +10871,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>64</Stock>
+<Stock>65</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -12341,7 +12341,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>1</Stock>
 <Miad>2027-11-01</Miad>
 <Price>764.91</Price>
 <Price2>914.90</Price2>
@@ -12852,7 +12852,7 @@
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
 <Stock>196</Stock>
-<Miad>2027-01-01</Miad>
+<Miad>2027-03-01</Miad>
 <Price>1100.66</Price>
 <Price2>1302.30</Price2>
 <Price3>1302.30</Price3>
@@ -20793,7 +20793,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>85</Stock>
+<Stock>84</Stock>
 <Miad>2029-03-01</Miad>
 <Price>537.12</Price>
 <Price2>652.07</Price2>
@@ -20932,7 +20932,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>50</Stock>
+<Stock>49</Stock>
 <Miad>2029-12-01</Miad>
 <Price>373.91</Price>
 <Price2>463.76</Price2>
@@ -25008,7 +25008,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>0</Stock>
 <Miad>2029-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -27462,7 +27462,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -27598,7 +27598,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2029-05-01</Miad>
 <Price>231.88</Price>
 <Price2>299.88</Price2>
@@ -32685,7 +32685,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2028-09-01</Miad>
 <Price>126.56</Price>
 <Price2>178.36</Price2>
@@ -32769,7 +32769,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>59</Stock>
+<Stock>54</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -32887,7 +32887,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>62</Stock>
+<Stock>60</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -36313,7 +36313,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Parfüm]]></subCategory>
 <Tax>20</Tax>
-<Stock>47</Stock>
+<Stock>46</Stock>
 <Miad></Miad>
 <Price>284.66</Price>
 <Price2>377.79</Price2>
@@ -37329,7 +37329,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>48</Stock>
+<Stock>47</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -37478,7 +37478,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>44</Stock>
+<Stock>43</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -42073,7 +42073,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>26</Stock>
 <Miad>2031-01-01</Miad>
 <Price>1019.07</Price>
 <Price2>1250.43</Price2>
@@ -43670,34 +43670,6 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/supradyn-energy-boost-taef-15-efervesan-tablet-10475.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/supradyn-energy-boost-taef-15-efervesan-tablet-10476.webp</Image2>
 <Description><![CDATA[<section><p><strong>Supradyn Energy Boost 15 Efervesan Tablet</strong>, kafein ve guarana tohumu ekstresi ile vitamin ve mineral içeren, suda çözünen efervesan formda bir takviye edici gıdadır. Günlük rutininde pratik bir efervesan multivitamin arayan yetişkinler için 15 tabletlik kutuda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Tablet başına 75 mg kafein içerir.</li><li>Guarana tohumu ekstresi içerir.</li><li>C, B1, B2, B3, B5, B6, B12 vitaminleri, folik asit ve biyotin içerir.</li><li>Magnezyum ve çinko içerir.</li><li>Suda çözünerek tüketilen efervesan formdadır.</li><li>Kutuda 15 efervesan tablet bulunur.</li></ul><h2>İçerik</h2><p>Bir tablette C vitamini 60 mg, B1 1,4 mg, B2 1,6 mg, B3 18 mg NE, B5 6 mg, B6 2 mg, B12 1 mcg, folik asit 200 mcg, biyotin 150 mcg, magnezyum 100 mg, çinko 5 mg ve kafein 75 mg bulunur. Ayrıntılı içerik için ambalajdaki besin öğesi tablosuna bakın.</p><h2>Nasıl Kullanılır?</h2><p>Günde 1 efervesan tablet, tok karnına bir bardak su (yaklaşık 250 ml) içinde eritilerek içilir. Önerilen günlük kullanım miktarı aşılmamalıdır; ambalajdaki talimatı esas alın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Kafein içerir; başka kafein kaynaklarıyla birlikte alırken miktara dikkat edin. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Kutuda kaç tablet var?</strong><br>Kutuda 15 efervesan tablet bulunur.</p><p><strong>Nasıl tüketilir?</strong><br>Günde 1 tablet, tok karnına yaklaşık 250 ml suda tamamen eritilerek içilir.</p><p>Supradyn Energy Boost 15 Efervesan Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01215]]></Product_code>
-<Barcode>8699546094134</Barcode>
-<Name><![CDATA[Supradyn Focus 30 Tablet]]></Name>
-<Brand><![CDATA[Supradyn]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Vitaminler]]></category>
-<subCategory><![CDATA[Multivitamin]]></subCategory>
-<Tax>1</Tax>
-<Stock>5</Stock>
-<Miad>2027-12-01</Miad>
-<Price>339.06</Price>
-<Price2>423.54</Price2>
-<Price3>423.54</Price3>
-<Price4>432.31</Price4>
-<Price5>424.67</Price5>
-<Price6>419.53</Price6>
-<Price7>648.07</Price7>
-<Price8>605.41</Price8>
-<Price9>419.53</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8699546094134</HepsiburadaSku>
-<SaticiStokKodu>8699546094134</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/supradyn-focus-30-tablet-10477.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8699546094134-1_rw7f8.webp</Image2>
-<Description><![CDATA[<section><p><strong>Supradyn Focus 30 Tablet</strong>, vitamin ve minerallerin yanı sıra ginseng ekstresi ve polifenoller içeren, yetişkinlere yönelik bir takviye edici gıdadır. B grubu vitaminleri ve C vitamini içeren formülü, yoğun bir günlük tempoya sahip yetişkinlerin dengeli beslenmesini tamamlamak için günde tek tablet kullanım sunar.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Vitamin ve mineral kombinasyonu içerir</li><li>Ginseng ekstresi ve polifenoller içerir</li><li>B grubu vitaminleri ve C vitamini bulunur</li><li>Günde tek tablet ile pratik kullanım sunar</li><li>Kutuda 30 tablet bulunur; günde 1 tablet kullanımda 30 gün yeter</li><li>Yetişkinlerin kullanımına yöneliktir</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için günde 1 tabletin tok karnına, bir bardak su ile alınması önerilir. Tableti çiğnemeden yutun. Günlük porsiyon ve kullanım ayrıntıları için ambalaj üzerindeki talimatları esas alın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Diyabet ya da süregelen bir sağlık durumu olanlar kullanmadan önce sağlık profesyoneline danışmalıdır.</p><h2>Sık Sorulan Sorular</h2><h3>Supradyn Focus içinde neler var?</h3><p>Vitamin ve mineral kombinasyonunun yanında ginseng ekstresi ve polifenoller bulunur; B grubu vitaminleri ve C vitamini formülde yer alır.</p><h3>Supradyn Focus günde kaç tablet kullanılır?</h3><p>Yetişkinler için günde 1 tablet, tok karnına bir bardak su ile önerilir. 30 tabletlik kutu bu kullanımla 30 gün yeter.</p><h3>Supradyn Focus kimler için uygundur?</h3><p>Yetişkinlerin kullanımına yöneliktir. Hamilelik, emzirme, düzenli ilaç kullanımı ya da süregelen bir sağlık durumunda önce hekime danışılmalıdır.</p><p>Supradyn Focus 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01217]]></Product_code>
@@ -47829,7 +47801,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -48202,7 +48174,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>86</Stock>
+<Stock>85</Stock>
 <Miad></Miad>
 <Price>101.06</Price>
 <Price2>159.63</Price2>
@@ -49248,7 +49220,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Vücut İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>484.41</Price>
 <Price2>615.14</Price2>
@@ -50496,7 +50468,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>10</Tax>
-<Stock>127</Stock>
+<Stock>125</Stock>
 <Miad>2029-04-01</Miad>
 <Price>977.42</Price>
 <Price2>1179.15</Price2>
@@ -50717,7 +50689,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>74</Stock>
+<Stock>72</Stock>
 <Miad></Miad>
 <Price>1325.91</Price>
 <Price2>1586.83</Price2>
@@ -51421,34 +51393,6 @@
 <p><strong>Makyaj temizlemek için kullanılabilir mi?</strong><br>Evet, makyaj ve kir kalıntılarının temizlenmesine yardımcı olur.</p>
 <p><strong>Günde kaç kez kullanılır?</strong><br>Günlük temizlik rutininde sabah ve akşam kullanılabilir.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01464]]></Product_code>
-<Barcode>850081345046</Barcode>
-<Name><![CDATA[Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli]]></Name>
-<Brand><![CDATA[Ocean]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Vitaminler]]></category>
-<subCategory><![CDATA[D Vitamini]]></subCategory>
-<Tax>1</Tax>
-<Stock>10</Stock>
-<Miad>2028-01-01</Miad>
-<Price>476.00</Price>
-<Price2>581.55</Price2>
-<Price3>581.55</Price3>
-<Price4>604.35</Price4>
-<Price5>596.19</Price5>
-<Price6>586.49</Price6>
-<Price7>844.54</Price7>
-<Price8>796.35</Price8>
-<Price9>586.49</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000H0G67P</HepsiburadaSku>
-<SaticiStokKodu>850081345046</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/ocean-d3k2-damla-20-20-ml-ikincisi-50-indirimli-11276.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/ocean-d3k2-damla-20-20-ml-ikincisi-50-indirimli-11277.webp</Image2>
-<Description><![CDATA[<section><p><strong>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli</strong>, D3 ve K2 vitaminlerini bir arada içeren, damla formunda bir takviye edici gıdadır. 20+20 ml ikili paket hâlinde sunulur ve tablet ya da kapsül yutmak istemeyenler için pratik bir seçenektir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>D3 ve K2 vitaminlerini bir arada içerir</li><li>Damla formu kolay doz ayarı sağlar</li><li>Taşıyıcı olarak zeytinyağı kullanılır</li><li>Koruyucu ve renklendirici içermez</li><li>Tatlandırıcı ve ilave şeker içermez</li><li>20+20 ml ikili paket hâlinde sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Ambalaj üzerinde belirtilen günlük damla miktarı doğrudan ya da bir miktar su ile alınır; yağ içeren bir öğünle birlikte alınması tercih edilir. Kullanmadan önce şişeyi çalkalayın. Farklı bir kullanım için eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açıldıktan sonra kapağını sıkıca kapatın.</p><p>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01465]]></Product_code>
@@ -52425,7 +52369,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>192.01</Price>
 <Price2>267.70</Price2>
@@ -53528,15 +53472,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -58327,8 +58271,8 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>211</Stock>
-<Miad>2027-01-01</Miad>
+<Stock>217</Stock>
+<Miad>2027-03-01</Miad>
 <Price>1122.00</Price>
 <Price2>1326.92</Price2>
 <Price3>1326.92</Price3>
@@ -60803,7 +60747,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2028-04-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
@@ -61324,8 +61268,8 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
-<Miad>2027-02-01</Miad>
+<Stock>2</Stock>
+<Miad>2029-04-01</Miad>
 <Price>175.01</Price>
 <Price2>247.50</Price2>
 <Price3>247.50</Price3>
@@ -64694,7 +64638,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>6</Stock>
 <Miad>2029-10-01</Miad>
 <Price>189.47</Price>
 <Price2>250.94</Price2>
@@ -65622,7 +65566,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>43</Stock>
+<Stock>40</Stock>
 <Miad>2030-12-01</Miad>
 <Price>97.33</Price>
 <Price2>149.56</Price2>
@@ -67020,7 +66964,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>3</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -67371,7 +67315,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2029-03-01</Miad>
 <Price>525.21</Price>
 <Price2>638.33</Price2>
@@ -67572,7 +67516,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2028-06-01</Miad>
 <Price>240.46</Price>
 <Price2>309.78</Price2>
@@ -68621,7 +68565,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Sporcu Ürünleri]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-09-01</Miad>
 <Price>611.91</Price>
 <Price2>738.37</Price2>
@@ -68761,7 +68705,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2029-01-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -69403,7 +69347,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-04-01</Miad>
 <Price>1092.25</Price>
 <Price2>1292.60</Price2>
@@ -69883,7 +69827,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>11</Stock>
 <Miad>2029-07-01</Miad>
 <Price>345.73</Price>
 <Price2>431.24</Price2>
@@ -72150,7 +72094,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>443.70</Price>
 <Price2>544.28</Price2>
@@ -72694,7 +72638,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>207.31</Price>
 <Price2>285.88</Price2>
@@ -73712,7 +73656,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2030-10-01</Miad>
 <Price>488.66</Price>
 <Price2>620.19</Price2>
@@ -73907,7 +73851,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Anti Age & Yaşlanma Karşıtı]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad>2029-02-01</Miad>
 <Price>551.56</Price>
 <Price2>694.92</Price2>
@@ -74273,7 +74217,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>243</Stock>
+<Stock>238</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74301,7 +74245,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>23</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74576,7 +74520,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>170</Stock>
+<Stock>165</Stock>
 <Miad></Miad>
 <Price>36.28</Price>
 <Price2>71.96</Price2>
@@ -74683,7 +74627,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>175</Stock>
+<Stock>173</Stock>
 <Miad></Miad>
 <Price>268.01</Price>
 <Price2>336.93</Price2>
@@ -74828,7 +74772,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>448</Stock>
+<Stock>412</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -74938,7 +74882,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>96</Stock>
+<Stock>94</Stock>
 <Miad></Miad>
 <Price>313.10</Price>
 <Price2>388.49</Price2>
@@ -74994,7 +74938,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>128</Stock>
+<Stock>122</Stock>
 <Miad></Miad>
 <Price>277.33</Price>
 <Price2>347.59</Price2>
@@ -75334,7 +75278,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>120</Stock>
+<Stock>118</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -75623,7 +75567,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>116</Stock>
+<Stock>109</Stock>
 <Miad></Miad>
 <Price>123.26</Price>
 <Price2>171.42</Price2>
@@ -76439,7 +76383,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>107.35</Price>
 <Price2>145.88</Price2>
@@ -77129,7 +77073,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>347</Stock>
+<Stock>345</Stock>
 <Miad></Miad>
 <Price>157.05</Price>
 <Price2>210.05</Price2>
@@ -77323,7 +77267,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>402</Stock>
+<Stock>400</Stock>
 <Miad></Miad>
 <Price>261.62</Price>
 <Price2>319.28</Price2>
@@ -77744,7 +77688,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>235</Stock>
+<Stock>232</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -78053,7 +77997,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>163</Stock>
+<Stock>160</Stock>
 <Miad></Miad>
 <Price>248.44</Price>
 <Price2>314.55</Price2>
@@ -78412,7 +78356,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>345</Stock>
+<Stock>343</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>269.16</Price2>
@@ -78581,7 +78525,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>102</Stock>
+<Stock>100</Stock>
 <Miad></Miad>
 <Price>128.92</Price>
 <Price2>177.89</Price2>
@@ -81825,7 +81769,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>57</Stock>
+<Stock>56</Stock>
 <Miad></Miad>
 <Price>38.16</Price>
 <Price2>84.90</Price2>
@@ -84488,7 +84432,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>437</Stock>
+<Stock>436</Stock>
 <Miad></Miad>
 <Price>391.63</Price>
 <Price2>478.28</Price2>
@@ -85186,7 +85130,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>17</Stock>
 <Miad>2029-04-01</Miad>
 <Price>295.80</Price>
 <Price2>373.63</Price2>
@@ -85771,7 +85715,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>176</Stock>
+<Stock>173</Stock>
 <Miad></Miad>
 <Price>273.34</Price>
 <Price2>332.45</Price2>
@@ -86246,7 +86190,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>963.06</Price>
 <Price2>1107.71</Price2>
