@@ -61990,7 +61990,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>46</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -64620,7 +64620,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2027-10-01</Miad>
 <Price>611.91</Price>
 <Price2>738.37</Price2>
@@ -73885,9 +73885,9 @@
 <Tax>1</Tax>
 <Stock>56</Stock>
 <Miad></Miad>
-<Price>123.90</Price>
-<Price2>164.48</Price2>
-<Price3>164.48</Price3>
+<Price>123.89</Price>
+<Price2>164.47</Price2>
+<Price3>164.47</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -73914,9 +73914,9 @@
 <Tax>1</Tax>
 <Stock>15</Stock>
 <Miad></Miad>
-<Price>128.64</Price>
-<Price2>169.81</Price2>
-<Price3>169.81</Price3>
+<Price>128.63</Price>
+<Price2>169.80</Price2>
+<Price3>169.80</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74638,7 +74638,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>381</Stock>
+<Stock>380</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -75057,7 +75057,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Yıpranmış Saçlar İçin Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>291.00</Price>
 <Price2>363.22</Price2>
@@ -76939,7 +76939,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>128</Stock>
+<Stock>127</Stock>
 <Miad></Miad>
 <Price>154.07</Price>
 <Price2>206.65</Price2>
@@ -79511,9 +79511,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.80</Price>
-<Price2>148.70</Price2>
-<Price3>148.70</Price3>
+<Price>106.70</Price>
+<Price2>148.59</Price2>
+<Price3>148.59</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79848,9 +79848,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.80</Price>
-<Price2>209.77</Price2>
-<Price3>209.77</Price3>
+<Price>156.79</Price>
+<Price2>209.76</Price2>
+<Price3>209.76</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81282,7 +81282,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>358</Stock>
+<Stock>348</Stock>
 <Miad></Miad>
 <Price>201.78</Price>
 <Price2>256.33</Price2>
@@ -81308,7 +81308,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>418</Stock>
+<Stock>417</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81526,7 +81526,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>140</Stock>
+<Stock>139</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -85581,7 +85581,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>126</Stock>
+<Stock>110</Stock>
 <Miad></Miad>
 <Price>273.34</Price>
 <Price2>332.45</Price2>
@@ -86056,7 +86056,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>963.06</Price>
 <Price2>1107.71</Price2>
