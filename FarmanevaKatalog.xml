@@ -73874,9 +73874,9 @@
 <Tax>1</Tax>
 <Stock>56</Stock>
 <Miad></Miad>
-<Price>123.89</Price>
-<Price2>164.47</Price2>
-<Price3>164.47</Price3>
+<Price>123.88</Price>
+<Price2>164.46</Price2>
+<Price3>164.46</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -73903,9 +73903,9 @@
 <Tax>1</Tax>
 <Stock>15</Stock>
 <Miad></Miad>
-<Price>128.63</Price>
-<Price2>169.80</Price2>
-<Price3>169.80</Price3>
+<Price>128.62</Price>
+<Price2>169.79</Price2>
+<Price3>169.79</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74100,7 +74100,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74320,7 +74320,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>390</Stock>
+<Stock>388</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -75133,7 +75133,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>62</Stock>
+<Stock>59</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -75781,7 +75781,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>192</Stock>
+<Stock>187</Stock>
 <Miad></Miad>
 <Price>337.81</Price>
 <Price2>416.74</Price2>
@@ -76928,7 +76928,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>154.07</Price>
 <Price2>206.65</Price2>
@@ -77068,7 +77068,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>20</Tax>
-<Stock>285</Stock>
+<Stock>284</Stock>
 <Miad></Miad>
 <Price>842.91</Price>
 <Price2>994.29</Price2>
@@ -77122,7 +77122,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>392</Stock>
+<Stock>391</Stock>
 <Miad></Miad>
 <Price>261.62</Price>
 <Price2>319.28</Price2>
@@ -77432,7 +77432,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>201</Stock>
+<Stock>198</Stock>
 <Miad></Miad>
 <Price>354.51</Price>
 <Price2>423.69</Price2>
@@ -77543,7 +77543,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>199</Stock>
+<Stock>196</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -78211,7 +78211,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>300</Stock>
+<Stock>297</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>269.16</Price2>
@@ -78298,7 +78298,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>160</Stock>
+<Stock>159</Stock>
 <Miad></Miad>
 <Price>224.35</Price>
 <Price2>287.01</Price2>
@@ -79498,11 +79498,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>199</Stock>
+<Stock>179</Stock>
 <Miad></Miad>
-<Price>106.48</Price>
-<Price2>148.34</Price2>
-<Price3>148.34</Price3>
+<Price>107.27</Price>
+<Price2>149.24</Price2>
+<Price3>149.24</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81271,7 +81271,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>130</Stock>
+<Stock>116</Stock>
 <Miad></Miad>
 <Price>201.78</Price>
 <Price2>256.33</Price2>
@@ -81297,7 +81297,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>410</Stock>
+<Stock>407</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -84287,7 +84287,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>430</Stock>
+<Stock>429</Stock>
 <Miad></Miad>
 <Price>391.63</Price>
 <Price2>478.28</Price2>
@@ -86176,7 +86176,7 @@
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/rocs-pro-lingua-dil-temizleme-fircasi-57645.png</Image1>
 <Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/rocs-pro-lingua-dil-temizleme-fircasi-57646.jpg</Image2>
 <Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/rocs-pro-lingua-dil-temizleme-fircasi-57647.png</Image3>
-<Description><![CDATA[<section><p><strong>Rocs Pro Lingua Dil Temizleme Fırçası</strong>, günlük ağız hijyeninde dilin temizlenmesi için tasarlanmış, geniş temizleme alanlı bir dil fırçasıdır. Diş fırçalamayı tamamlayan düzenli bir dil bakımı isteyen yetişkinlere yöneliktir.</p><h2>Rocs Pro Lingua Özellikleri</h2><ul><li>Dil temizliği için özel tasarlanmış tek bir dil fırçasıdır.</li><li>Geniş temizleme alanına sahiptir.</li><li>Kıllar ultra ince, ultra yumuşak ve güvenlidir.</li><li>Yuvarlatılmış kıl uçları yumuşak dokulara zarar vermeden temizler.</li><li>Kir tutmaz hijyenik sapı vardır.</li><li>Eğimli sap, uygulanan basıncı azaltır.</li><li>Günlük ağız bakımı rutinine kolayca eklenir.</li><li>Uzun ve ince sapı, dilin arka bölgesine kadar rahat erişim sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Diş fırçaladıktan sonra kullanılabilir. Fazla basınç uygulamadan, yumuşak hareketlerle dil yüzeyini temizleyin.</p><h2>Uyarılar</h2><p>Kişiye özeldir; ortak kullanmayın. Her kullanımdan sonra fırçayı durulayıp kurumaya bırakın. Kılları bozulan fırçayı yenisiyle değiştirin. Dilin arka kısmına fazla ilerlemeyin; rahatsızlık hissederseniz kullanımı bırakın. Serin ve kuru yerde, çocukların ulaşamayacağı şekilde saklayın.</p><p>Günlük ağız bakımında dil temizliğini de unutmak istemeyenler Rocs Pro Lingua Dil Temizleme Fırçası ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Rocs Pro Lingua Dil Temizleme F&#305;r&#231;as&#305;</strong>, g&#252;nl&#252;k a&#287;&#305;z hijyeninde dilin temizlenmesi i&#231;in tasarlanm&#305;&#351;, geni&#351; temizleme alanl&#305; bir dil f&#305;r&#231;as&#305;d&#305;r. Di&#351; f&#305;r&#231;alamay&#305; tamamlayan d&#252;zenli bir dil bak&#305;m&#305; isteyen yeti&#351;kinlere y&#246;neliktir.</p><h2>Rocs Pro Lingua &#214;zellikleri</h2><ul><li>Dil temizli&#287;i i&#231;in &#246;zel tasarlanm&#305;&#351; tek bir dil f&#305;r&#231;as&#305;d&#305;r.</li><li>Geni&#351; temizleme alan&#305;na sahiptir.</li><li>K&#305;llar ultra ince, ultra yumu&#351;ak ve g&#252;venlidir.</li><li>Yuvarlat&#305;lm&#305;&#351; k&#305;l u&#231;lar&#305; yumu&#351;ak dokulara zarar vermeden temizler.</li><li>Kir tutmaz hijyenik sap&#305; vard&#305;r.</li><li>E&#287;imli sap, uygulanan bas&#305;nc&#305; azalt&#305;r.</li><li>G&#252;nl&#252;k a&#287;&#305;z bak&#305;m&#305; rutinine kolayca eklenir.</li><li>Uzun ve ince sap&#305;, dilin arka b&#246;lgesine kadar rahat eri&#351;im sa&#287;lar.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Di&#351; f&#305;r&#231;alad&#305;ktan sonra kullan&#305;labilir. Fazla bas&#305;n&#231; uygulamadan, yumu&#351;ak hareketlerle dil y&#252;zeyini temizleyin.</p><h2>Uyar&#305;lar</h2><p>Ki&#351;iye &#246;zeldir; ortak kullanmay&#305;n. Her kullan&#305;mdan sonra f&#305;r&#231;ay&#305; durulay&#305;p kurumaya b&#305;rak&#305;n. K&#305;llar&#305; bozulan f&#305;r&#231;ay&#305; yenisiyle de&#287;i&#351;tirin. Dilin arka k&#305;sm&#305;na fazla ilerlemeyin; rahats&#305;zl&#305;k hissederseniz kullan&#305;m&#305; b&#305;rak&#305;n. Serin ve kuru yerde, &#231;ocuklar&#305;n ula&#351;amayaca&#287;&#305; &#351;ekilde saklay&#305;n.</p><p>G&#252;nl&#252;k a&#287;&#305;z bak&#305;m&#305;nda dil temizli&#287;ini de unutmak istemeyenler Rocs Pro Lingua Dil Temizleme F&#305;r&#231;as&#305; &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02360]]></Product_code>
