@@ -59741,7 +59741,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>94</Stock>
+<Stock>93</Stock>
 <Miad>2027-02-01</Miad>
 <Price>452.96</Price>
 <Price2>554.97</Price2>
@@ -64492,17 +64492,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-06-01</Miad>
-<Price>245.55</Price>
-<Price2>315.66</Price2>
-<Price3>315.66</Price3>
-<Price4>314.84</Price4>
-<Price5>307.56</Price5>
-<Price6>305.54</Price6>
-<Price7>513.92</Price7>
-<Price8>464.06</Price8>
-<Price9>305.53</Price9>
+<Stock>12</Stock>
+<Miad>2027-04-01</Miad>
+<Price>236.09</Price>
+<Price2>304.73</Price2>
+<Price3>304.73</Price3>
+<Price4>302.95</Price4>
+<Price5>295.70</Price5>
+<Price6>293.99</Price6>
+<Price7>500.34</Price7>
+<Price8>450.86</Price8>
+<Price9>293.99</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9N6X</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01861</SaticiStokKodu>
