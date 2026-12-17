@@ -102,7 +102,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>4037.50</Price>
 <Price2>4759.02</Price2>
@@ -6378,32 +6378,6 @@
 </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00183]]></Product_code>
-<Barcode>8690742330156</Barcode>
-<Name><![CDATA[Canped Emici Külot XLarge 30’lu]]></Name>
-<Brand><![CDATA[Canped]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Hasta Bezi]]></category>
-<Tax>20</Tax>
-<Stock>3</Stock>
-<Miad></Miad>
-<Price>764.91</Price>
-<Price2>948.43</Price2>
-<Price3>948.43</Price3>
-<Price4>1017.57</Price4>
-<Price5>1005.83</Price5>
-<Price6>980.30</Price6>
-<Price7>1404.29</Price7>
-<Price8>1233.08</Price8>
-<Price9>980.30</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKZ8P</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00183</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/canped-emici-kulot-xlarge-30-lu-8234.webp</Image1>
-<Description><![CDATA[<section><p><strong>Canped Emici Külot XLarge 30'lu</strong>, idrar kaçırma koruması için tasarlanmış, külot tipi emici üründür. XLarge bedende, 30'lu pakette sunulur ve 130-170 cm bel ölçüsüne uygundur.</p><h2>Özellikler</h2><ul><li>XLarge beden, pakette 30 adet</li><li>130-170 cm bel ölçüsüne uygun, unisex yapı</li><li>Yoğun emicilik</li><li>Islaklık göstergesi</li><li>Sızdırmazlığı destekleyen kenar bariyerleri</li><li>Yumuşak, nefes alan tekstil yüzey</li><li>Koku kontrol sistemi</li><li>Yanlardan yırtılarak kolayca çıkarılır</li><li>Dermatolojik olarak test edilmiştir</li></ul><h2>İçerik</h2><p>Ürün; yumuşak ve nefes alan tekstil yüzey ile nemi ve kokuyu hapsetmeye yardımcı özel bir emici tabakadan oluşur. Ayrıntılı malzeme bilgisi için ambalaja bakın.</p><h2>Nasıl Kullanılır?</h2><p>Külodu iç çamaşırı gibi giyin. Islaklık göstergesi değişim zamanını belirtir; yanlardan yırtarak çıkarıp yenisiyle değiştirin.</p><h2>Uyarılar</h2><p>Tek kullanımlıktır. Ciltte kızarıklık veya tahriş görülürse kullanıma ara verip hekiminize danışın. Kullanılmış ürünü hijyenik şekilde atın. Serin ve kuru yerde, çocukların erişemeyeceği şekilde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Pakette kaç adet var?</strong><br>30 adet.</p><p><strong>Hangi bel ölçüsüne uygundur?</strong><br>130-170 cm bel ölçüsüne.</p><p><strong>Nasıl çıkarılır?</strong><br>Yanlardan yırtılarak.</p><p><strong>Islaklık göstergesi ne işe yarar?</strong><br>Değişim zamanını gösterir.</p><p><strong>Koku kontrolü var mı?</strong><br>Evet, koku kontrol sistemi bulunur.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00184]]></Product_code>
 <Barcode>8690742310943</Barcode>
 <Name><![CDATA[Canped Mesane Pedi Kadın Large 10lu]]></Name>
@@ -6553,7 +6527,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>122</Stock>
+<Stock>120</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -7209,7 +7183,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>650.16</Price>
 <Price2>812.08</Price2>
@@ -7791,7 +7765,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Protez Bakım]]></subCategory>
 <Tax>10</Tax>
-<Stock>307</Stock>
+<Stock>306</Stock>
 <Miad>2028-04-01</Miad>
 <Price>148.66</Price>
 <Price2>209.61</Price2>
@@ -20660,7 +20634,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -26594,7 +26568,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>154.28</Price>
 <Price2>222.87</Price2>
@@ -27490,7 +27464,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>7</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -35243,7 +35217,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -38661,8 +38635,8 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
-<Miad>2028-03-01</Miad>
+<Stock>3</Stock>
+<Miad>2028-10-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
 <Price3>669.71</Price3>
@@ -39091,7 +39065,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>85</Stock>
+<Stock>90</Stock>
 <Miad>2029-02-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
@@ -41498,7 +41472,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>48</Stock>
+<Stock>50</Stock>
 <Miad>2027-02-01</Miad>
 <Price>322.06</Price>
 <Price2>403.93</Price2>
@@ -51370,7 +51344,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -53690,7 +53664,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>158</Stock>
+<Stock>157</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -58212,7 +58186,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>187</Stock>
+<Stock>181</Stock>
 <Miad>2027-07-01</Miad>
 <Price>1104.15</Price>
 <Price2>1306.33</Price2>
@@ -60493,7 +60467,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>35</Stock>
+<Stock>36</Stock>
 <Miad>2029-06-01</Miad>
 <Price>458.91</Price>
 <Price2>561.83</Price2>
@@ -60659,7 +60633,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2028-04-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
@@ -62404,7 +62378,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>12</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>1350.65</Price>
 <Price2>1615.77</Price2>
@@ -64550,7 +64524,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2029-10-01</Miad>
 <Price>189.47</Price>
 <Price2>250.94</Price2>
@@ -67739,7 +67713,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad>2030-06-01</Miad>
 <Price>338.68</Price>
 <Price2>423.11</Price2>
@@ -68617,7 +68591,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>6</Stock>
 <Miad>2029-01-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -69487,7 +69461,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>227</Stock>
+<Stock>222</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -69626,7 +69600,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-01-01</Miad>
 <Price>223.54</Price>
 <Price2>290.25</Price2>
@@ -71589,7 +71563,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2029-09-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -72033,7 +72007,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>103</Stock>
+<Stock>95</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -72493,7 +72467,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -72521,7 +72495,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
