@@ -12341,7 +12341,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2027-11-01</Miad>
 <Price>764.91</Price>
 <Price2>914.90</Price2>
@@ -27830,17 +27830,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2027-10-01</Miad>
-<Price>666.48</Price>
-<Price2>801.33</Price2>
-<Price3>801.33</Price3>
-<Price4>843.65</Price4>
-<Price5>834.77</Price5>
-<Price6>818.72</Price6>
-<Price7>1117.83</Price7>
-<Price8>1061.94</Price8>
-<Price9>818.72</Price9>
+<Stock>187</Stock>
+<Miad>2027-01-01</Miad>
+<Price>649.30</Price>
+<Price2>781.51</Price2>
+<Price3>781.51</Price3>
+<Price4>822.07</Price4>
+<Price5>813.25</Price5>
+<Price6>797.77</Price6>
+<Price7>1093.18</Price7>
+<Price8>1037.98</Price8>
+<Price9>797.77</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKXTP</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00778</SaticiStokKodu>
@@ -47768,7 +47768,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -82289,7 +82289,7 @@
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Yüz Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>186.91</Price>
 <Price2>261.64</Price2>
@@ -83027,7 +83027,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>21</Stock>
+<Stock>22</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
