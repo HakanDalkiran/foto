@@ -232,7 +232,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>23</Stock>
+<Stock>24</Stock>
 <Miad>2028-04-01</Miad>
 <Price>407.91</Price>
 <Price2>512.90</Price2>
@@ -2102,7 +2102,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>8</Stock>
+<Stock>12</Stock>
 <Miad>2028-02-01</Miad>
 <Price>370.00</Price>
 <Price2>468.55</Price2>
@@ -12800,7 +12800,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>82</Stock>
+<Stock>83</Stock>
 <Miad>2027-08-01</Miad>
 <Price>1019.92</Price>
 <Price2>1209.14</Price2>
@@ -13117,7 +13117,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -13727,7 +13727,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>76.42</Price>
 <Price2>130.36</Price2>
@@ -13990,7 +13990,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>22</Stock>
+<Stock>24</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -20632,7 +20632,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -32048,7 +32048,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2028-04-01</Miad>
 <Price>807.41</Price>
 <Price2>963.94</Price2>
@@ -32136,7 +32136,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2028-02-01</Miad>
 <Price>403.66</Price>
 <Price2>498.08</Price2>
@@ -32194,7 +32194,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2029-02-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -32904,7 +32904,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>46</Stock>
+<Stock>48</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -34497,7 +34497,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>15</Stock>
 <Miad>2030-07-01</Miad>
 <Price>734.00</Price>
 <Price2>879.24</Price2>
@@ -35215,7 +35215,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>12</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -41444,7 +41444,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2027-03-01</Miad>
 <Price>246.41</Price>
 <Price2>316.64</Price2>
@@ -41516,6 +41516,34 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/7613287246981-1_53dlg.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/7613287246981-2_ruf2w.webp</Image3>
 <Description><![CDATA[<section><p><strong>Sma Comfort 1 Numara 400 gr</strong>, 0-6 aylık bebekler için hazırlanmış, peynir altı suyu ve kazein proteinleri, prebiyotik lifler (FOS ve GOS), DHA ve Limosilactobacillus reuteri kültürü içeren bir başlangıç bebek sütüdür. Ürün tek kutuda 400 gr toz bebek sütü olarak sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>0-6 ay dönemine yönelik başlangıç bebek sütü</li><li>Peynir altı suyu ve kazein proteinleri (70/30 oran)</li><li>Prebiyotik lifler (FOS ve GOS) içerir</li><li>DHA ve ARA yağ asitlerini içerir</li><li>Limosilactobacillus reuteri kültürü içerir</li><li>Temel vitamin ve mineralleri içerir</li><li>Kutuda 400 gr toz bebek sütü bulunur</li><li>Süt ve soya içerir</li></ul><h2>Nasıl Kullanılır?</h2><p>Kaynatılıp uygun sıcaklığa getirilmiş su ile, ambalajdaki tabloda belirtilen ölçü ve oranlara göre hazırlanır. Her öğün için taze mama hazırlayın ve bekleyen mamayı kullanmayın; kesin hazırlama miktarı ve öğün sayısı için kutu üzerindeki kullanım talimatını izleyin.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en iyi besindir; bu ürünü kullanmadan önce doktor, ebe veya sağlık danışmanınıza başvurun. Yanlış hazırlama ve saklama bebeğin sağlığını olumsuz etkileyebilir; hazırlama talimatına titizlikle uyun ve açılmış kutuyu belirtilen sürede tüketin.</p><h2>Sık Sorulan Sorular</h2><h3>SMA Comfort 1 hangi yaş dönemi için uygundur?</h3><p>0-6 aylık bebeklere yönelik bir başlangıç bebek sütüdür. Kullanmadan önce doktor, ebe veya sağlık danışmanınıza başvurmanız önerilir.</p><h3>İçeriğinde neler var?</h3><p>Peynir altı suyu ve kazein proteinleri, prebiyotik lifler (FOS ve GOS), DHA, ARA, Limosilactobacillus reuteri kültürü ile vitamin ve mineraller içerir.</p><p>SMA Comfort 1 Bebek Sütü 400 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01144]]></Product_code>
+<Barcode>7613287347954</Barcode>
+<Name><![CDATA[SMA Comfort 2 Devam Sütü 400 gr]]></Name>
+<Brand><![CDATA[Sma]]></Brand>
+<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
+<category><![CDATA[Beslenme]]></category>
+<subCategory><![CDATA[Bebek Maması]]></subCategory>
+<Tax>1</Tax>
+<Stock>2</Stock>
+<Miad>2027-02-01</Miad>
+<Price>200.00</Price>
+<Price2>571.64</Price2>
+<Price3>400.00</Price3>
+<Price4>397.00</Price4>
+<Price5>397.00</Price5>
+<Price6>397.00</Price6>
+<Price7>500.00</Price7>
+<Price8>500.00</Price8>
+<Price9>397.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQLJMH</HepsiburadaSku>
+<SaticiStokKodu>FRMNV01144</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/7613287347954-0_q9xdx.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/sma-comfort-2-devam-sutu-400-gr-10369.webp</Image2>
+<Description><![CDATA[<section><p><strong>SMA Comfort 2 Devam Sütü 400 gr</strong>, 6-12 aylık bebeklerin beslenme döneminde, tamamlayıcı beslenmenin bir parçası olarak kullanılan toz formda bir devam sütüdür. 400 gramlık metal kutuda sunulur ve su ile hazırlanır; kullanım kararı sağlık profesyonelinin önerisi doğrultusunda verilmelidir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>6-12 ay arasındaki bebekler için hazırlanmıştır</li><li>Toz formdadır, su ile hazırlanır</li><li>Tamamlayıcı beslenmenin bir parçası olarak kullanılır</li><li>400 gramlık metal kutuda sunulur</li><li>Kutudan çıkan ölçek ile hazırlanır</li><li>Ayrıntılı içerik ve besin değerleri tablosu ambalajda yer alır</li></ul><h2>Nasıl Kullanılır?</h2><p>Hazırlamadan önce ellerinizi yıkayın ve kullanılacak ekipmanı temizleyin. Kaynatılmış ve uygun sıcaklığa soğutulmuş içme suyuna, ambalajdaki tabloda belirtilen ölçüde ürün ekleyip iyice karıştırın. Yalnızca kutudan çıkan ölçeği kullanın. Her öğünü taze hazırlayın ve artan ürünü tekrar kullanmayın.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en iyi besindir. Bu ürün 6 aydan küçük bebekler için uygun değildir ve tamamlayıcı besinlerin yerine geçmez. Kullanım kararı sağlık profesyonelinin önerisiyle verilmelidir. Hazırlama ve saklama talimatlarına uyulmaması bebeğin sağlığını olumsuz etkileyebilir. Açılan kutuyu ambalajda belirtilen süre içinde tüketin; serin ve kuru bir yerde saklayın.</p><p>SMA Comfort 2 Devam Sütü 400 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01146]]></Product_code>
@@ -43591,7 +43619,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2027-12-01</Miad>
 <Price>339.06</Price>
 <Price2>423.54</Price2>
@@ -44241,7 +44269,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2028-01-01</Miad>
 <Price>695.21</Price>
 <Price2>849.00</Price2>
@@ -48694,7 +48722,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>34</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>152.91</Price>
 <Price2>221.24</Price2>
@@ -51215,7 +51243,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2029-04-01</Miad>
 <Price>301.66</Price>
 <Price2>380.39</Price2>
@@ -52911,7 +52939,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>268</Stock>
+<Stock>272</Stock>
 <Miad>2028-10-01</Miad>
 <Price>207.31</Price>
 <Price2>278.22</Price2>
@@ -55770,7 +55798,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>6</Stock>
 <Miad>2028-11-01</Miad>
 <Price>207.31</Price>
 <Price2>271.53</Price2>
@@ -57102,7 +57130,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>24</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -62499,7 +62527,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2028-09-01</Miad>
 <Price>211.65</Price>
 <Price2>291.04</Price2>
@@ -66859,7 +66887,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>56</Stock>
+<Stock>57</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -68296,7 +68324,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>15</Stock>
 <Miad>2029-04-01</Miad>
 <Price>446.16</Price>
 <Price2>547.12</Price2>
@@ -70995,7 +71023,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
 <Price>1933.75</Price>
 <Price2>2297.92</Price2>
@@ -74305,7 +74333,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>1161.98</Price>
 <Price2>1331.30</Price2>
@@ -74386,7 +74414,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>159</Stock>
+<Stock>156</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74748,7 +74776,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>76</Stock>
+<Stock>74</Stock>
 <Miad></Miad>
 <Price>313.10</Price>
 <Price2>388.49</Price2>
@@ -76939,7 +76967,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>200</Stock>
+<Stock>128</Stock>
 <Miad></Miad>
 <Price>154.07</Price>
 <Price2>206.65</Price2>
@@ -77554,7 +77582,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>204</Stock>
+<Stock>202</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -77581,7 +77609,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>94</Stock>
+<Stock>74</Stock>
 <Miad></Miad>
 <Price>1443.28</Price>
 <Price2>1663.12</Price2>
@@ -77863,7 +77891,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>160</Stock>
+<Stock>159</Stock>
 <Miad></Miad>
 <Price>248.44</Price>
 <Price2>314.55</Price2>
@@ -79511,9 +79539,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.89</Price>
-<Price2>148.80</Price2>
-<Price3>148.80</Price3>
+<Price>106.80</Price>
+<Price2>148.70</Price2>
+<Price3>148.70</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81282,7 +81310,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>479</Stock>
+<Stock>358</Stock>
 <Miad></Miad>
 <Price>201.78</Price>
 <Price2>256.33</Price2>
@@ -81308,7 +81336,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>500</Stock>
+<Stock>418</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
