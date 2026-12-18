@@ -8927,17 +8927,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>20</Stock>
 <Miad>2027-09-01</Miad>
-<Price>402.89</Price>
-<Price2>497.20</Price2>
-<Price3>497.20</Price3>
-<Price4>512.51</Price4>
-<Price5>504.63</Price5>
-<Price6>497.37</Price6>
-<Price7>739.66</Price7>
-<Price8>694.43</Price8>
-<Price9>497.35</Price9>
+<Price>424.15</Price>
+<Price2>521.72</Price2>
+<Price3>521.72</Price3>
+<Price4>539.21</Price4>
+<Price5>531.25</Price5>
+<Price6>523.27</Price6>
+<Price7>770.15</Price7>
+<Price8>724.05</Price8>
+<Price9>523.27</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKZA2</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00249</SaticiStokKodu>
@@ -27710,17 +27710,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
-<Miad>2029-07-01</Miad>
-<Price>198.81</Price>
-<Price2>261.72</Price2>
-<Price3>261.72</Price3>
-<Price4>256.11</Price4>
-<Price5>249.01</Price5>
-<Price6>248.54</Price6>
-<Price7>446.85</Price7>
-<Price8>387.95</Price8>
-<Price9>248.54</Price9>
+<Stock>16</Stock>
+<Miad>2027-05-01</Miad>
+<Price>199.66</Price>
+<Price2>262.70</Price2>
+<Price3>262.70</Price3>
+<Price4>257.18</Price4>
+<Price5>250.07</Price5>
+<Price6>249.58</Price6>
+<Price7>448.07</Price7>
+<Price8>389.10</Price8>
+<Price9>249.58</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OE99KA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00774</SaticiStokKodu>
@@ -54682,7 +54682,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-08-01</Miad>
 <Price>449.56</Price>
 <Price2>551.04</Price2>
@@ -67285,17 +67285,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2027-10-01</Miad>
-<Price>150.37</Price>
-<Price2>205.83</Price2>
-<Price3>205.83</Price3>
-<Price4>195.26</Price4>
-<Price5>188.34</Price5>
-<Price6>189.49</Price6>
-<Price7>377.35</Price7>
-<Price8>331.34</Price8>
-<Price9>189.49</Price9>
+<Stock>15</Stock>
+<Miad>2027-06-01</Miad>
+<Price>191.16</Price>
+<Price2>252.89</Price2>
+<Price3>252.89</Price3>
+<Price4>246.50</Price4>
+<Price5>239.43</Price5>
+<Price6>239.22</Price6>
+<Price7>435.88</Price7>
+<Price8>388.21</Price8>
+<Price9>239.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HEKQKK</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01950</SaticiStokKodu>
@@ -73960,9 +73960,9 @@
 <Tax>1</Tax>
 <Stock>56</Stock>
 <Miad></Miad>
-<Price>123.88</Price>
-<Price2>164.46</Price2>
-<Price3>164.46</Price3>
+<Price>123.87</Price>
+<Price2>164.45</Price2>
+<Price3>164.45</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -73989,9 +73989,9 @@
 <Tax>1</Tax>
 <Stock>15</Stock>
 <Miad></Miad>
-<Price>128.62</Price>
-<Price2>169.79</Price2>
-<Price3>169.79</Price3>
+<Price>128.61</Price>
+<Price2>169.77</Price2>
+<Price3>169.77</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74406,7 +74406,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>378</Stock>
+<Stock>374</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -74713,7 +74713,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>372</Stock>
+<Stock>370</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -74823,7 +74823,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>56</Stock>
+<Stock>54</Stock>
 <Miad></Miad>
 <Price>313.10</Price>
 <Price2>388.49</Price2>
@@ -74879,7 +74879,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>105</Stock>
+<Stock>103</Stock>
 <Miad></Miad>
 <Price>277.33</Price>
 <Price2>347.59</Price2>
@@ -75219,7 +75219,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>44</Stock>
+<Stock>37</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -75758,7 +75758,7 @@
 <category><![CDATA[El & Ayak Bakımı]]></category>
 <subCategory><![CDATA[Ayak Bakımı]]></subCategory>
 <Tax>10</Tax>
-<Stock>364</Stock>
+<Stock>363</Stock>
 <Miad></Miad>
 <Price>218.68</Price>
 <Price2>275.48</Price2>
@@ -76215,9 +76215,9 @@
 <Tax>1</Tax>
 <Stock>77</Stock>
 <Miad></Miad>
-<Price>785.26</Price>
-<Price2>907.86</Price2>
-<Price3>907.86</Price3>
+<Price>780.29</Price>
+<Price2>902.27</Price2>
+<Price3>902.27</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77014,7 +77014,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>154.07</Price>
 <Price2>206.65</Price2>
@@ -77629,7 +77629,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>194</Stock>
+<Stock>192</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -77739,7 +77739,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>8</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>3208.63</Price>
 <Price2>3663.50</Price2>
@@ -77766,7 +77766,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>3572.43</Price>
 <Price2>4075.74</Price2>
@@ -78155,7 +78155,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>99</Stock>
+<Stock>98</Stock>
 <Miad></Miad>
 <Price>358.34</Price>
 <Price2>440.22</Price2>
@@ -78268,7 +78268,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>195</Stock>
+<Stock>194</Stock>
 <Miad></Miad>
 <Price>209.91</Price>
 <Price2>270.50</Price2>
@@ -79923,9 +79923,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.75</Price>
-<Price2>209.71</Price2>
-<Price3>209.71</Price3>
+<Price>156.74</Price>
+<Price2>209.70</Price2>
+<Price3>209.70</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -84876,9 +84876,9 @@
 <Tax>1</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>198.30</Price>
-<Price2>248.11</Price2>
-<Price3>248.11</Price3>
+<Price>220.67</Price>
+<Price2>273.25</Price2>
+<Price3>273.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85400,33 +85400,6 @@
 <Description><![CDATA[<section><p><strong>VeNatura Çinko Asetat 30 Pastil</strong>, çinko asetat içeren, çilek aromalı pastil formunda bir takviye edici gıdadır. Kutuda 30 pastil bulunur; her pastil 15 mg çinko sağlar.</p><h2>VeNatura Çinko Asetat 30 Pastil Özellikleri</h2><ul><li>30 pastillik kutu</li><li>1 pastilde 15 mg çinko bulunur</li><li>15 mg çinko, beslenme referans değerinin %150'sidir</li><li>Çinko kaynağı çinko asetat dihidrattır</li><li>Çilek ve mentol aroması içerir</li><li>Tatlandırıcı olarak sorbitol, mannitol ve stevia kullanılır</li><li>Pastil formu sayesinde susuz tüketilebilir</li><li>11 yaş ve üzeri bireyler içindir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 pastil alınması önerilir. Pastili ağızda yavaşça eriterek tüketebilirsiniz.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük miktarı aşmayınız. Takviye edici gıdalar normal beslenmenin yerine geçemez. Aşırı tüketimi laksatif etki gösterebilir. Hamilelik ve emzirme döneminde ya da hastalık ve ilaç kullanımı durumunda doktorunuza danışınız. İlaç değildir. Çocukların ulaşamayacağı yerde, 25 °C altında saklayınız. Kullanmadan önce ambalaj üzerindeki açıklamaları okuyunuz, son tüketim tarihini kontrol ediniz ve ürünü orijinal ambalajında muhafaza ediniz.</p><h2>Sık Sorulan Sorular</h2><h3>VeNatura Çinko Asetat bir pastilde kaç mg çinko var?</h3><p>Her pastilde 15 mg çinko bulunur; bu, beslenme referans değerinin %150'sidir. Kutuda 30 pastil vardır.</p><h3>VeNatura Çinko Asetat pastil nasıl kullanılır?</h3><p>Günde 1 pastil önerilir. Pastil suya gerek olmadan ağızda yavaşça eritilir; günlük miktar aşılmamalıdır.</p><h3>VeNatura Çinko Asetat kimler için uygundur?</h3><p>11 yaş ve üzeri bireyler içindir. Hamilelik, emzirme ya da ilaç kullanımı durumunda önce doktora danışılmalıdır.</p><p>Beslenmesine pastil formunda çinko eklemek isteyenler ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV02349]]></Product_code>
-<Barcode>8684736020000</Barcode>
-<Name><![CDATA[HHS A Plus L-Karnitin Lepidyum İçeren 30 Kapsül]]></Name>
-<Brand><![CDATA[Hhs]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
-<Tax>1</Tax>
-<Stock>44</Stock>
-<Miad>2029-07-01</Miad>
-<Price>650.00</Price>
-<Price2>899.00</Price2>
-<Price3>827.00</Price3>
-<Price4>827.00</Price4>
-<Price5>827.00</Price5>
-<Price6>827.00</Price6>
-<Price7>1094.18</Price7>
-<Price8>1038.96</Price8>
-<Price9>829.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8684736020000</HepsiburadaSku>
-<SaticiStokKodu>8684736020000</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-plus-l-karnitin-lepidyum-iceren-30-kapsul-57731.jpg</Image1>
-<Description><![CDATA[<section><p><strong>HHS A Plus L-Karnitin Lepidyum &#304;&#231;eren 30 Kaps&#252;l</strong>, L-karnitin ve lepidyum ekstresini C vitamini, likopen ve bitkisel bile&#351;enlerle bir araya getiren kaps&#252;l formunda bir takviye edici g&#305;dad&#305;r. Cam &#351;i&#351;ede 30 kaps&#252;l olarak sunulur.</p><h2>HHS A Plus L-Karnitin Lepidyum &#304;&#231;eren 30 Kaps&#252;l &#214;zellikleri</h2><ul><li>30 kaps&#252;l, takviye edici g&#305;da</li><li>1 kaps&#252;lde 54,4 mg L-karnitin ve 31,1 mg lepidyum ekstresi</li><li>1 kaps&#252;lde 149,5 mg garsinya ekstresi ve 13 mg C vitamini</li><li>34 mg meyan k&#246;k&#252;, 29,3 mg zencefil, 26,6 mg ye&#351;il &#231;ay</li><li>21,7 mg likopen ve 20,4 mg bu&#287;day &#231;imi</li><li>Kaps&#252;l yap&#305;s&#305;nda hidroksipropil metil sel&#252;loz (E464)</li><li>G&#252;nde 1 kaps&#252;l kullan&#305;m</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Kahvalt&#305;dan yar&#305;m saat &#246;nce ya da 1 saat sonra g&#252;nde 1 kaps&#252;l&#252;n bol su ile al&#305;nmas&#305; &#246;nerilir.</p><h2>Uyar&#305;lar</h2><p>Tavsiye edilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n&#305;z. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;emez. Hamilelik ve emzirme d&#246;neminde kullan&#305;lmamal&#305;d&#305;r. Hastal&#305;k ya da ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n&#305;z. &#304;la&#231; de&#287;ildir. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde, oda s&#305;cakl&#305;&#287;&#305;nda saklay&#305;n&#305;z.</p><p>L-karnitin ve lepidyum i&#231;eren kaps&#252;l arayanlar &#252;r&#252;n&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[CC21-637740949414]]></Product_code>
 <Barcode>637740949414</Barcode>
 <Name><![CDATA[Blistex Agave Rescue Dudak Koruyucu 3,7 gr]]></Name>
@@ -85683,7 +85656,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>69</Stock>
+<Stock>68</Stock>
 <Miad></Miad>
 <Price>280.31</Price>
 <Price2>340.29</Price2>
