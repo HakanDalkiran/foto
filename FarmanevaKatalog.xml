@@ -25421,15 +25421,15 @@
 <Tax>1</Tax>
 <Stock>0</Stock>
 <Miad>2027-02-01</Miad>
-<Price>502.26</Price>
-<Price2>611.85</Price2>
-<Price3>611.85</Price3>
-<Price4>637.34</Price4>
-<Price5>629.08</Price5>
-<Price6>618.50</Price6>
-<Price7>882.22</Price7>
-<Price8>832.96</Price8>
-<Price9>618.50</Price9>
+<Price>654.41</Price>
+<Price2>787.40</Price2>
+<Price3>787.40</Price3>
+<Price4>828.49</Price4>
+<Price5>819.65</Price5>
+<Price6>804.00</Price6>
+<Price7>1100.51</Price7>
+<Price8>1045.11</Price8>
+<Price9>804.00</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQLKRO</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00705</SaticiStokKodu>
@@ -38984,6 +38984,34 @@
 <h3>Günde kaç kez kullanılır?</h3>
 <p>Günde iki kez fırçalama önerilir.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01074]]></Product_code>
+<Barcode>4987241198245</Barcode>
+<Name><![CDATA[Rohto Dry Aid Göz Damlası 10 ml]]></Name>
+<Brand><![CDATA[Rohto]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Göz Bakımı]]></category>
+<subCategory><![CDATA[Göz Damlası]]></subCategory>
+<Tax>10</Tax>
+<Stock>0</Stock>
+<Miad>2028-10-01</Miad>
+<Price>415.63</Price>
+<Price2>521.93</Price2>
+<Price3>521.93</Price3>
+<Price4>541.44</Price4>
+<Price5>532.56</Price5>
+<Price6>523.66</Price6>
+<Price7>803.45</Price7>
+<Price8>750.36</Price8>
+<Price9>523.66</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000TPKY43</HepsiburadaSku>
+<SaticiStokKodu>FRMNV01074</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/rohto-dry-aid-goz-damlasi-10-ml-10255.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/4987241198245-1_pig1m.webp</Image2>
+<Description><![CDATA[<section><p><strong>Rohto Dry Aid Göz Damlası 10 ml</strong>, kuru göz hissine yönelik geliştirilmiş, kayganlaştırıcı bir göz damlasıdır. Hipromelloz, glikol ve gliserin içeren formülü ile gözün yüzeyinde koruyucu bir tabaka oluşturmayı hedefler. Gün içinde ihtiyaç duyuldukça kullanılabilen 10 ml'lik pratik bir şişede sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Kuru gözler için kayganlaştırıcı göz damlasıdır.</li><li>Hipromelloz, glikol ve gliserin içerir.</li><li>Sodyum, potasyum ve klorür gibi elektrolitler içerir.</li><li>Koruyucu olarak benzalkonyum klorür içerir.</li><li>Göz yüzeyinde nem kaybını azaltmayı hedefleyen koruyucu bir tabaka oluşturur.</li><li>Çok dozlu 10 ml'lik şişede sunulur.</li><li>Açıldıktan sonra 30 gün içinde kullanılmalıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Eller yıkandıktan sonra baş hafifçe geriye yatırılır, alt göz kapağı nazikçe aşağı çekilerek damla uygulanır; şişe ucunun göze değmemesine dikkat edilir. Kesin doz ve kullanım için ambalajdaki kullanma talimatı esas alınır. Kontakt lens kullanıyorsanız talimatı kontrol edin.</p><h2>Uyarılar</h2><p>Yalnızca haricen, göz için kullanılır. Gözde rahatsızlık, görme değişikliği veya şikâyetlerin sürmesi hâlinde kullanım bırakılmalı ve bir sağlık uzmanına danışılmalıdır. 25 °C'nin altında, güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklanmalıdır.</p><h2>Sık Sorulan Sorular</h2><h3>Rohto Dry Aid içinde ne var?</h3><p>Hipromelloz, glikol ve gliserin ile sodyum, potasyum ve klorür gibi elektrolitler bulunur; koruyucu madde olarak benzalkonyum klorür vardır.</p><h3>Rohto Dry Aid açıldıktan sonra ne kadar kullanılır?</h3><p>Açıldıktan sonra 30 gün içinde kullanılmalıdır. 25 °C altında, güneş ışığından uzakta saklanır.</p><h3>Rohto Dry Aid kontakt lensle kullanılır mı?</h3><p>Benzalkonyum klorür içerdiği için kontakt lens kullanıyorsanız ambalajdaki kullanma talimatını kontrol edin.</p><p>Rohto Dry Aid Göz Damlası 10 ml ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01075]]></Product_code>
@@ -58313,7 +58341,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>242.16</Price>
 <Price2>327.29</Price2>
@@ -84426,8 +84454,8 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2029-10-01</Miad>
+<Stock>1</Stock>
+<Miad>2027-02-01</Miad>
 <Price>145.27</Price>
 <Price2>205.64</Price2>
 <Price3>205.64</Price3>
