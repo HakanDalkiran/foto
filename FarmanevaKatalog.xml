@@ -67406,17 +67406,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2029-03-01</Miad>
-<Price>407.91</Price>
-<Price2>502.99</Price2>
-<Price3>502.99</Price3>
-<Price4>518.81</Price4>
-<Price5>510.91</Price5>
-<Price6>503.47</Price6>
-<Price7>746.85</Price7>
-<Price8>701.41</Price8>
-<Price9>503.47</Price9>
+<Price>431.71</Price>
+<Price2>530.45</Price2>
+<Price3>530.45</Price3>
+<Price4>548.71</Price4>
+<Price5>540.72</Price5>
+<Price6>532.49</Price6>
+<Price7>781.00</Price7>
+<Price8>734.60</Price8>
+<Price9>532.49</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>33984010383</HepsiburadaSku>
 <SaticiStokKodu>33984010383</SaticiStokKodu>
@@ -74720,7 +74720,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>369</Stock>
+<Stock>366</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -75226,7 +75226,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>28</Stock>
+<Stock>19</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -76278,7 +76278,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>283</Stock>
+<Stock>282</Stock>
 <Miad></Miad>
 <Price>159.04</Price>
 <Price2>212.33</Price2>
@@ -77525,7 +77525,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>197</Stock>
+<Stock>193</Stock>
 <Miad></Miad>
 <Price>354.51</Price>
 <Price2>423.69</Price2>
@@ -77636,7 +77636,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>180</Stock>
+<Stock>177</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -78989,9 +78989,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>126.74</Price>
-<Price2>171.30</Price2>
-<Price3>171.30</Price3>
+<Price>126.73</Price>
+<Price2>171.29</Price2>
+<Price3>171.29</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79930,9 +79930,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.72</Price>
-<Price2>209.68</Price2>
-<Price3>209.68</Price3>
+<Price>156.71</Price>
+<Price2>209.66</Price2>
+<Price3>209.66</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81364,7 +81364,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>81</Stock>
+<Stock>78</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>264.21</Price2>
@@ -85663,7 +85663,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>58</Stock>
+<Stock>54</Stock>
 <Miad></Miad>
 <Price>280.31</Price>
 <Price2>340.29</Price2>
@@ -90101,7 +90101,7 @@
 <Product_code><![CDATA[YI100-8681438468505]]></Product_code>
 <Barcode>YI-8681438468505</Barcode>
 <Name><![CDATA[Ledaxc Vitamin C Vitamin D ve Çinko İçeren 30 Kapsül 100 Adet]]></Name>
-<Brand><![CDATA[Leda]]></Brand>
+<Brand><![CDATA[Diğer]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
@@ -97764,7 +97764,7 @@
 <Product_code><![CDATA[YI100-8697456221688]]></Product_code>
 <Barcode>YI-8697456221688</Barcode>
 <Name><![CDATA[Ünle Limon Kolonyası Pvc Sprey 80° 150 ml 100 Adet]]></Name>
-<Brand><![CDATA[Ünle]]></Brand>
+<Brand><![CDATA[Diğer]]></Brand>
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
