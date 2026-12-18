@@ -27710,8 +27710,8 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>16</Stock>
-<Miad>2027-05-01</Miad>
+<Stock>4</Stock>
+<Miad>2029-07-01</Miad>
 <Price>199.66</Price>
 <Price2>262.70</Price2>
 <Price3>262.70</Price3>
@@ -42561,17 +42561,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2028-01-01</Miad>
-<Price>569.41</Price>
-<Price2>689.33</Price2>
-<Price3>689.33</Price3>
-<Price4>721.70</Price4>
-<Price5>713.19</Price5>
-<Price6>700.37</Price6>
-<Price7>978.56</Price7>
-<Price8>926.59</Price8>
-<Price9>700.37</Price9>
+<Price>619.81</Price>
+<Price2>747.48</Price2>
+<Price3>747.48</Price3>
+<Price4>785.02</Price4>
+<Price5>776.31</Price5>
+<Price6>761.82</Price6>
+<Price7>1050.87</Price7>
+<Price8>996.87</Price8>
+<Price9>761.82</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>033984012547</HepsiburadaSku>
 <SaticiStokKodu>033984012547</SaticiStokKodu>
@@ -54682,7 +54682,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2029-08-01</Miad>
 <Price>449.56</Price>
 <Price2>551.04</Price2>
@@ -57875,17 +57875,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>20</Stock>
 <Miad>2027-05-01</Miad>
-<Price>1086.30</Price>
-<Price2>1285.73</Price2>
-<Price3>1285.73</Price3>
-<Price4>1371.08</Price4>
-<Price5>1360.59</Price5>
-<Price6>1330.56</Price6>
-<Price7>1720.15</Price7>
-<Price8>1647.30</Price8>
-<Price9>1330.56</Price9>
+<Price>1224.00</Price>
+<Price2>1444.61</Price2>
+<Price3>1444.61</Price3>
+<Price4>1544.07</Price4>
+<Price5>1533.06</Price5>
+<Price6>1498.44</Price6>
+<Price7>1917.71</Price7>
+<Price8>1839.29</Price8>
+<Price9>1498.44</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000JLDC4E</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01672</SaticiStokKodu>
@@ -81601,7 +81601,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>140</Stock>
+<Stock>139</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -85155,7 +85155,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>1</Stock>
 <Miad>2027-01-01</Miad>
 <Price>237.91</Price>
 <Price2>306.83</Price2>
