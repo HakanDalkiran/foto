@@ -10361,7 +10361,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>594.15</Price>
 <Price2>745.53</Price2>
@@ -20938,7 +20938,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>220</Stock>
+<Stock>219</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -21559,7 +21559,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Havalı Yatak]]></category>
 <Tax>10</Tax>
-<Stock>23</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>1147.41</Price>
 <Price2>1378.01</Price2>
@@ -32258,7 +32258,7 @@
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
 <Stock>6</Stock>
-<Miad>2029-07-01</Miad>
+<Miad>2027-11-01</Miad>
 <Price>356.91</Price>
 <Price2>444.14</Price2>
 <Price3>444.14</Price3>
@@ -60586,8 +60586,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>56</Stock>
-<Miad>2027-07-01</Miad>
+<Stock>112</Stock>
+<Miad>2029-06-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
 <Price3>619.70</Price3>
@@ -65786,7 +65786,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>44</Stock>
+<Stock>43</Stock>
 <Miad></Miad>
 <Price>616.16</Price>
 <Price2>756.52</Price2>
@@ -69472,7 +69472,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>218</Stock>
+<Stock>216</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -70521,7 +70521,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>57</Stock>
+<Stock>55</Stock>
 <Miad></Miad>
 <Price>672.35</Price>
 <Price2>822.26</Price2>
