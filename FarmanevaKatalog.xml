@@ -74212,7 +74212,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>147</Stock>
 <Miad></Miad>
 <Price>106.85</Price>
 <Price2>145.32</Price2>
@@ -75218,11 +75218,11 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>96</Stock>
 <Miad></Miad>
-<Price>525.83</Price>
-<Price2>631.73</Price2>
-<Price3>631.73</Price3>
+<Price>521.85</Price>
+<Price2>627.18</Price2>
+<Price3>627.18</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -75730,7 +75730,7 @@
 <category><![CDATA[El & Ayak Bakımı]]></category>
 <subCategory><![CDATA[Ayak Bakımı]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>364</Stock>
 <Miad></Miad>
 <Price>218.68</Price>
 <Price2>275.48</Price2>
@@ -75927,7 +75927,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
 <Price>88.47</Price>
 <Price2>131.64</Price2>
@@ -77015,7 +77015,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Yağı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
 <Price>139.16</Price>
 <Price2>189.60</Price2>
@@ -77463,7 +77463,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>19</Stock>
 <Miad></Miad>
 <Price>332.00</Price>
 <Price2>398.39</Price2>
@@ -77711,7 +77711,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>3208.63</Price>
 <Price2>3663.50</Price2>
@@ -78046,11 +78046,11 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
-<Price>221.66</Price>
-<Price2>283.93</Price2>
-<Price3>283.93</Price3>
+<Price>221.56</Price>
+<Price2>283.82</Price2>
+<Price3>283.82</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78127,11 +78127,11 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>100</Stock>
 <Miad></Miad>
-<Price>385.67</Price>
-<Price2>471.47</Price2>
-<Price3>471.47</Price3>
+<Price>358.34</Price>
+<Price2>440.22</Price2>
+<Price3>440.22</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78154,11 +78154,11 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>302</Stock>
 <Miad></Miad>
-<Price>206.80</Price>
-<Price2>266.94</Price2>
-<Price3>266.94</Price3>
+<Price>206.75</Price>
+<Price2>266.88</Price2>
+<Price3>266.88</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78212,11 +78212,11 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>197</Stock>
 <Miad></Miad>
-<Price>293.22</Price>
-<Price2>365.76</Price2>
-<Price3>365.76</Price3>
+<Price>283.95</Price>
+<Price2>355.16</Price2>
+<Price3>355.16</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79895,9 +79895,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.77</Price>
-<Price2>209.73</Price2>
-<Price3>209.73</Price3>
+<Price>156.76</Price>
+<Price2>209.72</Price2>
+<Price3>209.72</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
