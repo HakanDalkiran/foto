@@ -102,7 +102,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>15</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>4037.50</Price>
 <Price2>4759.02</Price2>
@@ -2787,7 +2787,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2029-02-01</Miad>
 <Price>752.16</Price>
 <Price2>933.28</Price2>
@@ -6102,7 +6102,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>143</Stock>
+<Stock>142</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -10361,7 +10361,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>594.15</Price>
 <Price2>745.53</Price2>
@@ -12885,7 +12885,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>166</Stock>
+<Stock>151</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1021.70</Price>
 <Price2>1211.19</Price2>
@@ -20938,7 +20938,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>219</Stock>
+<Stock>220</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -21611,7 +21611,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>23</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>641.66</Price>
 <Price2>786.35</Price2>
@@ -33323,7 +33323,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>58</Stock>
+<Stock>57</Stock>
 <Miad>2029-01-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -49396,7 +49396,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2027-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -58197,7 +58197,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>169</Stock>
+<Stock>159</Stock>
 <Miad>2027-07-01</Miad>
 <Price>1104.15</Price>
 <Price2>1306.33</Price2>
@@ -62389,7 +62389,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>3</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>1350.65</Price>
 <Price2>1615.77</Price2>
@@ -67639,7 +67639,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>143</Stock>
+<Stock>142</Stock>
 <Miad>2028-07-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -70495,7 +70495,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>15</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>637.41</Price>
 <Price2>781.38</Price2>
@@ -73581,7 +73581,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2029-10-01</Miad>
 <Price>337.31</Price>
 <Price2>421.53</Price2>
@@ -81577,33 +81577,6 @@
 <Description><![CDATA[<section><p><strong>Wellcare Provim Shape 30 Kapsül</strong>, Wellcare markalı, probiyotik mikroorganizma içeren takviye edici gıdadır. Her kapsülde 10 milyar CFU patentli Bifidobacterium animalis subsp. lactis B420 suşu bulunur. Kutuda 30 kapsül yer alır ve yetişkinlere yöneliktir.</p><h2>Wellcare Provim Shape Özellikleri</h2><ul><li>Kutuda 30 kapsül bulunur; günlük 1 kapsül kullanımına göre 30 günlük pakettir.</li><li>Her kapsülde 10 x 10^9 (10 milyar) CFU Bifidobacterium animalis subsp. lactis B420 yer alır.</li><li>Probiyotik suş, patentli B420 formundadır.</li><li>Kutu üzerinde gluten içermez ibaresi bulunur.</li><li>Takviye edici gıda statüsündedir; ilaç değildir.</li><li>Wellcare, İlko İlaç bünyesindeki tüketici sağlığı markasıdır.</li><li>Kompakt kutu yapısı sayesinde çantada veya masada kolayca taşınır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Üretici bilgisine göre yetişkinler günde 1 kapsülü, tercih ettikleri bir öğünden yaklaşık yarım saat önce alır. Kapsülü yeterli miktarda su ile yutun.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar dengeli ve çeşitli beslenmenin yerini tutmaz; tıbbi tedavi amacıyla kullanılmaz. Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme, kronik rahatsızlık veya düzenli ilaç kullanımı durumunda kullanmadan önce hekiminize veya eczacınıza danışın. Çocukların ulaşamayacağı, serin ve kuru yerde saklayın.</p><p>Wellcare Provim Shape 30 Kapsül Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV02214]]></Product_code>
-<Barcode>8699680510101</Barcode>
-<Name><![CDATA[Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml]]></Name>
-<Brand><![CDATA[Wellcare]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Genel Takviye Edici Gıda]]></category>
-<Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2030-06-01</Miad>
-<Price>237.06</Price>
-<Price2>305.85</Price2>
-<Price3>305.85</Price3>
-<Price4>304.17</Price4>
-<Price5>296.92</Price5>
-<Price6>295.18</Price6>
-<Price7>501.73</Price7>
-<Price8>452.21</Price8>
-<Price9>295.18</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8699680510101</HepsiburadaSku>
-<SaticiStokKodu>8699680510101</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8699680510101-0_aq39n.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8699680510101-1_7b36e.jpg</Image2>
-<Description><![CDATA[<section><p><strong>Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml</strong>, Wellcare markalı, her püskürtmesinde 500 mcg metilkobalamin (B12 vitamini) içeren dil altı sprey takviye edici gıdadır. 5 ml'lik şişede 62 püskürtme bulunur.</p><h2>Wellcare Vitamin B12 Sprey Özellikleri</h2><ul><li>1 püskürtme = 500 mcg B12 vitamini (metilkobalamin) içerir.</li><li>Şişede toplam 62 püskürtme bulunur.</li><li>5 ml hacimli, çantaya sığan pratik sprey şişedir.</li><li>Dil altına püskürtülerek kullanılan ağız spreyi formdur.</li><li>Ambalaj bilgisine göre şeker ve tatlandırıcı içermez.</li><li>Ambalaj bilgisine göre renklendirici ve gluten içermez.</li><li>Takviye edici gıda statüsündedir; ilaç değildir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Üretici bilgisine göre günde 1 püskürtme dil altına uygulanır. Ambalaj üzerindeki kullanım talimatına uyun.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar dengeli ve çeşitli beslenmenin yerini tutmaz; tıbbi tedavi amacıyla kullanılmaz. Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme, kronik rahatsızlık veya düzenli ilaç kullanımı durumunda kullanmadan önce hekiminize veya eczacınıza danışın. Çocukların ulaşamayacağı, serin ve kuru yerde saklayın.</p><p>Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV02215]]></Product_code>
 <Barcode>3337875926836</Barcode>
 <Name><![CDATA[CeraVe Blemish Clay To Foam Cleanser 118 ml]]></Name>
@@ -82265,7 +82238,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>19</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>259.25</Price>
 <Price2>347.60</Price2>
@@ -86328,6 +86301,33 @@
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/ocean-ultimate-30-kapsul-57681.jpg</Image1>
 <Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/ocean-ultimate-30-kapsul-57682.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Ocean Ultimate 30 Kaps&#252;l</strong>, trigliserid formda bal&#305;k ya&#287;&#305; i&#231;eren, limon aromal&#305; softjel kaps&#252;l formunda bir takviye edici g&#305;dad&#305;r. Ambalaj&#305;nda kaps&#252;l ba&#351;&#305;na 1200 mg saf bal&#305;k ya&#287;&#305; ve 1050 mg omega 3 yazar; 30 kaps&#252;ll&#252;k kutuda sunulur. Bu s&#252;r&#252;m 1200 mg'l&#305;k eski form&#252;ll&#252; &#252;r&#252;nd&#252;r.</p><h2>Ocean Ultimate &#214;zellikleri</h2><ul><li>30 softjel kaps&#252;l i&#231;erir.</li><li>Kaps&#252;l ba&#351;&#305;na 1200 mg bal&#305;k ya&#287;&#305; bulunur.</li><li>Kaps&#252;l ba&#351;&#305;na 1050 mg toplam omega 3 bulunur.</li><li>Kaps&#252;l ba&#351;&#305;na 580 mg EPA ve 390 mg DHA i&#231;erir.</li><li>Kaps&#252;l ba&#351;&#305;na 80 mg di&#287;er omega 3 ya&#287; asitleri bulunur.</li><li>Trigliserid formdad&#305;r ve bal&#305;k jelatini kullan&#305;l&#305;r.</li><li>Limon aromal&#305;d&#305;r; antioksidan olarak tokoferolce zengin ekstrakt i&#231;erir.</li><li>Kaps&#252;l bile&#351;eni jelatin, gliserol ve sudur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Sat&#305;c&#305; sayfas&#305;nda yeti&#351;kinler i&#231;in g&#252;nde 1-2 kaps&#252;l, tercihen yemekle birlikte su ile al&#305;naca&#287;&#305; belirtilir. Ambalajdaki &#246;neriye uyun ve tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Bal&#305;k ve bal&#305;k &#252;r&#252;nleri i&#231;erir; bal&#305;k ve bal&#305;k &#252;r&#252;nlerine hassasiyeti olanlar kullanmamal&#305;d&#305;r. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. &#304;la&#231; de&#287;ildir. Hamilelik, emzirme d&#246;nemi, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda sa&#287;l&#305;k profesyoneline dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde saklay&#305;n.</p><p>Limon aromal&#305; bal&#305;k ya&#287;&#305; kaps&#252;l&#252; arayanlar Ocean Ultimate 30 Kaps&#252;l'&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02214]]></Product_code>
+<Barcode>8699680510101</Barcode>
+<Name><![CDATA[Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml]]></Name>
+<Brand><![CDATA[Wellcare]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Genel Takviye Edici Gıda]]></category>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2030-06-01</Miad>
+<Price>237.06</Price>
+<Price2>305.85</Price2>
+<Price3>305.85</Price3>
+<Price4>304.17</Price4>
+<Price5>296.92</Price5>
+<Price6>295.18</Price6>
+<Price7>501.73</Price7>
+<Price8>452.21</Price8>
+<Price9>295.18</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699680510101</HepsiburadaSku>
+<SaticiStokKodu>8699680510101</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699680510101-0_aq39n.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8699680510101-1_7b36e.jpg</Image2>
+<Description><![CDATA[<section><p><strong>Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml</strong>, Wellcare markalı, her püskürtmesinde 500 mcg metilkobalamin (B12 vitamini) içeren dil altı sprey takviye edici gıdadır. 5 ml'lik şişede 62 püskürtme bulunur.</p><h2>Wellcare Vitamin B12 Sprey Özellikleri</h2><ul><li>1 püskürtme = 500 mcg B12 vitamini (metilkobalamin) içerir.</li><li>Şişede toplam 62 püskürtme bulunur.</li><li>5 ml hacimli, çantaya sığan pratik sprey şişedir.</li><li>Dil altına püskürtülerek kullanılan ağız spreyi formdur.</li><li>Ambalaj bilgisine göre şeker ve tatlandırıcı içermez.</li><li>Ambalaj bilgisine göre renklendirici ve gluten içermez.</li><li>Takviye edici gıda statüsündedir; ilaç değildir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Üretici bilgisine göre günde 1 püskürtme dil altına uygulanır. Ambalaj üzerindeki kullanım talimatına uyun.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar dengeli ve çeşitli beslenmenin yerini tutmaz; tıbbi tedavi amacıyla kullanılmaz. Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme, kronik rahatsızlık veya düzenli ilaç kullanımı durumunda kullanmadan önce hekiminize veya eczacınıza danışın. Çocukların ulaşamayacağı, serin ve kuru yerde saklayın.</p><p>Wellcare Vitamin B12 500 mcg Dil Altı Sprey 5 ml Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02190]]></Product_code>
