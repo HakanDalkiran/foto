@@ -27712,15 +27712,15 @@
 <Tax>1</Tax>
 <Stock>4</Stock>
 <Miad>2029-07-01</Miad>
-<Price>199.66</Price>
-<Price2>262.70</Price2>
-<Price3>262.70</Price3>
-<Price4>257.18</Price4>
-<Price5>250.07</Price5>
-<Price6>249.58</Price6>
-<Price7>448.07</Price7>
-<Price8>389.10</Price8>
-<Price9>249.58</Price9>
+<Price>198.81</Price>
+<Price2>261.72</Price2>
+<Price3>261.72</Price3>
+<Price4>256.11</Price4>
+<Price5>249.01</Price5>
+<Price6>248.54</Price6>
+<Price7>446.85</Price7>
+<Price8>387.95</Price8>
+<Price9>248.54</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OE99KA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00774</SaticiStokKodu>
@@ -62065,7 +62065,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>41</Stock>
+<Stock>40</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
