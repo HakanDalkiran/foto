@@ -1135,6 +1135,7 @@ FRMNV01235,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vit
 FRMNV01236,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV01237,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV01238,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-A
+FRMNV01240,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-D
 FRMNV01241,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-B
 FRMNV01242,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-A
 FRMNV01243,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-A
@@ -1786,6 +1787,7 @@ FRMNV01931,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-D
 FRMNV01932,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-A
 FRMNV01933,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-A
 FRMNV01934,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-B
+FRMNV01936,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV01937,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-C
 FRMNV01938,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-D
 FRMNV01939,Kişisel Bakım > Deodorant & Parfüm > Kolonya,479,Kişisel Bakım,G-B
@@ -2273,7 +2275,6 @@ CC21-8680512633853,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey
 CC21-8699037121110,Kişisel Bakım > Kadın Hijyen Ürünleri > Gebelik Testi,1680,Kişisel Bakım,G-B
 FRMNV02182,Kişisel Bakım > Saç Bakımı > Saç Serumu,486,Kişisel Bakım,G-D
 FRMNV02183,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-C
-FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02185,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02186,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02188,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
@@ -2470,6 +2471,7 @@ FRMNV02360,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV02361,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV02362,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV02363,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
+FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02214,Vitamin & Takviye > Genel Takviye Edici Gıda,525,Vitamin & Takviye,G-D
 FRMNV02190,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV02187,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
