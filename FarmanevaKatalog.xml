@@ -5856,17 +5856,17 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Yağlı Saçlar İçin Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
-<Price>327.16</Price>
-<Price2>428.29</Price2>
-<Price3>428.29</Price3>
-<Price4>439.76</Price4>
-<Price5>430.20</Price5>
-<Price6>423.65</Price6>
-<Price7>720.31</Price7>
-<Price8>662.95</Price8>
-<Price9>423.65</Price9>
+<Price>362.00</Price>
+<Price2>469.69</Price2>
+<Price3>469.69</Price3>
+<Price4>485.74</Price4>
+<Price5>476.02</Price5>
+<Price6>467.96</Price6>
+<Price7>774.74</Price7>
+<Price8>715.42</Price8>
+<Price9>467.96</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKZI5</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00168</SaticiStokKodu>
@@ -47537,17 +47537,17 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
-<Price>246.50</Price>
-<Price2>332.45</Price2>
-<Price3>332.45</Price3>
-<Price4>333.29</Price4>
-<Price5>324.14</Price5>
-<Price6>321.08</Price6>
-<Price7>594.28</Price7>
-<Price8>541.48</Price8>
-<Price9>321.08</Price9>
+<Price>285.00</Price>
+<Price2>378.19</Price2>
+<Price3>378.19</Price3>
+<Price4>384.11</Price4>
+<Price5>374.76</Price5>
+<Price6>370.04</Price6>
+<Price7>654.43</Price7>
+<Price8>599.46</Price8>
+<Price9>370.04</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8680512631637</HepsiburadaSku>
 <SaticiStokKodu>8680512631637</SaticiStokKodu>
@@ -75139,7 +75139,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>317.09</Price>
 <Price2>393.05</Price2>
@@ -75787,7 +75787,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>181</Stock>
+<Stock>176</Stock>
 <Miad></Miad>
 <Price>337.81</Price>
 <Price2>416.74</Price2>
@@ -76135,9 +76135,9 @@
 <Tax>1</Tax>
 <Stock>66</Stock>
 <Miad></Miad>
-<Price>780.29</Price>
-<Price2>902.27</Price2>
-<Price3>902.27</Price3>
+<Price>775.32</Price>
+<Price2>896.69</Price2>
+<Price3>896.69</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76191,7 +76191,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>281</Stock>
+<Stock>279</Stock>
 <Miad></Miad>
 <Price>159.04</Price>
 <Price2>212.33</Price2>
@@ -78048,7 +78048,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>216.69</Price>
 <Price2>278.25</Price2>
@@ -78160,7 +78160,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>102</Stock>
+<Stock>101</Stock>
 <Miad></Miad>
 <Price>283.95</Price>
 <Price2>355.16</Price2>
@@ -78386,7 +78386,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>76</Stock>
+<Stock>75</Stock>
 <Miad></Miad>
 <Price>128.92</Price>
 <Price2>177.89</Price2>
@@ -79506,9 +79506,9 @@
 <Tax>10</Tax>
 <Stock>120</Stock>
 <Miad></Miad>
-<Price>106.44</Price>
-<Price2>148.29</Price2>
-<Price3>148.29</Price3>
+<Price>107.23</Price>
+<Price2>149.19</Price2>
+<Price3>149.19</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81250,7 +81250,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>264.21</Price2>
