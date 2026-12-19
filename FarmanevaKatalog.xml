@@ -131,7 +131,7 @@
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <subCategory><![CDATA[Spacer]]></subCategory>
 <Tax>10</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
@@ -566,7 +566,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2027-02-01</Miad>
 <Price>275.00</Price>
 <Price2>349.63</Price2>
@@ -2147,35 +2147,6 @@
 <p>Takviye edici gıdadır; ilaç değildir. Hastalıkların önlenmesi veya tedavisi amacıyla kullanılamaz. Tavsiye edilen günlük porsiyonu aşmayınız. Çocukların ulaşamayacağı yerde saklayınız. Hamilelik ve emzirme döneminde ya da düzenli ilaç kullanımı durumunda mutlaka doktorunuza danışınız.</p>
 <p>Armin Resverol Şurup'u Farmaneva güvencesiyle sipariş edebilirsiniz.</p>
 </section><p>Normal beslenmenin yerine geçmez.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00071]]></Product_code>
-<Barcode>8699856710083</Barcode>
-<Name><![CDATA[Artelac Advanced Göz Damlası 0,5 ml x 30 Adet]]></Name>
-<Brand><![CDATA[Artelac]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Göz Bakımı]]></category>
-<subCategory><![CDATA[Göz Damlası]]></subCategory>
-<Tax>10</Tax>
-<Stock>8</Stock>
-<Miad>2028-02-01</Miad>
-<Price>421.58</Price>
-<Price2>528.89</Price2>
-<Price3>528.89</Price3>
-<Price4>549.09</Price4>
-<Price5>540.18</Price5>
-<Price6>531.06</Price6>
-<Price7>812.33</Price7>
-<Price8>758.96</Price8>
-<Price9>531.06</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8699856710083</HepsiburadaSku>
-<SaticiStokKodu>8699856710083</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/artelac-advanced-goz-damlasi-0-5-ml-x-30-adet-7885.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8699856710083-1_urbfe.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8699856710083-2_859vs.webp</Image3>
-<Description><![CDATA[<section><p><strong>Artelac Advanced Göz Damlası 0,5 ml x 30 Adet</strong>, %0,2 hyaluronik asit içeren, koruyucu madde bulunmayan ve tek kullanımlık flakonlarda sunulan bir göz damlasıdır. Gözlerinde kuruluk hissi olanlar ve kontakt lens kullananlar için hazırlanmış formülü, gün içinde ihtiyaç duyuldukça kullanılabilir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>%0,2 hyaluronik asit içerir</li><li>Göz yüzeyini nemlendirmeye yönelik formüle sahiptir</li><li>Koruyucu madde bulunmayan formülü hassas gözlere uygundur</li><li>Kontakt lens kullanıcıları için uygundur</li><li>Ekran başında uzun süre çalışanlar, klima ve rüzgarlı ortamlarda bulunanlar için hazırlanmıştır</li><li>0,5 ml'lik 30 adet tek kullanımlık flakon içerir</li><li>Tek doz flakonlar hijyenik kullanım sağlar ve çantada kolayca taşınır</li></ul><h2>Nasıl Kullanılır?</h2><p>Uygulamadan önce ellerinizi yıkayın. Başınızı hafifçe geriye eğin, alt göz kapağınızı nazikçe aşağı çekin ve göze bir damla damlatın. Gözünüzü birkaç saniye kapalı tutun. Gün içinde ihtiyaç duyuldukça tekrarlanabilir; ayrıntılı kullanım bilgisi için ambalaj talimatını inceleyin.</p><h2>Uyarılar</h2><p>Flakon ucunu göze veya başka bir yüzeye temas ettirmeyin. Açılan flakonu kullanımdan sonra atın, tekrar kullanmayın. Göz damlasını başka kişilerle paylaşmayın. Gözde tahriş ya da alerjik reaksiyon gelişirse kullanımı bırakın ve hekiminize danışın. Çocukların ulaşamayacağı yerde, oda sıcaklığında saklayın.</p><p>Artelac Advanced Göz Damlası 0,5 ml x 30 Adet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00072]]></Product_code>
@@ -6102,7 +6073,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>142</Stock>
+<Stock>141</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -6578,7 +6549,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>108</Stock>
+<Stock>105</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -11519,7 +11490,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>102</Stock>
+<Stock>95</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -14024,7 +13995,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -21485,7 +21456,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Baskül]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>1359.91</Price>
 <Price2>1626.61</Price2>
@@ -31995,7 +31966,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>22</Stock>
 <Miad>2027-11-01</Miad>
 <Price>415.65</Price>
 <Price2>511.92</Price2>
@@ -32938,7 +32909,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>44</Stock>
+<Stock>42</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33323,7 +33294,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>56</Stock>
+<Stock>54</Stock>
 <Miad>2029-01-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -35249,7 +35220,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -36158,7 +36129,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>109</Stock>
+<Stock>110</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -41972,7 +41943,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>21</Stock>
+<Stock>19</Stock>
 <Miad>2030-02-01</Miad>
 <Price>1017.28</Price>
 <Price2>1248.30</Price2>
@@ -43859,7 +43830,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2030-02-01</Miad>
 <Price>752.16</Price>
 <Price2>900.19</Price2>
@@ -49396,7 +49367,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2027-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -52896,7 +52867,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>268</Stock>
+<Stock>269</Stock>
 <Miad>2028-10-01</Miad>
 <Price>207.31</Price>
 <Price2>278.22</Price2>
@@ -52922,7 +52893,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <Tax>20</Tax>
-<Stock>124</Stock>
+<Stock>123</Stock>
 <Miad></Miad>
 <Price>127.42</Price>
 <Price2>190.96</Price2>
@@ -53424,15 +53395,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53675,7 +53646,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>153</Stock>
+<Stock>151</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -60671,7 +60642,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -66253,7 +66224,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tens Cihazı Aksesuarları]]></category>
 <Tax>10</Tax>
-<Stock>258</Stock>
+<Stock>254</Stock>
 <Miad>2027-11-01</Miad>
 <Price>55.17</Price>
 <Price2>100.24</Price2>
@@ -67472,7 +67443,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>4</Stock>
 <Miad>2028-07-01</Miad>
 <Price>1147.47</Price>
 <Price2>1356.31</Price2>
@@ -67640,7 +67611,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2027-10-01</Miad>
 <Price>399.41</Price>
 <Price2>493.18</Price2>
@@ -68662,7 +68633,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>37</Stock>
+<Stock>36</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -69331,7 +69302,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>36</Stock>
+<Stock>37</Stock>
 <Miad>2029-03-01</Miad>
 <Price>493.85</Price>
 <Price2>602.15</Price2>
@@ -69417,7 +69388,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>39</Stock>
+<Stock>38</Stock>
 <Miad>2029-04-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -69445,7 +69416,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>206</Stock>
+<Stock>196</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -71469,7 +71440,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>34</Stock>
 <Miad>2027-09-01</Miad>
 <Price>474.30</Price>
 <Price2>579.59</Price2>
@@ -71991,7 +71962,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>85</Stock>
+<Stock>83</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -72320,7 +72291,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>202</Stock>
+<Stock>203</Stock>
 <Miad>2029-04-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -72451,7 +72422,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -84248,7 +84219,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-09-01</Miad>
 <Price>575.37</Price>
 <Price2>696.21</Price2>
@@ -87690,7 +87661,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-03-01</Miad>
 <Price>4590.00</Price>
 <Price2>5569.20</Price2>
@@ -89448,9 +89419,9 @@
 <Tax>10</Tax>
 <Stock>25</Stock>
 <Miad></Miad>
-<Price>6300.00</Price>
-<Price2>7660.15</Price2>
-<Price3>7660.15</Price3>
+<Price>6120.00</Price>
+<Price2>7449.57</Price2>
+<Price3>7449.57</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -90231,7 +90202,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>12</Stock>
 <Miad>2030-02-01</Miad>
 <Price>4482.00</Price>
 <Price2>5533.34</Price2>
@@ -90258,7 +90229,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>12</Stock>
 <Miad>2030-01-01</Miad>
 <Price>4482.00</Price>
 <Price2>5533.34</Price2>
@@ -90458,7 +90429,7 @@
 <category><![CDATA[Hasta Bezi]]></category>
 <subCategory><![CDATA[Hasta Altı Bezi]]></subCategory>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-01-01</Miad>
 <Price>5400.00</Price>
 <Price2>6607.27</Price2>
@@ -93791,7 +93762,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2027-12-01</Miad>
 <Price>8325.00</Price>
 <Price2>9744.29</Price2>
@@ -95063,7 +95034,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-09-01</Miad>
 <Price>5381.64</Price>
 <Price2>6390.13</Price2>
@@ -96761,9 +96732,9 @@
 <Tax>10</Tax>
 <Stock>5</Stock>
 <Miad></Miad>
-<Price>6703.20</Price>
-<Price2>8131.61</Price2>
-<Price3>8131.61</Price3>
+<Price>7650.00</Price>
+<Price2>9239.47</Price2>
+<Price3>9239.47</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -97800,7 +97771,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>3537.00</Price>
 <Price2>4553.10</Price2>
@@ -98903,7 +98874,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Medikal Krem & Sprey]]></category>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2029-12-01</Miad>
 <Price>6921.00</Price>
 <Price2>8940.21</Price2>
@@ -99795,11 +99766,11 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Yarabandı]]></subCategory>
 <Tax>10</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-01-01</Miad>
-<Price>5940.00</Price>
-<Price2>7364.29</Price2>
-<Price3>7364.29</Price3>
+<Price>6183.00</Price>
+<Price2>7648.56</Price2>
+<Price3>7648.56</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102938,7 +102909,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Organik & Doğal]]></category>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-06-01</Miad>
 <Price>4293.00</Price>
 <Price2>5422.33</Price2>
@@ -103065,7 +103036,7 @@
 <Product>
 <Product_code><![CDATA[YI50-8684008381006]]></Product_code>
 <Barcode>YI-8684008381006</Barcode>
-<Name><![CDATA[Dr. Black Bitkisel Atom Çayı 200 gr 50 Adet]]></Name>
+<Name><![CDATA[Dr. Black Bitkisel Atom Çayı 150 gr 50 Adet]]></Name>
 <Brand><![CDATA[Dr Black]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bitkisel Ürünler]]></category>
@@ -103073,9 +103044,9 @@
 <Tax>1</Tax>
 <Stock>2</Stock>
 <Miad>2028-10-01</Miad>
-<Price>5127.75</Price>
-<Price2>6442.10</Price2>
-<Price3>6442.10</Price3>
+<Price>5805.00</Price>
+<Price2>7223.24</Price2>
+<Price3>7223.24</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103830,32 +103801,6 @@
 <Description><![CDATA[<section><p><strong>Nimo Elektrikli Burun Aspiratörü Bebekler İçin (H-031)</strong>, bebeklerin burun temizliğinde kullanılmak üzere tasarlanmış, şarj edilebilir elektrikli bir burun aspiratörüdür. Farklı emiş kademeleri ve değiştirilebilir başlıklarla birlikte sunulur.</p><h2>Nimo Ürün Özellikleri</h2><ul><li>Model: H-031</li><li>5 farklı emiş gücü kademesi</li><li>3 farklı başlık: geniş uç, huni uç ve kubbe uç</li><li>USB şarj kablosuyla şarj edilebilir</li><li>Melodili müzik özelliği</li><li>LED aydınlatma ve dijital gösterge</li><li>Saklama kutusu ile sunulur</li><li>Gövde beyaz ve gri renktedir</li></ul><h2>Nasıl Kullanılır?</h2><p>İlk kullanımdan önce kılavuzu okuyun ve cihazı şarj edin. Uygun başlığı takın, en düşük kademeden başlayın ve ucu burun girişine nazikçe yerleştirip kısa aralıklarla uygulayın. Her kullanımdan sonra başlığı ve hazneyi kılavuza göre temizleyip kurulayın.</p><h2>Uyarılar</h2><ul><li>Ucu burnun içine bastırmayın ve uzun süre kesintisiz çalıştırmayın.</li><li>Bebeklerde ilk kullanımdan önce hekime danışın.</li><li>Motorlu gövdeyi suya batırmayın.</li><li>Burun kanaması veya nefes almada güçlük olursa kullanmayı bırakıp sağlık kuruluşuna başvurun.</li><li>Yalnızca yetişkin tarafından kullanılmalıdır.</li></ul><p>Nimo Elektrikli Burun Aspiratörü Bebekler İçin (H-031) ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[YI30-8699080202354]]></Product_code>
-<Barcode>YI-8699080202354</Barcode>
-<Name><![CDATA[Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10x150 cm (400’lü) 30 Adet]]></Name>
-<Brand><![CDATA[Damla Sağlık]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
-<Tax>20</Tax>
-<Stock>16</Stock>
-<Miad>2028-11-01</Miad>
-<Price>403.65</Price>
-<Price2>5408.83</Price2>
-<Price3>5408.83</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699080202354-0_5nnr3.webp</Image1>
-<Description><![CDATA[<section><p><strong>Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10 cm x 150 cm</strong>, alçı veya atel uygulamalarında alçının altına sarılmak üzere hazırlanmış sentetik pamuk rulodur. Rulonun genişliği 10 cm, uzunluk bilgisi 150 cm olarak belirtilir. Tekli şeffaf ambalaj içindedir.</p><h2>Damla Sağlık Alçı Altı Pamuğu Özellikleri</h2><ul><li>Sentetik elyaftan üretilmiş rulo formundadır.</li><li>Ölçüsü 10 cm x 150 cm olarak belirtilir.</li><li>Alçı ve atel altında dolgu katmanı olarak kullanılmak üzere hazırlanmıştır.</li><li>Beyaz renklidir ve rulo halinde sarılıdır.</li><li>Tek rulo halinde ambalajlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Ürün alçı veya atel uygulamasını yapan sağlık personeli tarafından kullanılmalıdır.</li><li>Ruloyu ambalajından çıkarıp uygulanacak bölgeye katlar halinde ve kırışıksız sarın.</li><li>Gerekli kat sayısını uygulama bölgesine göre belirleyin ve ardından alçı ya da atel uygulamasına geçin.</li></ul><h2>Uyarılar</h2><ul><li>Ambalajı açılmış veya hasar görmüş ruloyu kullanmadan önce kontrol edin.</li><li>Kuru, temiz ve doğrudan güneş almayan bir yerde saklayın.</li><li>Son kullanma tarihini ve ambalaj üzerindeki bilgileri kullanımdan önce okuyun.</li></ul><p>Alçı uygulaması hazırlığınız için 10 cm genişliğindeki Damla Sağlık sentetik pamuk rulosunu Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[YI100-8699336432726]]></Product_code>
 <Barcode>YI-8699336432726</Barcode>
 <Name><![CDATA[Bio Vitals Alabalık Yağı 50 ml 100 Adet]]></Name>
@@ -104161,6 +104106,32 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-0_xjsb3.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-1_41acf.webp</Image2>
 <Description><![CDATA[<section><p><strong>Pharmaton Vitality 30 Tablet</strong>, Kore ginsengi (Ginseng G115®), vitaminler ve mineraller içeren tablet formunda bir takviye edici gıdadır.</p><h2>Pharmaton Vitality Özellikleri</h2><ul><li>Standardize Kore ginsengi ekstresi Ginseng G115® içerir.</li><li>C, B1, B2, B3, B5, B6, B12 vitaminleri ile biotin, demir, magnezyum, manganez ve bakır içerir.</li><li>Tablet formundadır; günde 1 tablet kullanılır.</li><li>Gluten içermez.</li><li>Kutuda 30 tablet bulunur.</li><li>B vitaminleri normal enerji oluşum metabolizmasına katkıda bulunur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 tablet, sabahları tercihen kahvaltıda su ile alınması önerilir. 3-4 aylık kullanımın ardından 1-2 hafta ara verilmesi önerilir.</p><h2>Uyarılar</h2><p>Bu ürün bir takviye edici gıdadır; dengeli ve çeşitli beslenmenin yerini tutmaz. Ürünü orijinal ambalajında saklayın. Ambalajı hasarlı ürünü kullanmayın. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik ve emzirme döneminde, bir hastalığınız varsa veya düzenli ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Serin ve kuru yerde, doğrudan güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın. İlaç değildir.</p><p>Pharmaton Vitality 30 Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI30-8699080202354]]></Product_code>
+<Barcode>YI-8699080202354</Barcode>
+<Name><![CDATA[Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10x150 cm (400’lü) 30 Adet]]></Name>
+<Brand><![CDATA[Damla Sağlık]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<Tax>20</Tax>
+<Stock>0</Stock>
+<Miad>2028-11-01</Miad>
+<Price>403.65</Price>
+<Price2>5408.83</Price2>
+<Price3>5408.83</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699080202354-0_5nnr3.webp</Image1>
+<Description><![CDATA[<section><p><strong>Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10 cm x 150 cm</strong>, alçı veya atel uygulamalarında alçının altına sarılmak üzere hazırlanmış sentetik pamuk rulodur. Rulonun genişliği 10 cm, uzunluk bilgisi 150 cm olarak belirtilir. Tekli şeffaf ambalaj içindedir.</p><h2>Damla Sağlık Alçı Altı Pamuğu Özellikleri</h2><ul><li>Sentetik elyaftan üretilmiş rulo formundadır.</li><li>Ölçüsü 10 cm x 150 cm olarak belirtilir.</li><li>Alçı ve atel altında dolgu katmanı olarak kullanılmak üzere hazırlanmıştır.</li><li>Beyaz renklidir ve rulo halinde sarılıdır.</li><li>Tek rulo halinde ambalajlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Ürün alçı veya atel uygulamasını yapan sağlık personeli tarafından kullanılmalıdır.</li><li>Ruloyu ambalajından çıkarıp uygulanacak bölgeye katlar halinde ve kırışıksız sarın.</li><li>Gerekli kat sayısını uygulama bölgesine göre belirleyin ve ardından alçı ya da atel uygulamasına geçin.</li></ul><h2>Uyarılar</h2><ul><li>Ambalajı açılmış veya hasar görmüş ruloyu kullanmadan önce kontrol edin.</li><li>Kuru, temiz ve doğrudan güneş almayan bir yerde saklayın.</li><li>Son kullanma tarihini ve ambalaj üzerindeki bilgileri kullanımdan önce okuyun.</li></ul><p>Alçı uygulaması hazırlığınız için 10 cm genişliğindeki Damla Sağlık sentetik pamuk rulosunu Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI30-8699721534011]]></Product_code>
