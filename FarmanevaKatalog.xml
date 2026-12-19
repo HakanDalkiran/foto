@@ -79476,9 +79476,9 @@
 <Tax>10</Tax>
 <Stock>103</Stock>
 <Miad></Miad>
-<Price>106.56</Price>
-<Price2>148.43</Price2>
-<Price3>148.43</Price3>
+<Price>106.44</Price>
+<Price2>148.29</Price2>
+<Price3>148.29</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79813,9 +79813,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.65</Price>
-<Price2>209.60</Price2>
-<Price3>209.60</Price3>
+<Price>156.64</Price>
+<Price2>209.58</Price2>
+<Price3>209.58</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -82912,7 +82912,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
