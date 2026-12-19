@@ -21456,7 +21456,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Baskül]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>1359.91</Price>
 <Price2>1626.61</Price2>
@@ -50818,17 +50818,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2028-04-01</Miad>
-<Price>344.16</Price>
-<Price2>429.43</Price2>
-<Price3>429.43</Price3>
-<Price4>438.72</Price4>
-<Price5>431.06</Price5>
-<Price6>425.75</Price6>
-<Price7>655.39</Price7>
-<Price8>612.52</Price8>
-<Price9>425.75</Price9>
+<Stock>9</Stock>
+<Miad>2027-02-01</Miad>
+<Price>382.41</Price>
+<Price2>473.56</Price2>
+<Price3>473.56</Price3>
+<Price4>486.77</Price4>
+<Price5>478.97</Price5>
+<Price6>472.39</Price6>
+<Price7>710.27</Price7>
+<Price8>665.86</Price8>
+<Price9>472.39</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0GERS</HepsiburadaSku>
 <SaticiStokKodu>8680645530715</SaticiStokKodu>
@@ -58504,17 +58504,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-06-01</Miad>
-<Price>552.41</Price>
-<Price2>669.71</Price2>
-<Price3>669.71</Price3>
-<Price4>700.34</Price4>
-<Price5>691.89</Price5>
-<Price6>679.65</Price6>
-<Price7>954.17</Price7>
-<Price8>902.89</Price8>
-<Price9>679.65</Price9>
+<Stock>12</Stock>
+<Miad>2027-02-01</Miad>
+<Price>723.35</Price>
+<Price2>866.95</Price2>
+<Price3>866.95</Price3>
+<Price4>915.10</Price4>
+<Price5>905.99</Price5>
+<Price6>888.05</Price6>
+<Price7>1199.42</Price7>
+<Price8>1141.23</Price8>
+<Price9>888.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9I0S</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01692</SaticiStokKodu>
@@ -76188,7 +76188,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>282</Stock>
+<Stock>281</Stock>
 <Miad></Miad>
 <Price>159.04</Price>
 <Price2>212.33</Price2>
@@ -78072,7 +78072,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>80</Stock>
+<Stock>79</Stock>
 <Miad></Miad>
 <Price>358.34</Price>
 <Price2>440.22</Price2>
@@ -78157,7 +78157,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>195</Stock>
+<Stock>192</Stock>
 <Miad></Miad>
 <Price>283.95</Price>
 <Price2>355.16</Price2>
@@ -78185,7 +78185,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>191</Stock>
+<Stock>190</Stock>
 <Miad></Miad>
 <Price>209.91</Price>
 <Price2>270.50</Price2>
@@ -79503,9 +79503,9 @@
 <Tax>10</Tax>
 <Stock>124</Stock>
 <Miad></Miad>
-<Price>106.78</Price>
-<Price2>148.68</Price2>
-<Price3>148.68</Price3>
+<Price>106.68</Price>
+<Price2>148.57</Price2>
+<Price3>148.57</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80513,9 +80513,9 @@
 <Tax>1</Tax>
 <Stock>366</Stock>
 <Miad></Miad>
-<Price>156.73</Price>
-<Price2>201.38</Price2>
-<Price3>201.38</Price3>
+<Price>156.64</Price>
+<Price2>201.28</Price2>
+<Price3>201.28</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80818,7 +80818,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>280.41</Price>
 <Price2>372.74</Price2>
@@ -81274,7 +81274,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>38</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>264.21</Price2>
@@ -81300,7 +81300,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>325</Stock>
+<Stock>324</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -86047,7 +86047,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>341</Stock>
+<Stock>340</Stock>
 <Miad></Miad>
 <Price>46.66</Price>
 <Price2>90.28</Price2>
