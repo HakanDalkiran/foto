@@ -41974,15 +41974,15 @@
 <Tax>20</Tax>
 <Stock>21</Stock>
 <Miad>2030-02-01</Miad>
-<Price>1062.41</Price>
-<Price2>1301.92</Price2>
-<Price3>1301.92</Price3>
-<Price4>1410.26</Price4>
-<Price5>1397.03</Price5>
-<Price6>1358.61</Price6>
-<Price7>1869.13</Price7>
-<Price8>1770.26</Price8>
-<Price9>1358.61</Price9>
+<Price>1017.28</Price>
+<Price2>1248.30</Price2>
+<Price3>1248.30</Price3>
+<Price4>1350.69</Price4>
+<Price5>1337.68</Price5>
+<Price6>1301.22</Price6>
+<Price7>1798.62</Price7>
+<Price8>1702.29</Price8>
+<Price9>1301.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699278480144</HepsiburadaSku>
 <SaticiStokKodu>8699278480144</SaticiStokKodu>
@@ -81530,7 +81530,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>139</Stock>
+<Stock>138</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
