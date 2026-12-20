@@ -20507,7 +20507,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad>2028-02-01</Miad>
 <Price>671.41</Price>
 <Price2>807.02</Price2>
@@ -74223,7 +74223,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>133</Stock>
+<Stock>129</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74250,7 +74250,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>167</Stock>
+<Stock>165</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -77418,7 +77418,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>73</Stock>
+<Stock>71</Stock>
 <Miad></Miad>
 <Price>1490.99</Price>
 <Price2>1717.18</Price2>
@@ -78002,7 +78002,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>97</Stock>
+<Stock>96</Stock>
 <Miad></Miad>
 <Price>283.95</Price>
 <Price2>355.16</Price2>
@@ -79348,9 +79348,9 @@
 <Tax>10</Tax>
 <Stock>94</Stock>
 <Miad></Miad>
-<Price>106.82</Price>
-<Price2>148.73</Price2>
-<Price3>148.73</Price3>
+<Price>106.74</Price>
+<Price2>148.63</Price2>
+<Price3>148.63</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79685,9 +79685,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.61</Price>
-<Price2>209.55</Price2>
-<Price3>209.55</Price3>
+<Price>156.60</Price>
+<Price2>209.54</Price2>
+<Price3>209.54</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79905,7 +79905,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>288</Stock>
+<Stock>286</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
