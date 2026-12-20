@@ -6022,7 +6022,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>142</Stock>
+<Stock>141</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -35185,7 +35185,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -64555,7 +64555,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>15</Stock>
 <Miad>2028-02-01</Miad>
 <Price>548.16</Price>
 <Price2>664.81</Price2>
@@ -65937,7 +65937,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>9</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>123.17</Price>
 <Price2>179.79</Price2>
@@ -67573,7 +67573,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>141</Stock>
+<Stock>140</Stock>
 <Miad>2028-07-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -74404,7 +74404,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>220</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -75936,11 +75936,11 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
-<Price>298.19</Price>
-<Price2>371.44</Price2>
-<Price3>371.44</Price3>
+<Price>394.61</Price>
+<Price2>481.69</Price2>
+<Price3>481.69</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76437,7 +76437,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>176.92</Price>
 <Price2>232.77</Price2>
@@ -78100,11 +78100,11 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>154</Stock>
 <Miad></Miad>
-<Price>190.85</Price>
-<Price2>248.70</Price2>
-<Price3>248.70</Price3>
+<Price>188.86</Price>
+<Price2>246.43</Price2>
+<Price3>246.43</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79476,9 +79476,9 @@
 <Tax>10</Tax>
 <Stock>102</Stock>
 <Miad></Miad>
-<Price>107.11</Price>
-<Price2>149.05</Price2>
-<Price3>149.05</Price3>
+<Price>106.89</Price>
+<Price2>148.80</Price2>
+<Price3>148.80</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79813,9 +79813,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.64</Price>
-<Price2>209.58</Price2>
-<Price3>209.58</Price3>
+<Price>156.63</Price>
+<Price2>209.57</Price2>
+<Price3>209.57</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80257,11 +80257,11 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
-<Price>492.00</Price>
-<Price2>593.05</Price2>
-<Price3>593.05</Price3>
+<Price>590.23</Price>
+<Price2>705.37</Price2>
+<Price3>705.37</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81246,7 +81246,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2029-09-01</Miad>
 <Price>690.96</Price>
 <Price2>829.58</Price2>
@@ -83161,7 +83161,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2028-06-01</Miad>
 <Price>63.20</Price>
 <Price2>114.65</Price2>
@@ -83628,7 +83628,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>8</Stock>
 <Miad>2029-01-01</Miad>
 <Price>63.58</Price>
 <Price2>115.10</Price2>
