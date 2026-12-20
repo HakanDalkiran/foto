@@ -7847,7 +7847,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2029-06-01</Miad>
 <Price>636.56</Price>
 <Price2>766.81</Price2>
@@ -8775,32 +8775,6 @@
 <p>Takviye edici gıdadır, ilaç değildir. Hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın. Çocukların erişemeyeceği yerde saklayın.</p>
 <p>Uzun süreli kolajen desteği planlayanlar Day2Day Collagen All Body 45 doz'u Farmaneva'da bulabilir.</p>
 </section><h3>Takviye İçeriği</h3><p>Tip 1 kolajen peptidi 7440 mg, Tip 2 kolajen peptidi 36,6 mg, Tip 3 kolajen peptidi 1860 mg, Hyaluronik asit 100 mg, C vitamini 250 mg, D3 vitamini 25 µg, K2 vitamini 12 µg, Taurin 10 mg, L-arjinin 100 mg, Glutatyon 30 mg, Çinko 10 mg</p><p>Normal beslenmenin yerine geçmez.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00247]]></Product_code>
-<Barcode>8697595876121</Barcode>
-<Name><![CDATA[Day2Day The Collagen All Body Toz 10 gr 30lu]]></Name>
-<Brand><![CDATA[Day2day]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Kolajen]]></category>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2029-04-01</Miad>
-<Price>500.00</Price>
-<Price2>856.06</Price2>
-<Price3>856.06</Price3>
-<Price4>903.24</Price4>
-<Price5>894.17</Price5>
-<Price6>876.55</Price6>
-<Price7>1185.88</Price7>
-<Price8>950.00</Price8>
-<Price9>876.55</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKXVR</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00247</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/day2day-the-collagen-all-body-toz-10-gr-30-lu-8404.webp</Image1>
-<Description><![CDATA[<section> <p><strong>Day2Day The Collagen All Body Toz 10 gr 30'lu</strong>, tip 1, 2 ve 3 kolajen peptitlerini vitamin ve minerallerle bir araya getiren, toz formda bir kolajen takviyesidir. Günlük 10 gramlık bir porsiyon (1 ölçek) esasına göre hazırlanan 30 dozluk ambalajı, düzenli kullanım isteyen yetişkinler için tasarlanmıştır.</p> <h2>Day2Day The Collagen All Body Özellikleri</h2> <ul> <li>Tip 1, 2 ve 3 kolajen peptitleri içerir (porsiyon başına yaklaşık 9.336 mg).</li> <li>Porsiyon başına 100 mg hyalüronik asit içerir.</li> <li>250 mg C vitamini ve 10 mg çinko içerir.</li> <li>100 mg L-arjinin ve 30 mg glutatyon içerir.</li> <li>Laktoz, şeker, gluten ve koruyucu içermez.</li> <li>Bir porsiyon 10 gramdır (1 ölçek).</li> <li>30 porsiyonluk ambalajda sunulur.</li> <li>C vitamini kolajenin normal oluşumuna katkıda bulunur.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Günde 1 porsiyon (10 g, 1 ölçek) toz, su veya başka bir içecekle karıştırılarak alınır. Ambalaj üzerindeki talimatı izleyin ve önerilen günlük porsiyonu aşmayın.</p> <h2>Uyarılar</h2> <p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Çeşitli ve dengeli beslenmenin yerine geçmez. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın. Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın.</p> <p>Ölçülü ve düzenli kolajen desteği arayanlar Day2Day The Collagen All Body 30 dozluk paketi Farmaneva'da bulabilir.</p> </section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00248]]></Product_code>
@@ -10281,7 +10255,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
 <Price>594.15</Price>
 <Price2>745.53</Price2>
@@ -11439,7 +11413,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>95</Stock>
+<Stock>94</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -17280,7 +17254,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00481]]></Product_code>
 <Barcode>4260598760083</Barcode>
-<Name><![CDATA[Jaso Pharma Sinfer 40 mg 20 Saşe]]></Name>
+<Name><![CDATA[Jaso Pharma Sinfer 20 Saşe]]></Name>
 <Brand><![CDATA[Jaso Pharma]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
@@ -17907,7 +17881,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00501]]></Product_code>
 <Barcode>3600524167202</Barcode>
-<Name><![CDATA[L’Oreal Paris Infaillible Göz Kalemi 14 Bordeaux]]></Name>
+<Name><![CDATA[L’Oreal Paris Infaillible Göz Kalemi 13 Velvet Bordeaux]]></Name>
 <Brand><![CDATA[L'Oréal Paris]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Makyaj]]></category>
@@ -18096,7 +18070,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00505]]></Product_code>
 <Barcode>3337875764353</Barcode>
-<Name><![CDATA[La Roche Posay Anthelios Age Correct SPF50 Renkli Kapatıcı Özelliğe Sahip Yüz Güneş Kremi 50 ml]]></Name>
+<Name><![CDATA[La Roche Posay Anthelios Age Correct SPF50 Renkli Yüz Güneş Kremi 50 ml]]></Name>
 <Brand><![CDATA[La Roche Posay]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -18146,7 +18120,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00506]]></Product_code>
 <Barcode>3337875761031</Barcode>
-<Name><![CDATA[La Roche Posay Anthelios Age Correct SPF50+ Yaşlanma Karşıtı Yüz Güneş Kremi 50 ml]]></Name>
+<Name><![CDATA[La Roche Posay Anthelios Age Correct SPF50 Yaşlanma Karşıtı Yüz Güneş Kremi 50 ml]]></Name>
 <Brand><![CDATA[La Roche Posay]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -18335,7 +18309,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00510]]></Product_code>
 <Barcode>3337875797399</Barcode>
-<Name><![CDATA[La Roche Posay Anthelios Pigment Correct Orta Ton Renkli Kırışıklık ve Leke Karşıtı Yüz Güneş Kremi]]></Name>
+<Name><![CDATA[La Roche Posay Anthelios Pigment Correct Orta Ton Renkli Leke Karşıtı Yüz Güneş Kremi]]></Name>
 <Brand><![CDATA[La Roche Posay]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -20149,7 +20123,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00553]]></Product_code>
 <Barcode>3508240006594</Barcode>
-<Name><![CDATA[Lierac Sunissime Bronzlaşmayı Hızlandırıcı Global Yaşlanma Karşıtı Vücut Sütü 150 ml]]></Name>
+<Name><![CDATA[Lierac Sunissime Güneş Sonrası Onarıcı Global Yaşlanma Karşıtı Vücut Sütü 150 ml]]></Name>
 <Brand><![CDATA[Lierac]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -22693,7 +22667,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00632]]></Product_code>
 <Barcode>3504105004088</Barcode>
-<Name><![CDATA[Mustela Hydra Stick Nutri Protective Cold Cream İçeren Besleyici Stick 10 gr]]></Name>
+<Name><![CDATA[Mustela Hydra Stick Nutri Protective Cold Cream İçeren Besleyici Stick 9,2 g]]></Name>
 <Brand><![CDATA[Mustela]]></Brand>
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
@@ -29084,7 +29058,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV00808]]></Product_code>
 <Barcode>3264680008719</Barcode>
-<Name><![CDATA[Nuxe Men Nuxellence Tüm Yaştan Cilt Tipleri İçin Krem 50 ml]]></Name>
+<Name><![CDATA[Nuxe Men Nuxellence Tüm Cilt Tipleri İçin Yaşlanma Karşıtı Fluid 50 ml]]></Name>
 <Brand><![CDATA[Nuxe]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Yüz Bakımı]]></category>
@@ -38532,7 +38506,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2028-10-01</Miad>
 <Price>365.41</Price>
 <Price2>453.95</Price2>
@@ -41693,33 +41667,6 @@
 <p>Anne s&#252;t&#252; bebekler i&#231;in en iyi besindir; devam s&#252;t&#252; ilk 6 ayda anne s&#252;t&#252; yerine kullan&#305;lmamal&#305;d&#305;r. Yaln&#305;zca tamamlay&#305;c&#305; beslenmeye ge&#231;mi&#351; bebekler i&#231;in, sa&#287;l&#305;k &#231;al&#305;&#351;an&#305; &#246;nerisiyle kullan&#305;n.</p>
 <p>Farmaneva g&#252;vencesiyle sunulan bu &#252;r&#252;nle bebe&#287;inizin beslenme rutinini destekleyebilirsiniz.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01157]]></Product_code>
-<Barcode>8445291131729-2</Barcode>
-<Name><![CDATA[SMA Optipro 2 Devam Sütü 450 gr 2li]]></Name>
-<Brand><![CDATA[Sma]]></Brand>
-<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
-<category><![CDATA[Beslenme]]></category>
-<subCategory><![CDATA[Bebek Maması]]></subCategory>
-<Tax>1</Tax>
-<Stock>3</Stock>
-<Miad>2028-02-01</Miad>
-<Price>700.00</Price>
-<Price2>914.90</Price2>
-<Price3>830.00</Price3>
-<Price4>1100.00</Price4>
-<Price5>1100.00</Price5>
-<Price6>1100.00</Price6>
-<Price7>999.00</Price7>
-<Price8>999.00</Price8>
-<Price9>1100.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKAWT</HepsiburadaSku>
-<SaticiStokKodu>FRMNV01157</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/sma-optipro-2-devam-sutu-450-gr-2-li-900-gr-lik-paket-10384.webp</Image1>
-<Description><![CDATA[<section><p><strong>SMA Optipro 2 Devam Sütü 450 gr 2li</strong>, 6-12 aylık bebeklerin çeşitlenen beslenmesi için hazırlanmış, OPTIPRO protein teknolojisini temel alan toz bir devam sütüdür. Tamamlayıcı beslenmeye geçen bebekler için 450 gramlık 2'li paket hâlinde sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>6-12 ay dönemine uygun devam sütü formülüdür.</li><li>OPTIPRO protein teknolojisiyle dengeli protein içeriği sunar.</li><li>Prebiyotikler: FOS-GOS.</li><li>Probiyotik içerir.</li><li>A, C, D, E, K vitaminleri ile biotin ve folat kaynağıdır.</li><li>Demir, çinko, fosfor, potasyum ve selenyum içerir.</li><li>Suda kolayca çözünen pratik toz formdadır.</li><li>Ölçekli kullanıma uygundur (yaklaşık 4,5 g/ölçek).</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle kaynatılıp ılıtılmış 30 ml suya bir ölçek toz eklenerek hazırlanır. Bebeğinizin yaşına ve ihtiyacına göre kesin hazırlama oranı ve günlük öğün sayısı için ambalaj üzerindeki talimatı izleyin.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en ideal besindir. Hazırlama talimatına ve hijyen kurallarına uyun; kullanım konusunda hekiminize danışın. Devam sütü ilk 6 ayda anne sütü yerine kullanılmamalıdır; yalnızca tamamlayıcı beslenmeye geçmiş bebekler için, sağlık çalışanı önerisiyle kullanın.</p><h2>Sık Sorulan Sorular</h2><h3>SMA Optipro 2 kaç aylık bebekler için uygundur?</h3><p> İlk 6 ayda anne sütü yerine kullanılmamalıdır.</p><h3>SMA Optipro 2 nasıl hazırlanır?</h3><p>Genellikle kaynatılıp ılıtılmış 30 ml suya bir ölçek toz eklenerek hazırlanır. Kesin hazırlama oranı ve günlük öğün sayısı için ambalajdaki talimat izlenmelidir.</p><h3>SMA Optipro 2 içeriğinde neler var?</h3><p>OPTIPRO protein teknolojisi ve probiyotik içerir. Ayrıca A, C, D, E, K vitaminleri, biotin, folat, demir, çinko, fosfor, potasyum ve selenyum bulunur.</p><p>SMA Optipro 2 Devam Sütü 450 gr 2li ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01158]]></Product_code>
@@ -65581,7 +65528,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>100</Stock>
+<Stock>98</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -79455,9 +79402,9 @@
 <Tax>10</Tax>
 <Stock>102</Stock>
 <Miad></Miad>
-<Price>107.15</Price>
-<Price2>149.10</Price2>
-<Price3>149.10</Price3>
+<Price>107.07</Price>
+<Price2>149.01</Price2>
+<Price3>149.01</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80012,7 +79959,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>292</Stock>
+<Stock>288</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
@@ -86161,6 +86108,61 @@
 <Description><![CDATA[<section><p><strong>Ocean Ultimate 30 Kaps&#252;l</strong>, trigliserid formda bal&#305;k ya&#287;&#305; i&#231;eren, limon aromal&#305; softjel kaps&#252;l formunda bir takviye edici g&#305;dad&#305;r. Ambalaj&#305;nda kaps&#252;l ba&#351;&#305;na 1200 mg saf bal&#305;k ya&#287;&#305; ve 1050 mg omega 3 yazar; 30 kaps&#252;ll&#252;k kutuda sunulur. Bu s&#252;r&#252;m 1200 mg'l&#305;k eski form&#252;ll&#252; &#252;r&#252;nd&#252;r.</p><h2>Ocean Ultimate &#214;zellikleri</h2><ul><li>30 softjel kaps&#252;l i&#231;erir.</li><li>Kaps&#252;l ba&#351;&#305;na 1200 mg bal&#305;k ya&#287;&#305; bulunur.</li><li>Kaps&#252;l ba&#351;&#305;na 1050 mg toplam omega 3 bulunur.</li><li>Kaps&#252;l ba&#351;&#305;na 580 mg EPA ve 390 mg DHA i&#231;erir.</li><li>Kaps&#252;l ba&#351;&#305;na 80 mg di&#287;er omega 3 ya&#287; asitleri bulunur.</li><li>Trigliserid formdad&#305;r ve bal&#305;k jelatini kullan&#305;l&#305;r.</li><li>Limon aromal&#305;d&#305;r; antioksidan olarak tokoferolce zengin ekstrakt i&#231;erir.</li><li>Kaps&#252;l bile&#351;eni jelatin, gliserol ve sudur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Sat&#305;c&#305; sayfas&#305;nda yeti&#351;kinler i&#231;in g&#252;nde 1-2 kaps&#252;l, tercihen yemekle birlikte su ile al&#305;naca&#287;&#305; belirtilir. Ambalajdaki &#246;neriye uyun ve tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Bal&#305;k ve bal&#305;k &#252;r&#252;nleri i&#231;erir; bal&#305;k ve bal&#305;k &#252;r&#252;nlerine hassasiyeti olanlar kullanmamal&#305;d&#305;r. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. &#304;la&#231; de&#287;ildir. Hamilelik, emzirme d&#246;nemi, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda sa&#287;l&#305;k profesyoneline dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde saklay&#305;n.</p><p>Limon aromal&#305; bal&#305;k ya&#287;&#305; kaps&#252;l&#252; arayanlar Ocean Ultimate 30 Kaps&#252;l'&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV02364]]></Product_code>
+<Barcode>8680512656678</Barcode>
+<Name><![CDATA[Bioxcin Caffein Arginine Şampuan 500 ml]]></Name>
+<Brand><![CDATA[Bioxcin]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Saç Bakımı]]></category>
+<subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
+<Tax>20</Tax>
+<Stock>34</Stock>
+<Miad></Miad>
+<Price>197.12</Price>
+<Price2>273.77</Price2>
+<Price3>273.77</Price3>
+<Price4>268.11</Price4>
+<Price5>259.20</Price5>
+<Price6>258.29</Price6>
+<Price7>517.12</Price7>
+<Price8>453.01</Price8>
+<Price9>258.29</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8680512656678</HepsiburadaSku>
+<SaticiStokKodu>8680512656678</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57687.webp</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57688.webp</Image2>
+<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57689.jpg</Image3>
+<Description><![CDATA[<section><p><strong>Bioxcin Caffein Arginine Şampuan 500 ml</strong>, kafein, arjinin ve NADH içeren, saç dökülmesine karşı geliştirilmiş bir saç şampuanıdır. Ambalajında tüm saç tipleri için olduğu belirtilir; saç derisi ve saç tellerinin günlük bakımında kullanılmak üzere 500 ml'lik pompalı şişede sunulur.</p><h2>Bioxcin Caffein Arginine Şampuan Özellikleri</h2><ul><li>500 ml hacimli pompalı şişede sunulur.</li><li>Kafein, arjinin HCl ve NADH içerir.</li><li>Bitki özlerinden oluşan Biocomplex B11 karışımını içerir.</li><li>Formülünde biotin, pantenol, karnitin ve çinko glukonat yer alır.</li><li>Ambalajında saç dökülmesine karşı şampuan olarak tanımlanır.</li><li>Tüm saç tipleri için uygundur.</li><li>Vegan formüldür ve paraben içermez.</li><li>Dermatolojik olarak test edilmiştir.</li><li>Türkiye'de üretilmiştir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Islak saça uygulayarak hafifçe masaj yapın, 1-2 dakika bekletin ve iyice durulayın. Ambalajında tüm saç tiplerinin günlük kullanımına uygun olduğu belirtilir.</p><h2>Uyarılar</h2><p>Gözle temas halinde bol su ile durulayın. İçeriğindeki maddelerden birine alerjiniz varsa kullanmayın. Çocukların erişemeyeceği yerde saklayın.</p><p>Saç dökülmesine karşı günlük bakım şampuanı arayanlar Bioxcin Caffein Arginine Şampuan 500 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02365]]></Product_code>
+<Barcode>8680512660446</Barcode>
+<Name><![CDATA[Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli]]></Name>
+<Brand><![CDATA[Bioxcin]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Saç, Cilt ve Tırnak]]></category>
+<Tax>1</Tax>
+<Stock>6</Stock>
+<Miad>2029-01-01</Miad>
+<Price>258.31</Price>
+<Price2>330.37</Price2>
+<Price3>330.37</Price3>
+<Price4>330.86</Price4>
+<Price5>323.53</Price5>
+<Price6>321.08</Price6>
+<Price7>532.22</Price7>
+<Price8>481.84</Price8>
+<Price9>321.08</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8680512660446</HepsiburadaSku>
+<SaticiStokKodu>8680512660446</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-men-hair-set-30-tablet-100-ml-sampuan-hediyeli-57690.jpg</Image1>
+<Description><![CDATA[<section><p><strong>Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli</strong>, erkeklere özel çok bileşenli tablet formundaki takviye edici gıda ile seyahat boyu şampuanı bir arada sunan settir. Kutuda 30 tablet bulunur; hediye olarak 100 ml erkeklere özel multivitamin şampuan verilir.</p><h2>Bioxcin Men Hair Set Özellikleri</h2><ul><li>Sette 30 tablet ve 100 ml seyahat boy şampuan bulunur.</li><li>Ambalajında 21 vitamin, mineral ve bitkisel kompleks ibaresi yer alır.</li><li>Tablet başına 150 mg hidrolize keratin ve 50 mg L-arjinin içerir.</li><li>Isırgan kökü ve cüce palmiye ekstresi ile L-sistein, L-karnitin içerir.</li><li>Tablet başına 2500 mcg biotin ve 10 mg çinko içerir.</li><li>Yetişkinler için takviye edici gıdadır.</li><li>Hediye şampuan erkeklere özel multivitamin şampuandır.</li><li>Seyahat boyu şampuan çantada kolayca taşınır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için önerilen kullanım günde 1 tablettir; yemekle birlikte veya yemekten sonra, çiğnenmeden bol suyla alınır. Şampuanı ambalajındaki talimata göre kullanın ve günlük porsiyonu aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar normal beslenmenin yerine geçmez. Hamilelik, emzirme, hastalık veya ilaç kullanımı durumunda doktorunuza danışın. Serin ve kuru yerde, çocukların erişemeyeceği şekilde saklayın. Şampuanın gözle temasında bol suyla durulayın.</p><p>Erkeklere özel tablet ve şampuanı tek sette arayanlar Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli'ı Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[CC21-8699177824261]]></Product_code>
 <Barcode>8699177824261</Barcode>
 <Name><![CDATA[Nurse Harveys GG Damla 20 ml]]></Name>
@@ -86737,61 +86739,6 @@
 <Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_794b1591ee.jpg</Image2>
 <Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_2d8064c9bc.jpg</Image3>
 <Description><![CDATA[<section> <p><strong>BioRLX Anti Cellulite Gel 250 ml</strong>, aloe vera, biberiye ve cadı fındığı (witch hazel) özleriyle formüle edilmiş, kalça, basen ve uyluk gibi bölgelerde masaj yoluyla uygulanan bir vücut jelidir. Cildinin görünümünü desteklemek amacıyla düzenli masaj rutini uygulamak isteyenler için tasarlanmıştır.</p> <h2>BioRLX Anti Cellulite Gel Özellikleri</h2> <ul> <li>Aloe vera özü içeren nemlendirici bir jel dokusuna sahiptir.</li> <li>Biberiye ve cadı fındığı ekstreleriyle desteklenmiştir.</li> <li>Yağlı olmayan, hızlı emilen bir formüldedir.</li> <li>250 ml'lik pompalı şişe ambalajında sunulur.</li> <li>Kalça, basen ve uyluk bölgelerinde masaj için uygundur.</li> <li>Günlük bakım rutinine kolayca eklenir.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Yeterli miktarda jel temiz cilde uygulanır ve dairesel hareketlerle cilt tamamen emene kadar masaj yapılır. Günde 1-2 kez düzenli kullanım önerilir. Açık yara ve mukoza ile temasından kaçınılmalıdır.</p> <h2>Uyarılar</h2> <p>Yalnızca harici kullanım içindir, göz ile temasından kaçınılmalıdır. Tahriş veya alerjik reaksiyon görülmesi halinde kullanıma son verilmeli ve gerekirse hekime danışılmalıdır. Hamilelik döneminde kullanmadan önce hekime danışılması önerilir. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır. Düzenli masaj rutini arayanlar BioRLX Anti Cellulite Gel'i Farmaneva'da bulabilir.</p> </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV02364]]></Product_code>
-<Barcode>8680512656678</Barcode>
-<Name><![CDATA[Bioxcin Caffein Arginine Şampuan 500 ml]]></Name>
-<Brand><![CDATA[Bioxcin]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Saç Bakımı]]></category>
-<subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
-<Tax>20</Tax>
-<Stock>34</Stock>
-<Miad></Miad>
-<Price>197.12</Price>
-<Price2>273.77</Price2>
-<Price3>273.77</Price3>
-<Price4>268.11</Price4>
-<Price5>259.20</Price5>
-<Price6>258.29</Price6>
-<Price7>517.12</Price7>
-<Price8>453.01</Price8>
-<Price9>258.29</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512656678</HepsiburadaSku>
-<SaticiStokKodu>8680512656678</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://api.gratis.retter.io/1oakekr4e/CALL/Image/getImage/10217359-LC0fsAzr6G-01_1024x1024.jpg</Image1>
-<Image2>https://api.gratis.retter.io/1oakekr4e/CALL/Image/getImage/10217359-Bqrj9LcfrV-02_1024x1024.jpg</Image2>
-<Image3>https://dermoeczanem.tsoftcdn.com/bioxcin-caffein-arginine-sampuan-500-ml-bioxcin-219710-89-B.jpg</Image3>
-<Description><![CDATA[<section><p><strong>Bioxcin Caffein Arginine Şampuan 500 ml</strong>, kafein, arjinin ve NADH içeren, saç dökülmesine karşı geliştirilmiş bir saç şampuanıdır. Ambalajında tüm saç tipleri için olduğu belirtilir; saç derisi ve saç tellerinin günlük bakımında kullanılmak üzere 500 ml'lik pompalı şişede sunulur.</p><h2>Bioxcin Caffein Arginine Şampuan Özellikleri</h2><ul><li>500 ml hacimli pompalı şişede sunulur.</li><li>Kafein, arjinin HCl ve NADH içerir.</li><li>Bitki özlerinden oluşan Biocomplex B11 karışımını içerir.</li><li>Formülünde biotin, pantenol, karnitin ve çinko glukonat yer alır.</li><li>Ambalajında saç dökülmesine karşı şampuan olarak tanımlanır.</li><li>Tüm saç tipleri için uygundur.</li><li>Vegan formüldür ve paraben içermez.</li><li>Dermatolojik olarak test edilmiştir.</li><li>Türkiye'de üretilmiştir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Islak saça uygulayarak hafifçe masaj yapın, 1-2 dakika bekletin ve iyice durulayın. Ambalajında tüm saç tiplerinin günlük kullanımına uygun olduğu belirtilir.</p><h2>Uyarılar</h2><p>Gözle temas halinde bol su ile durulayın. İçeriğindeki maddelerden birine alerjiniz varsa kullanmayın. Çocukların erişemeyeceği yerde saklayın.</p><p>Saç dökülmesine karşı günlük bakım şampuanı arayanlar Bioxcin Caffein Arginine Şampuan 500 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV02365]]></Product_code>
-<Barcode>8680512660446</Barcode>
-<Name><![CDATA[Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli]]></Name>
-<Brand><![CDATA[Bioxcin]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Saç, Cilt ve Tırnak]]></category>
-<Tax>1</Tax>
-<Stock>6</Stock>
-<Miad>2029-01-01</Miad>
-<Price>258.31</Price>
-<Price2>330.37</Price2>
-<Price3>330.37</Price3>
-<Price4>330.86</Price4>
-<Price5>323.53</Price5>
-<Price6>321.08</Price6>
-<Price7>532.22</Price7>
-<Price8>481.84</Price8>
-<Price9>321.08</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512660446</HepsiburadaSku>
-<SaticiStokKodu>8680512660446</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://zergaitriyat.com/Resim/Minik/1500x1500_thumb_st05130.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli</strong>, erkeklere özel çok bileşenli tablet formundaki takviye edici gıda ile seyahat boyu şampuanı bir arada sunan settir. Kutuda 30 tablet bulunur; hediye olarak 100 ml erkeklere özel multivitamin şampuan verilir.</p><h2>Bioxcin Men Hair Set Özellikleri</h2><ul><li>Sette 30 tablet ve 100 ml seyahat boy şampuan bulunur.</li><li>Ambalajında 21 vitamin, mineral ve bitkisel kompleks ibaresi yer alır.</li><li>Tablet başına 150 mg hidrolize keratin ve 50 mg L-arjinin içerir.</li><li>Isırgan kökü ve cüce palmiye ekstresi ile L-sistein, L-karnitin içerir.</li><li>Tablet başına 2500 mcg biotin ve 10 mg çinko içerir.</li><li>Yetişkinler için takviye edici gıdadır.</li><li>Hediye şampuan erkeklere özel multivitamin şampuandır.</li><li>Seyahat boyu şampuan çantada kolayca taşınır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için önerilen kullanım günde 1 tablettir; yemekle birlikte veya yemekten sonra, çiğnenmeden bol suyla alınır. Şampuanı ambalajındaki talimata göre kullanın ve günlük porsiyonu aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar normal beslenmenin yerine geçmez. Hamilelik, emzirme, hastalık veya ilaç kullanımı durumunda doktorunuza danışın. Serin ve kuru yerde, çocukların erişemeyeceği şekilde saklayın. Şampuanın gözle temasında bol suyla durulayın.</p><p>Erkeklere özel tablet ve şampuanı tek sette arayanlar Bioxcin Men Hair Set 30 Tablet + 100 ml Şampuan Hediyeli'ı Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02366]]></Product_code>
