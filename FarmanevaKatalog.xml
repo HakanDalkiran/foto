@@ -3840,7 +3840,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>13</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6321,32 +6321,6 @@
 <p>Tek kullanımlık üründür, ikinci kez kullanmayın. Ciltte tahriş, kızarıklık veya alerjik reaksiyon görülürse kullanımı bırakın ve gerekirse doktorunuza başvurun. Çocukların ulaşamayacağı serin ve kuru bir ortamda muhafaza edin.</p>
 <p>Canped Emici Külot Medium 10 Adet'i Farmaneva ayrıcalığıyla sipariş edebilirsiniz.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00183]]></Product_code>
-<Barcode>8690742330156</Barcode>
-<Name><![CDATA[Canped Emici Külot XLarge 30’lu]]></Name>
-<Brand><![CDATA[Canped]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Hasta Bezi]]></category>
-<Tax>20</Tax>
-<Stock>2</Stock>
-<Miad></Miad>
-<Price>764.91</Price>
-<Price2>948.43</Price2>
-<Price3>948.43</Price3>
-<Price4>1017.57</Price4>
-<Price5>1005.83</Price5>
-<Price6>980.30</Price6>
-<Price7>1404.29</Price7>
-<Price8>1233.08</Price8>
-<Price9>980.30</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKZ8P</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00183</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/canped-emici-kulot-xlarge-30-lu-8234.webp</Image1>
-<Description><![CDATA[<section><p><strong>Canped Emici Külot XLarge 30'lu</strong>, idrar kaçırma koruması için tasarlanmış, külot tipi emici üründür. XLarge bedende, 30'lu pakette sunulur ve 130-170 cm bel ölçüsüne uygundur.</p><h2>Özellikler</h2><ul><li>XLarge beden, pakette 30 adet</li><li>130-170 cm bel ölçüsüne uygun, unisex yapı</li><li>Yoğun emicilik</li><li>Islaklık göstergesi</li><li>Sızdırmazlığı destekleyen kenar bariyerleri</li><li>Yumuşak, nefes alan tekstil yüzey</li><li>Koku kontrol sistemi</li><li>Yanlardan yırtılarak kolayca çıkarılır</li><li>Dermatolojik olarak test edilmiştir</li></ul><h2>İçerik</h2><p>Ürün; yumuşak ve nefes alan tekstil yüzey ile nemi ve kokuyu hapsetmeye yardımcı özel bir emici tabakadan oluşur. Ayrıntılı malzeme bilgisi için ambalaja bakın.</p><h2>Nasıl Kullanılır?</h2><p>Külodu iç çamaşırı gibi giyin. Islaklık göstergesi değişim zamanını belirtir; yanlardan yırtarak çıkarıp yenisiyle değiştirin.</p><h2>Uyarılar</h2><p>Tek kullanımlıktır. Ciltte kızarıklık veya tahriş görülürse kullanıma ara verip hekiminize danışın. Kullanılmış ürünü hijyenik şekilde atın. Serin ve kuru yerde, çocukların erişemeyeceği şekilde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Pakette kaç adet var?</strong><br>30 adet.</p><p><strong>Hangi bel ölçüsüne uygundur?</strong><br>130-170 cm bel ölçüsüne.</p><p><strong>Nasıl çıkarılır?</strong><br>Yanlardan yırtılarak.</p><p><strong>Islaklık göstergesi ne işe yarar?</strong><br>Değişim zamanını gösterir.</p><p><strong>Koku kontrolü var mı?</strong><br>Evet, koku kontrol sistemi bulunur.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00184]]></Product_code>
@@ -33245,7 +33219,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>54</Stock>
+<Stock>53</Stock>
 <Miad>2029-01-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -38506,7 +38480,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>4</Stock>
 <Miad>2028-10-01</Miad>
 <Price>365.41</Price>
 <Price2>453.95</Price2>
@@ -41835,7 +41809,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2030-02-01</Miad>
 <Price>1017.28</Price>
 <Price2>1248.30</Price2>
@@ -65500,7 +65474,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>98</Stock>
+<Stock>100</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -66750,7 +66724,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>35</Stock>
+<Stock>34</Stock>
 <Miad>2029-06-01</Miad>
 <Price>828.66</Price>
 <Price2>988.46</Price2>
@@ -67556,7 +67530,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>19</Stock>
 <Miad>2030-06-01</Miad>
 <Price>338.68</Price>
 <Price2>423.11</Price2>
@@ -69304,7 +69278,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>192</Stock>
+<Stock>191</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -77389,7 +77363,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>426</Stock>
+<Stock>424</Stock>
 <Miad></Miad>
 <Price>288.26</Price>
 <Price2>349.22</Price2>
@@ -77417,7 +77391,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>151</Stock>
+<Stock>147</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -79372,11 +79346,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>102</Stock>
+<Stock>94</Stock>
 <Miad></Miad>
-<Price>107.01</Price>
-<Price2>148.94</Price2>
-<Price3>148.94</Price3>
+<Price>106.91</Price>
+<Price2>148.83</Price2>
+<Price3>148.83</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79711,9 +79685,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.62</Price>
-<Price2>209.56</Price2>
-<Price3>209.56</Price3>
+<Price>156.61</Price>
+<Price2>209.55</Price2>
+<Price3>209.55</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81172,7 +81146,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad>2029-10-01</Miad>
 <Price>202.22</Price>
 <Price2>265.65</Price2>
@@ -85503,9 +85477,9 @@
 <Tax>20</Tax>
 <Stock>8</Stock>
 <Miad></Miad>
-<Price>325.99</Price>
-<Price2>403.23</Price2>
-<Price3>403.23</Price3>
+<Price>298.20</Price>
+<Price2>371.45</Price2>
+<Price3>371.45</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
