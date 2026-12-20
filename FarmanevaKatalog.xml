@@ -6022,7 +6022,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>141</Stock>
+<Stock>140</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -50014,7 +50014,7 @@
 <category><![CDATA[Göz Çevresi Bakımı]]></category>
 <subCategory><![CDATA[Göz Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-02-01</Miad>
 <Price>1315.72</Price>
 <Price2>1602.91</Price2>
@@ -51286,34 +51286,6 @@
 <p><strong>Makyaj temizlemek için kullanılabilir mi?</strong><br>Evet, makyaj ve kir kalıntılarının temizlenmesine yardımcı olur.</p>
 <p><strong>Günde kaç kez kullanılır?</strong><br>Günlük temizlik rutininde sabah ve akşam kullanılabilir.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV01464]]></Product_code>
-<Barcode>850081345046</Barcode>
-<Name><![CDATA[Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli]]></Name>
-<Brand><![CDATA[Ocean]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Vitaminler]]></category>
-<subCategory><![CDATA[D Vitamini]]></subCategory>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2028-01-01</Miad>
-<Price>476.00</Price>
-<Price2>581.55</Price2>
-<Price3>581.55</Price3>
-<Price4>604.35</Price4>
-<Price5>596.19</Price5>
-<Price6>586.49</Price6>
-<Price7>844.54</Price7>
-<Price8>796.35</Price8>
-<Price9>586.49</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000H0G67P</HepsiburadaSku>
-<SaticiStokKodu>850081345046</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/ocean-d3k2-damla-20-20-ml-ikincisi-50-indirimli-11276.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/ocean-d3k2-damla-20-20-ml-ikincisi-50-indirimli-11277.webp</Image2>
-<Description><![CDATA[<section><p><strong>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli</strong>, D3 ve K2 vitaminlerini bir arada içeren, damla formunda bir takviye edici gıdadır. 20+20 ml ikili paket hâlinde sunulur ve tablet ya da kapsül yutmak istemeyenler için pratik bir seçenektir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>D3 ve K2 vitaminlerini bir arada içerir</li><li>Damla formu kolay doz ayarı sağlar</li><li>Taşıyıcı olarak zeytinyağı kullanılır</li><li>Koruyucu ve renklendirici içermez</li><li>Tatlandırıcı ve ilave şeker içermez</li><li>20+20 ml ikili paket hâlinde sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Ambalaj üzerinde belirtilen günlük damla miktarı doğrudan ya da bir miktar su ile alınır; yağ içeren bir öğünle birlikte alınması tercih edilir. Kullanmadan önce şişeyi çalkalayın. Farklı bir kullanım için eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açıldıktan sonra kapağını sıkıca kapatın.</p><p>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01468]]></Product_code>
@@ -52928,15 +52900,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2029-02-01</Miad>
-<Price>510.00</Price>
-<Price2>645.54</Price2>
-<Price3>645.54</Price3>
-<Price4>681.10</Price4>
-<Price5>670.63</Price5>
-<Price6>656.15</Price6>
-<Price7>1005.99</Price7>
-<Price8>938.31</Price8>
-<Price9>656.15</Price9>
+<Price>620.41</Price>
+<Price2>776.73</Price2>
+<Price3>776.73</Price3>
+<Price4>826.83</Price4>
+<Price5>815.81</Price5>
+<Price6>796.55</Price6>
+<Price7>1178.51</Price7>
+<Price8>1104.59</Price8>
+<Price9>796.55</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0FVC3</HepsiburadaSku>
 <SaticiStokKodu>850069595821</SaticiStokKodu>
@@ -53176,15 +53148,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2029-01-01</Miad>
-<Price>671.50</Price>
-<Price2>837.44</Price2>
-<Price3>837.44</Price3>
-<Price4>894.27</Price4>
-<Price5>882.99</Price5>
-<Price6>861.52</Price6>
-<Price7>1258.34</Price7>
-<Price8>1181.54</Price8>
-<Price9>861.52</Price9>
+<Price>849.06</Price>
+<Price2>1048.42</Price2>
+<Price3>1048.42</Price3>
+<Price4>1128.64</Price4>
+<Price5>1116.48</Price5>
+<Price6>1087.31</Price6>
+<Price7>1535.78</Price7>
+<Price8>1448.95</Price8>
+<Price9>1087.31</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EALI</HepsiburadaSku>
 <SaticiStokKodu>850071952124</SaticiStokKodu>
@@ -53541,15 +53513,15 @@
 <Tax>20</Tax>
 <Stock>152</Stock>
 <Miad>2028-01-01</Miad>
-<Price>442.00</Price>
-<Price2>564.74</Price2>
-<Price3>564.74</Price3>
-<Price4>591.34</Price4>
-<Price5>581.21</Price5>
-<Price6>569.68</Price6>
-<Price7>899.74</Price7>
-<Price8>835.90</Price8>
-<Price9>569.68</Price9>
+<Price>469.96</Price>
+<Price2>597.97</Price2>
+<Price3>597.97</Price3>
+<Price4>628.25</Price4>
+<Price5>617.98</Price5>
+<Price6>605.24</Price6>
+<Price7>943.43</Price7>
+<Price8>878.01</Price8>
+<Price9>605.24</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -53597,15 +53569,15 @@
 <Tax>20</Tax>
 <Stock>138</Stock>
 <Miad>2028-08-01</Miad>
-<Price>433.50</Price>
-<Price2>554.64</Price2>
-<Price3>554.64</Price3>
-<Price4>580.12</Price4>
-<Price5>570.03</Price5>
-<Price6>558.88</Price6>
-<Price7>886.46</Price7>
-<Price8>823.10</Price8>
-<Price9>558.88</Price9>
+<Price>531.00</Price>
+<Price2>670.49</Price2>
+<Price3>670.49</Price3>
+<Price4>708.82</Price4>
+<Price5>698.24</Price5>
+<Price6>682.86</Price6>
+<Price7>1038.81</Price7>
+<Price8>969.94</Price8>
+<Price9>682.86</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EBAG</HepsiburadaSku>
 <SaticiStokKodu>850069595845</SaticiStokKodu>
@@ -53627,15 +53599,15 @@
 <Tax>20</Tax>
 <Stock>28</Stock>
 <Miad>2028-04-01</Miad>
-<Price>382.50</Price>
-<Price2>494.04</Price2>
-<Price3>494.04</Price3>
-<Price4>512.80</Price4>
-<Price5>502.97</Price5>
-<Price6>494.02</Price6>
-<Price7>806.78</Price7>
-<Price8>746.30</Price8>
-<Price9>494.02</Price9>
+<Price>424.79</Price>
+<Price2>544.29</Price2>
+<Price3>544.29</Price3>
+<Price4>568.62</Price4>
+<Price5>558.58</Price5>
+<Price6>547.80</Price6>
+<Price7>872.85</Price7>
+<Price8>809.98</Price8>
+<Price9>547.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCBMT0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01534</SaticiStokKodu>
@@ -79348,9 +79320,9 @@
 <Tax>10</Tax>
 <Stock>94</Stock>
 <Miad></Miad>
-<Price>106.74</Price>
-<Price2>148.63</Price2>
-<Price3>148.63</Price3>
+<Price>106.64</Price>
+<Price2>148.52</Price2>
+<Price3>148.52</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79685,9 +79657,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.60</Price>
-<Price2>209.54</Price2>
-<Price3>209.54</Price3>
+<Price>156.59</Price>
+<Price2>209.53</Price2>
+<Price3>209.53</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
