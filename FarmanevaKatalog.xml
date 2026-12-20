@@ -11486,7 +11486,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>86</Stock>
+<Stock>85</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -20877,7 +20877,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>118</Stock>
+<Stock>117</Stock>
 <Miad>2028-04-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -25117,7 +25117,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>1083.66</Price>
 <Price2>1282.68</Price2>
@@ -40776,7 +40776,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>43</Stock>
+<Stock>42</Stock>
 <Miad>2028-03-01</Miad>
 <Price>218.36</Price>
 <Price2>299.01</Price2>
@@ -43618,15 +43618,15 @@
 <Tax>1</Tax>
 <Stock>10</Stock>
 <Miad>2027-07-01</Miad>
-<Price>279.56</Price>
-<Price2>354.89</Price2>
-<Price3>354.89</Price3>
-<Price4>357.56</Price4>
-<Price5>350.15</Price5>
-<Price6>346.99</Price6>
-<Price7>562.70</Price7>
-<Price8>522.45</Price8>
-<Price9>346.99</Price9>
+<Price>320.00</Price>
+<Price2>401.55</Price2>
+<Price3>401.55</Price3>
+<Price4>408.36</Price4>
+<Price5>400.80</Price5>
+<Price6>396.30</Price6>
+<Price7>620.72</Price7>
+<Price8>578.84</Price8>
+<Price9>396.30</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699546080069</HepsiburadaSku>
 <SaticiStokKodu>8699546080069</SaticiStokKodu>
@@ -53385,15 +53385,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54994,7 +54994,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>62</Stock>
+<Stock>61</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1868.21</Price>
 <Price2>2187.92</Price2>
@@ -66382,7 +66382,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2029-10-01</Miad>
 <Price>292.40</Price>
 <Price2>386.99</Price2>
@@ -69176,7 +69176,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1094.80</Price>
 <Price2>1295.54</Price2>
@@ -69289,7 +69289,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2029-10-01</Miad>
 <Price>412.16</Price>
 <Price2>507.89</Price2>
