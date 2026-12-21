@@ -212,7 +212,7 @@ FRMNV00243,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00244,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00245,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00246,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
-FRMNV00247,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-B
+FRMNV00247,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00248,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV00249,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-A
 FRMNV00250,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
@@ -1058,7 +1058,7 @@ FRMNV01138,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 FRMNV01139,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV01140,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-D
 FRMNV01144,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-A
-FRMNV01146,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-A
+FRMNV01146,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV01147,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV01155,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-A
 FRMNV01158,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-A
@@ -2470,6 +2470,7 @@ FRMNV02364,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,K
 FRMNV02365,"Vitamin & Takviye > Saç, Cilt ve Tırnak",525,Vitamin & Takviye,G-D
 FRMNV02367,Vitamin & Takviye > Kadın Sağlığı,525,Vitamin & Takviye,G-C
 CC21-4103040134509,Kişisel Bakım > Duş & Banyo Ürünleri > Duş Jeli,2747,Kişisel Bakım,G-C
+FRMNV02368,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 FRMNV02210,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
 CC21-8699177824261,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-D
 FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
@@ -2490,8 +2491,7 @@ FRMNV02222,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
 FRMNV02224,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
-FRMNV02368,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
-FRMNV02366,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
+FRMNV02366,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV02351,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-C
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A

@@ -8833,7 +8833,7 @@
 <Tax>1</Tax>
 <Stock>3</Stock>
 <Miad>2029-04-01</Miad>
-<Price>500.00</Price>
+<Price>713.91</Price>
 <Price2>856.06</Price2>
 <Price3>856.06</Price3>
 <Price4>903.24</Price4>
@@ -8841,7 +8841,7 @@
 <Price6>876.55</Price6>
 <Price7>1185.88</Price7>
 <Price8>1100.00</Price8>
-<Price9>615.75</Price9>
+<Price9>876.55</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKXVR</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00247</SaticiStokKodu>
@@ -33135,15 +33135,15 @@
 <Tax>1</Tax>
 <Stock>0</Stock>
 <Miad>2028-04-01</Miad>
-<Price>915.00</Price>
-<Price2>1088.08</Price2>
-<Price3>1088.08</Price3>
-<Price4>1155.87</Price4>
-<Price5>1146.04</Price5>
-<Price6>1121.71</Price6>
-<Price7>1474.38</Price7>
-<Price8>1408.45</Price8>
-<Price9>1121.71</Price9>
+<Price>891.63</Price>
+<Price2>1061.12</Price2>
+<Price3>1061.12</Price3>
+<Price4>1126.51</Price4>
+<Price5>1116.77</Price5>
+<Price6>1093.22</Price6>
+<Price7>1440.85</Price7>
+<Price8>1375.87</Price8>
+<Price9>1093.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKYYQ</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00919</SaticiStokKodu>
@@ -34541,15 +34541,15 @@
 <Tax>1</Tax>
 <Stock>7</Stock>
 <Miad>2030-07-01</Miad>
-<Price>734.00</Price>
-<Price2>879.24</Price2>
-<Price3>879.24</Price3>
-<Price4>928.48</Price4>
-<Price5>919.33</Price5>
-<Price6>901.04</Price6>
-<Price7>1214.70</Price7>
-<Price8>1156.08</Price8>
-<Price9>901.04</Price9>
+<Price>687.56</Price>
+<Price2>825.65</Price2>
+<Price3>825.65</Price3>
+<Price4>870.13</Price4>
+<Price5>861.17</Price5>
+<Price6>844.42</Price6>
+<Price7>1148.07</Price7>
+<Price8>1091.33</Price8>
+<Price9>844.42</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKRQ8</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00957</SaticiStokKodu>
@@ -40195,7 +40195,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV01108]]></Product_code>
 <Barcode>4103040036360</Barcode>
-<Name><![CDATA[Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50 50 ml]]></Name>
+<Name><![CDATA[Sebamed Sun Care Çok Yönlü Güneş Kremi SPF50+ 50 ml]]></Name>
 <Brand><![CDATA[Sebamed]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -41529,15 +41529,15 @@
 <Tax>1</Tax>
 <Stock>12</Stock>
 <Miad>2028-06-01</Miad>
-<Price>450.00</Price>
-<Price2>551.55</Price2>
-<Price3>551.55</Price3>
-<Price4>571.69</Price4>
-<Price5>563.62</Price5>
-<Price6>554.79</Price6>
-<Price7>807.24</Price7>
-<Price8>658.15</Price8>
-<Price9>554.79</Price9>
+<Price>577.06</Price>
+<Price2>698.16</Price2>
+<Price3>698.16</Price3>
+<Price4>731.31</Price4>
+<Price5>722.77</Price5>
+<Price6>709.70</Price6>
+<Price7>989.53</Price7>
+<Price8>811.54</Price8>
+<Price9>709.70</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000FJEY21</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01146</SaticiStokKodu>
@@ -41931,7 +41931,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV01168]]></Product_code>
 <Barcode>8699278060285</Barcode>
-<Name><![CDATA[Solante Tele-Rubor Güneş Losyonu SPF50 150 ml]]></Name>
+<Name><![CDATA[Solante Tele-Rubor Güneş Losyonu SPF50+ 150 ml]]></Name>
 <Brand><![CDATA[Solante]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Güneş Bakımı]]></category>
@@ -44361,7 +44361,7 @@
 <Product>
 <Product_code><![CDATA[FRMNV01243]]></Product_code>
 <Barcode>8680145082127</Barcode>
-<Name><![CDATA[Tto Saç ve Vücut Şampuanı 400 ml]]></Name>
+<Name><![CDATA[Tto Saç ve Vücut Şampuanı 400 ml + 100 ml]]></Name>
 <Brand><![CDATA[Tto]]></Brand>
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Saç Bakımı]]></category>
@@ -74210,9 +74210,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>1153.02</Price>
-<Price2>1321.23</Price2>
-<Price3>1321.23</Price3>
+<Price>1153.01</Price>
+<Price2>1321.22</Price2>
+<Price3>1321.22</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74289,7 +74289,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>123</Stock>
+<Stock>118</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -75336,7 +75336,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>124.23</Price>
 <Price2>172.52</Price2>
@@ -79414,9 +79414,9 @@
 <Tax>10</Tax>
 <Stock>12</Stock>
 <Miad></Miad>
-<Price>107.27</Price>
-<Price2>149.24</Price2>
-<Price3>149.24</Price3>
+<Price>107.17</Price>
+<Price2>149.12</Price2>
+<Price3>149.12</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81158,7 +81158,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>296</Stock>
+<Stock>290</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81809,9 +81809,9 @@
 <Tax>1</Tax>
 <Stock>351</Stock>
 <Miad></Miad>
-<Price>406.45</Price>
-<Price2>482.07</Price2>
-<Price3>482.07</Price3>
+<Price>395.12</Price>
+<Price2>469.34</Price2>
+<Price3>469.34</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -86201,6 +86201,33 @@
 <Description><![CDATA[<section><p><strong>Sebamed Likit Liquid Face &amp; Body Wash 1000 ml</strong>, y&#252;z ve v&#252;cut temizli&#287;i i&#231;in haz&#305;rlanm&#305;&#351;, sabun ve alkali i&#231;ermeyen s&#305;v&#305; bir temizleyicidir. Hassas ciltler i&#231;in tasarlanan form&#252;l&#252; pH 5,5 de&#287;erindedir; 1000 ml'lik pompal&#305; &#351;i&#351;esi ile g&#252;nl&#252;k kullan&#305;mda pratiklik sa&#287;lar.</p><h2>Sebamed Likit Liquid Face &amp; Body Wash &#214;zellikleri</h2><ul><li>Hacmi 1000 ml'dir ve pompal&#305; &#351;i&#351;e ile sunulur.</li><li>Hassas ciltler i&#231;in tasarlanm&#305;&#351;t&#305;r.</li><li>Sabun ve alkali i&#231;ermez.</li><li>Cilt ile uyumlu pH 5,5 de&#287;erine sahiptir.</li><li>Form&#252;l&#252;nde Pentavitin, vitaminler ve allantoin yer al&#305;r.</li><li>Y&#252;z, v&#252;cut ve makyaj temizli&#287;inde kullan&#305;l&#305;r; suya dayan&#305;kl&#305; rimel d&#305;&#351;&#305;ndaki makyaj&#305; temizler.</li><li>T&#252;m cilt tipleri i&#231;in uygundur.</li><li>Ambalaj&#305;nda y&#252;ksek oranda biyolojik olarak par&#231;alanabilen temizleyici maddeler i&#231;erdi&#287;i belirtilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Islak cilde az miktarda uygulay&#305;n, ard&#305;ndan bol su ile iyice durulay&#305;n. Dilerseniz temizlik sonras&#305;nda cilt tipinize uygun bir y&#252;z ve v&#252;cut nemlendiricisi kullanabilirsiniz.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca haricen kullan&#305;l&#305;r. G&#246;zle temas&#305;ndan ka&#231;&#305;n&#305;n; temas ederse bol suyla durulay&#305;n. Cildinizde tahri&#351; olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n. &#304;&#231;erik listesi i&#231;in &#252;r&#252;n ambalaj&#305;na bak&#305;n.</p><p>Hassas ciltlere uygun, geni&#351; hacimli bir y&#252;z ve v&#252;cut temizleyicisi arayanlar Sebamed Likit Liquid Face &amp; Body Wash 1000 ml'i Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV02368]]></Product_code>
+<Barcode>3282770145175</Barcode>
+<Name><![CDATA[Ducray Keracnyl Akneye Eğilimli Ciltler İçin Leke Karşıtı Güneş Koruyucu UV SPF50+ 50 ml]]></Name>
+<Brand><![CDATA[Ducray]]></Brand>
+<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
+<category><![CDATA[Güneş Bakımı]]></category>
+<subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
+<Tax>20</Tax>
+<Stock>3</Stock>
+<Miad>2027-09-01</Miad>
+<Price>951.92</Price>
+<Price2>1170.64</Price2>
+<Price3>1170.64</Price3>
+<Price4>1264.41</Price4>
+<Price5>1251.74</Price5>
+<Price6>1218.11</Price6>
+<Price7>1696.49</Price7>
+<Price8>1603.86</Price8>
+<Price9>1218.11</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>3282770145175</HepsiburadaSku>
+<SaticiStokKodu>3282770145175</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/ducray-keracnyl-akneye-egilimli-ciltler-icin-leke-karsiti-gunes-koruyucu-uv-spf50-50-ml-57706.jpg</Image1>
+<Description><![CDATA[<section><p><strong>Ducray Keracnyl Akneye E&#287;ilimli Ciltler &#304;&#231;in Leke Kar&#351;&#305;t&#305; G&#252;ne&#351; Koruyucu UV SPF50+ 50 ml</strong>, ya&#287;l&#305; ve akneye e&#287;ilimli ciltlerin g&#252;ne&#351;ten korunmas&#305; i&#231;in geli&#351;tirilmi&#351; ak&#305;&#351;kan yap&#305;da bir y&#252;z g&#252;ne&#351; koruyucusudur. Y&#252;ksek UV korumas&#305; ile cilt bak&#305;m&#305;n&#305; tek &#252;r&#252;nde bir araya getirir ve g&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Ducray Keracnyl UV SPF50+ &#214;zellikleri</h2><ul><li>50 ml t&#252;pte, ak&#305;&#351;kan (fluid) dokuda y&#252;z g&#252;ne&#351; koruyucusudur.</li><li>SPF50+ koruma fakt&#246;r&#252; ile cildi UVA ve UVB &#305;&#351;&#305;nlar&#305;na kar&#351;&#305; korumaya yard&#305;mc&#305; olur.</li><li>Ya&#287;l&#305; ve akneye e&#287;ilimli ciltler i&#231;in geli&#351;tirilmi&#351;tir.</li><li>Form&#252;l&#252;nde Myrtacine ve niasinamid bulunur.</li><li>G&#252;ne&#351;e ba&#287;l&#305; cilt kusurlar&#305;n&#305;n g&#246;r&#252;n&#252;m&#252;n&#252; azaltmaya yard&#305;mc&#305; olur.</li><li>Suya ve tere dayan&#305;kl&#305;d&#305;r.</li><li>Komedojenik de&#287;ildir; kuru dokunu&#351; hissi ve g&#246;r&#252;nmez biti&#351; sunar.</li><li>12 ya&#351; ve &#252;zeri gen&#231;ler ile yeti&#351;kinlerin kullan&#305;m&#305;na uygundur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>G&#252;ne&#351;e &#231;&#305;kmadan &#246;nce y&#252;ze yeterli miktarda, yakla&#351;&#305;k bir parmak boyu kadar uygulay&#305;n ve e&#351;it &#351;ekilde yay&#305;n. Koruman&#305;n s&#252;rmesi i&#231;in s&#305;k s&#305;k, &#246;zellikle y&#252;zd&#252;kten, terledikten veya havluyla kuruland&#305;ktan sonra yeniden s&#252;r&#252;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca haricen kullan&#305;l&#305;r. G&#252;ne&#351; koruyucu kullan&#305;lsa bile g&#252;ne&#351; alt&#305;nda uzun s&#252;re kalmay&#305;n; a&#351;&#305;r&#305; g&#252;ne&#351; zararl&#305;d&#305;r. &#214;nerilenden az miktarda uygulamak korumay&#305; belirgin &#351;ekilde azalt&#305;r. G&#246;zle temas&#305;ndan ka&#231;&#305;n&#305;n, temas ederse bol suyla durulay&#305;n. Tahri&#351; olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p><p>Ya&#287;l&#305; ve akneye e&#287;ilimli cildi i&#231;in y&#252;ksek korumal&#305; bir g&#252;ne&#351; &#252;r&#252;n&#252; arayanlar Ducray Keracnyl UV SPF50+ 50 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV02210]]></Product_code>
 <Barcode>8681511098698</Barcode>
 <Name><![CDATA[Siveno Doğal Dudak Koruyucu Nane ve Limon 6 g]]></Name>
@@ -86810,33 +86837,6 @@
 <Description><![CDATA[<section> <p><strong>BioRLX Anti Cellulite Gel 250 ml</strong>, aloe vera, biberiye ve cadı fındığı (witch hazel) özleriyle formüle edilmiş, kalça, basen ve uyluk gibi bölgelerde masaj yoluyla uygulanan bir vücut jelidir. Cildinin görünümünü desteklemek amacıyla düzenli masaj rutini uygulamak isteyenler için tasarlanmıştır.</p> <h2>BioRLX Anti Cellulite Gel Özellikleri</h2> <ul> <li>Aloe vera özü içeren nemlendirici bir jel dokusuna sahiptir.</li> <li>Biberiye ve cadı fındığı ekstreleriyle desteklenmiştir.</li> <li>Yağlı olmayan, hızlı emilen bir formüldedir.</li> <li>250 ml'lik pompalı şişe ambalajında sunulur.</li> <li>Kalça, basen ve uyluk bölgelerinde masaj için uygundur.</li> <li>Günlük bakım rutinine kolayca eklenir.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Yeterli miktarda jel temiz cilde uygulanır ve dairesel hareketlerle cilt tamamen emene kadar masaj yapılır. Günde 1-2 kez düzenli kullanım önerilir. Açık yara ve mukoza ile temasından kaçınılmalıdır.</p> <h2>Uyarılar</h2> <p>Yalnızca harici kullanım içindir, göz ile temasından kaçınılmalıdır. Tahriş veya alerjik reaksiyon görülmesi halinde kullanıma son verilmeli ve gerekirse hekime danışılmalıdır. Hamilelik döneminde kullanmadan önce hekime danışılması önerilir. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır. Düzenli masaj rutini arayanlar BioRLX Anti Cellulite Gel'i Farmaneva'da bulabilir.</p> </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV02368]]></Product_code>
-<Barcode>3282770145175</Barcode>
-<Name><![CDATA[Ducray Keracnyl Akneye Eğilimli Ciltler İçin Leke Karşıtı Güneş Koruyucu UV SPF50+ 50 ml]]></Name>
-<Brand><![CDATA[Ducray]]></Brand>
-<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
-<category><![CDATA[Güneş Bakımı]]></category>
-<subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
-<Tax>20</Tax>
-<Stock>3</Stock>
-<Miad>2027-09-01</Miad>
-<Price>951.92</Price>
-<Price2>1170.64</Price2>
-<Price3>1170.64</Price3>
-<Price4>1264.41</Price4>
-<Price5>1251.74</Price5>
-<Price6>1218.11</Price6>
-<Price7>1696.49</Price7>
-<Price8>1603.86</Price8>
-<Price9>1218.11</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>3282770145175</HepsiburadaSku>
-<SaticiStokKodu>3282770145175</SaticiStokKodu>
-<Origin><![CDATA[FR]]></Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/3282770145175_17d01ebfe8.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Ducray Keracnyl Akneye Eğilimli Ciltler İçin Leke Karşıtı Güneş Koruyucu UV SPF50+ 50 ml</strong>, yağlı ve akneye eğilimli ciltlerin güneşten korunması için geliştirilmiş akışkan yapıda bir yüz güneş koruyucusudur. Yüksek UV koruması ile cilt bakımını tek üründe bir araya getirir ve günlük kullanıma uygundur.</p><h2>Ducray Keracnyl UV SPF50+ Özellikleri</h2><ul><li>50 ml tüpte, akışkan (fluid) dokuda yüz güneş koruyucusudur.</li><li>SPF50+ koruma faktörü ile cildi UVA ve UVB ışınlarına karşı korumaya yardımcı olur.</li><li>Yağlı ve akneye eğilimli ciltler için geliştirilmiştir.</li><li>Formülünde Myrtacine ve niasinamid bulunur.</li><li>Güneşe bağlı cilt kusurlarının görünümünü azaltmaya yardımcı olur.</li><li>Suya ve tere dayanıklıdır.</li><li>Komedojenik değildir; kuru dokunuş hissi ve görünmez bitiş sunar.</li><li>12 yaş ve üzeri gençler ile yetişkinlerin kullanımına uygundur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Güneşe çıkmadan önce yüze yeterli miktarda, yaklaşık bir parmak boyu kadar uygulayın ve eşit şekilde yayın. Korumanın sürmesi için sık sık, özellikle yüzdükten, terledikten veya havluyla kurulandıktan sonra yeniden sürün.</p><h2>Uyarılar</h2><p>Yalnızca haricen kullanılır. Güneş koruyucu kullanılsa bile güneş altında uzun süre kalmayın; aşırı güneş zararlıdır. Önerilenden az miktarda uygulamak korumayı belirgin şekilde azaltır. Gözle temasından kaçının, temas ederse bol suyla durulayın. Tahriş oluşursa kullanımı bırakın. Çocukların erişemeyeceği yerde saklayın.</p><p>Yağlı ve akneye eğilimli cildi için yüksek korumalı bir güneş ürünü arayanlar Ducray Keracnyl UV SPF50+ 50 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV02366]]></Product_code>
 <Barcode>8683060590029</Barcode>
 <Name><![CDATA[Enterogermina Minies Comfort Probiyotik Damla 8 ml]]></Name>
@@ -86844,17 +86844,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>25</Stock>
 <Miad></Miad>
-<Price>9999.00</Price>
-<Price2>9999.00</Price2>
-<Price3>9999.00</Price3>
-<Price4>9999.00</Price4>
-<Price5>9999.00</Price5>
-<Price6>9999.00</Price6>
-<Price7>9999.00</Price7>
-<Price8>9999.00</Price8>
-<Price9>9999.00</Price9>
+<Price>330.00</Price>
+<Price2>413.09</Price2>
+<Price3>413.09</Price3>
+<Price4>420.93</Price4>
+<Price5>413.32</Price5>
+<Price6>408.49</Price6>
+<Price7>635.07</Price7>
+<Price8>592.78</Price8>
+<Price9>408.49</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8683060590029</HepsiburadaSku>
 <SaticiStokKodu>8683060590029</SaticiStokKodu>
@@ -86944,7 +86944,7 @@
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699177828023_3be01857f4.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Nurse Harvey's Nox Damla 50 ml</strong>, 50 ml'lik damla formundaki Nurse Harvey's Nox, takviye edici gıda kategorisinde satılan bir üründür.</p><h2>Nurse Harvey's Nox Damla 50 ml Özellikleri</h2><ul><li>Nurse Harvey's markasının Nox damla ürünüdür.</li><li>Şişede 50 ml damla bulunur.</li><li>Takviye edici gıda kategorisindedir.</li><li>Damla formu günlük porsiyonu ayarlamayı kolaylaştırır.</li><li>Günlük porsiyon ürün etiketine göre belirlenir.</li><li>Yaş grubu için etiket bilgisi esas alınır.</li><li>Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklanır.</li><li>Kullanmadan önce etiketin okunması önerilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürün etiketindeki günlük porsiyona göre kullanılır.</p><h2>Uyarılar</h2><p>Gıda takviyeleri hastalıkları önlemek veya tedavi etmek için kullanılmaz. Serin ve kuru yerde, doğrudan güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın.</p><h2>Ürün Hakkında</h2><p>Nurse Harvey's markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Açıklamada yer alan bilgiler üretici ve satıcı sayfalarından derlenmiştir; ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>Nurse Harvey's Nox Damla 50 ml Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız.</p>]]></Description>
+<Description><![CDATA[<section><p><strong>Nurse Harvey's Nox Damla 50 ml</strong>, 50 ml'lik damla formundaki Nurse Harvey's Nox, takviye edici gıda kategorisinde satılan bir üründür.</p><h2>Nurse Harvey's Nox Damla 50 ml Özellikleri</h2><ul><li>Nurse Harvey's markasının Nox damla ürünüdür.</li><li>Şişede 50 ml damla bulunur.</li><li>Takviye edici gıda kategorisindedir.</li><li>Damla formu günlük porsiyonu ayarlamayı kolaylaştırır.</li><li>Günlük porsiyon ürün etiketine göre belirlenir.</li><li>Yaş grubu için etiket bilgisi esas alınır.</li><li>Serin ve kuru yerde, doğrudan güneş ışığından uzakta saklanır.</li><li>Kullanmadan önce etiketin okunması önerilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürün etiketindeki günlük porsiyona göre kullanılır.</p><h2>Uyarılar</h2><p>Gıda takviyeleri hastalıkları önlemek veya tedavi etmek için kullanılmaz. Serin ve kuru yerde, doğrudan güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın.</p><h2>Ürün Hakkında</h2><p>Nurse Harvey's markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>Nurse Harvey's Nox Damla 50 ml Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[CC21-850077028496]]></Product_code>
@@ -86999,7 +86999,7 @@
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681291340536_279c0c25f4.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Sensodyne Tam Koruma Diş Macunu 75 ml</strong>, hassas dişler için geliştirilmiş, 75 ml'lik florürlü diş macunudur.</p><h2>Sensodyne Tam Koruma Diş Macunu 75 ml Özellikleri</h2><ul><li>Hassas dişlere yönelik koruma sağlar.</li><li>Florürlü formülü diş çürüğüne karşı korumaya yardımcı olur.</li><li>Diş plağının uzaklaştırılmasına yardımcı olur.</li><li>Diş etlerinin korunmasını destekler.</li><li>Tüp 75 ml'dir.</li><li>Günde iki kez fırçalamada kullanılır.</li><li>Macun kıvamındadır.</li><li>Sensodyne markasının Tam Koruma serisindendir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde iki kez, yaklaşık 2 dakika diş fırçalayarak kullanın.</p><h2>Uyarılar</h2><p>Yutmayın. Çocukların erişemeyeceği yerde saklayın. Küçük çocuklarda kullanımı yetişkin gözetiminde yapın. Tahriş görülürse kullanımı bırakın.</p><h2>Ürün Hakkında</h2><p>Sensodyne markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Açıklamada yer alan bilgiler üretici ve satıcı sayfalarından derlenmiştir; ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>Sensodyne Tam Koruma Diş Macunu 75 ml Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Sensodyne Tam Koruma Diş Macunu 75 ml</strong>, hassas dişler için geliştirilmiş, 75 ml'lik florürlü diş macunudur.</p><h2>Sensodyne Tam Koruma Diş Macunu 75 ml Özellikleri</h2><ul><li>Hassas dişlere yönelik koruma sağlar.</li><li>Florürlü formülü diş çürüğüne karşı korumaya yardımcı olur.</li><li>Diş plağının uzaklaştırılmasına yardımcı olur.</li><li>Diş etlerinin korunmasını destekler.</li><li>Tüp 75 ml'dir.</li><li>Günde iki kez fırçalamada kullanılır.</li><li>Macun kıvamındadır.</li><li>Sensodyne markasının Tam Koruma serisindendir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde iki kez, yaklaşık 2 dakika diş fırçalayarak kullanın.</p><h2>Uyarılar</h2><p>Yutmayın. Çocukların erişemeyeceği yerde saklayın. Küçük çocuklarda kullanımı yetişkin gözetiminde yapın. Tahriş görülürse kullanımı bırakın.</p><h2>Ürün Hakkında</h2><p>Sensodyne markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>Sensodyne Tam Koruma Diş Macunu 75 ml Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[CC21-8680176001432]]></Product_code>
@@ -87025,7 +87025,7 @@
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8680176001432_20699abf7d.jpg</Image1>
-<Description><![CDATA[<section><p><strong>İmuneks Akbaflex10 Advanced 90 Tablet</strong>, İmuneks Farma markasının, 90 tabletlik, çok bileşenli bir gıda takviyesidir. Yetişkinlere yöneliktir.</p><h2>İmuneks Akbaflex10 Advanced 90 Tablet Özellikleri</h2><ul><li>İmuneks Farma markasıdır.</li><li>Akbaflex10 Advanced adıyla satılır.</li><li>Kutuda 90 tablet bulunur.</li><li>Çok bileşenli tablet formundadır.</li><li>Yetişkinler için tasarlanmıştır.</li><li>Gıda takviyesi olarak sınıflandırılır.</li><li>25 derecenin altında, serin ve kuru yerde saklanır.</li><li>Kullanım bilgisi için kutu üzerindeki etiket esas alınmalıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kutu üzerindeki kullanım önerisine uyun.</p><h2>Uyarılar</h2><p>Gıda takviyeleri hastalıkları önlemek veya tedavi etmek için kullanılmaz. Önerilen günlük miktarı aşmayın. 25 °C altında, serin ve kuru yerde, çocukların erişemeyeceği yerde saklayın.</p><h2>Ürün Hakkında</h2><p>İmuneks Farma markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Açıklamada yer alan bilgiler üretici ve satıcı sayfalarından derlenmiştir; ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>İmuneks Akbaflex10 Advanced 90 Tablet Farmaneva'da bulabilirsiniz.</p></section><p>Takviye edici gıdadır. İlaç değildir. Normal beslenmenin yerine geçmez.</p>]]></Description>
+<Description><![CDATA[<section><p><strong>İmuneks Akbaflex10 Advanced 90 Tablet</strong>, İmuneks Farma markasının, 90 tabletlik, çok bileşenli bir gıda takviyesidir. Yetişkinlere yöneliktir.</p><h2>İmuneks Akbaflex10 Advanced 90 Tablet Özellikleri</h2><ul><li>İmuneks Farma markasıdır.</li><li>Akbaflex10 Advanced adıyla satılır.</li><li>Kutuda 90 tablet bulunur.</li><li>Çok bileşenli tablet formundadır.</li><li>Yetişkinler için tasarlanmıştır.</li><li>Gıda takviyesi olarak sınıflandırılır.</li><li>25 derecenin altında, serin ve kuru yerde saklanır.</li><li>Kullanım bilgisi için kutu üzerindeki etiket esas alınmalıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kutu üzerindeki kullanım önerisine uyun.</p><h2>Uyarılar</h2><p>Gıda takviyeleri hastalıkları önlemek veya tedavi etmek için kullanılmaz. Önerilen günlük miktarı aşmayın. 25 °C altında, serin ve kuru yerde, çocukların erişemeyeceği yerde saklayın.</p><h2>Ürün Hakkında</h2><p>İmuneks Farma markalı bu ürün, orijinal ambalajında ve etiket bilgileriyle birlikte sunulur. Satın almadan önce ambalaj üzerindeki içerik, kullanım ve saklama bilgilerini okumanız, miktar ve kullanım şekli konusunda etiketteki talimatlara uymanız önerilir. Ürünü doğrudan güneş ışığından ve nemden uzak, kapağı sıkıca kapalı biçimde saklayın. Ayrıntılar için kutudaki bilgilendirme esas alınmalıdır.</p><p>İmuneks Akbaflex10 Advanced 90 Tablet Farmaneva'da bulabilirsiniz.</p></section><p>Takviye edici gıdadır. İlaç değildir. Normal beslenmenin yerine geçmez.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI100-071603150003]]></Product_code>
