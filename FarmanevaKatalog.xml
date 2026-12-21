@@ -7864,7 +7864,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2029-01-01</Miad>
 <Price>695.30</Price>
 <Price2>834.58</Price2>
@@ -22187,7 +22187,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>34</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>38.92</Price>
 <Price2>85.80</Price2>
@@ -25775,7 +25775,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2028-01-01</Miad>
 <Price>100.22</Price>
 <Price2>158.64</Price2>
@@ -32815,9 +32815,9 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-02-01</Miad>
-<Price>178.40</Price>
+<Stock>13</Stock>
+<Miad>2027-07-01</Miad>
+<Price>178.41</Price>
 <Price2>238.18</Price2>
 <Price3>238.18</Price3>
 <Price4>230.48</Price4>
@@ -32825,7 +32825,7 @@
 <Price6>223.67</Price6>
 <Price7>417.58</Price7>
 <Price8>370.43</Price8>
-<Price9>223.66</Price9>
+<Price9>223.67</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000781O7T</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00909</SaticiStokKodu>
@@ -34011,8 +34011,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
-<Miad>2027-10-01</Miad>
+<Stock>3</Stock>
+<Miad>2029-03-01</Miad>
 <Price>232.90</Price>
 <Price2>301.05</Price2>
 <Price3>301.05</Price3>
@@ -34323,7 +34323,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>8</Stock>
 <Miad>2027-11-01</Miad>
 <Price>350.20</Price>
 <Price2>436.40</Price2>
@@ -38571,6 +38571,59 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01064]]></Product_code>
+<Barcode>8699546020447</Barcode>
+<Name><![CDATA[Redoxon 3’lü Etki 15 Efervesan Tablet]]></Name>
+<Brand><![CDATA[Redoxon]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[C Vitamini]]></subCategory>
+<Tax>1</Tax>
+<Stock>2</Stock>
+<Miad>2028-01-01</Miad>
+<Price>365.41</Price>
+<Price2>453.95</Price2>
+<Price3>453.95</Price3>
+<Price4>465.41</Price4>
+<Price5>457.68</Price5>
+<Price6>451.66</Price6>
+<Price7>685.88</Price7>
+<Price8>642.15</Price8>
+<Price9>451.66</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699546020447</HepsiburadaSku>
+<SaticiStokKodu>8699546020447</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/redoxon-3-lu-etki-15-efervesan-tablet-10237.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/redoxon-3-lu-etki-15-efervesan-tablet-10238.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/redoxon-3-lu-etki-15-efervesan-tablet-10239.webp</Image3>
+<Description><![CDATA[<section>
+<p><strong>Redoxon 3'lü Etki 15 Efervesan Tablet</strong>, C vitamini, D vitamini ve çinkoyu tek tablette bir araya getiren, suda eriyen efervesan formda bir takviye edici gıdadır. Günlük bağışıklık desteğini pratik ve lezzetli bir içecekle almak isteyenler için 15'li ekonomik boyda sunulur.</p>
+<h2>Redoxon 3'lü Etki Özellikleri</h2>
+<ul>
+<li>Her tablette 1000 mg C vitamini, D vitamini ve çinko içerir.</li>
+<li>C, D vitaminleri ve çinko bağışıklık sisteminin normal işleyişine katkıda bulunur.</li>
+<li>Suda hızlıca eriyen efervesan formdadır.</li>
+<li>Portakal aromasıyla keyifli bir kullanım sunar.</li>
+<li>11 yaş ve üzeri için uygundur.</li>
+<li>Günde tek tabletle pratik kullanım sağlar.</li>
+<li>15 tabletlik ambalajda sunulur.</li></ul>
+<h2>Nasıl Kullanılır?</h2>
+<p>11 yaş ve üzeri için günde 1 efervesan tableti 1 bardak (200 ml) suda eritip, tercihen tok karnına için. Tavsiye edilen günlük dozu aşmayın.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdadır, ilaç değildir. Hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın. Çocukların erişemeyeceği yerde saklayın.</p>
+<h2>Sık Sorulan Sorular</h2>
+<h3>Redoxon 3'lü Etki nasıl kullanılır?</h3>
+<p>11 yaş ve üzeri için günde 1 efervesan tablet, 1 bardak (200 ml) suda eritilip tercihen tok karnına içilir.</p>
+<h3>İçeriğinde neler var?</h3>
+<p>Her tablette 1000 mg C vitamini, D vitamini ve çinko bulunur. Portakal aromalıdır.</p>
+<h3>Efervesan form ne demek?</h3>
+<p>Suda hızlıca eriyen tablet formudur; içecek olarak tüketilir.</p>
+<h3>15 tablet kaç güne yeter?</h3>
+<p>Günde 1 tablet kullanımda 15 günlük kullanım sağlar.</p>
+<p>Günlük bağışıklık desteğini pratik bir içecekle almak isteyenler Redoxon 3'lü Etki'yi Farmaneva'da bulabilir.</p></section><h3>Takviye İçeriği</h3><p>C vitamini 1000 mg, D vitamini 10 µg, Çinko 10 mg</p><p>Normal beslenmenin yerine geçmez.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01066]]></Product_code>
 <Barcode>8699546080045</Barcode>
 <Name><![CDATA[Redoxon Kids 60 Çiğnenebilir Tablet]]></Name>
@@ -39008,8 +39061,8 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2029-02-01</Miad>
+<Stock>42</Stock>
+<Miad>2029-01-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
 <Price3>93.77</Price3>
@@ -51319,7 +51372,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>509.91</Price>
 <Price2>645.43</Price2>
@@ -51358,6 +51411,34 @@
 <p><strong>Makyaj temizlemek için kullanılabilir mi?</strong><br>Evet, makyaj ve kir kalıntılarının temizlenmesine yardımcı olur.</p>
 <p><strong>Günde kaç kez kullanılır?</strong><br>Günlük temizlik rutininde sabah ve akşam kullanılabilir.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01467]]></Product_code>
+<Barcode>850081345541</Barcode>
+<Name><![CDATA[Ocean Magnezyum Complex 60 Tablet]]></Name>
+<Brand><![CDATA[Ocean]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Magnezyum]]></subCategory>
+<Tax>1</Tax>
+<Stock>3</Stock>
+<Miad>2029-03-01</Miad>
+<Price>261.80</Price>
+<Price2>335.00</Price2>
+<Price3>335.00</Price3>
+<Price4>335.25</Price4>
+<Price5>327.90</Price5>
+<Price6>325.34</Price6>
+<Price7>537.22</Price7>
+<Price8>486.70</Price8>
+<Price9>325.34</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000H0FITN</HepsiburadaSku>
+<SaticiStokKodu>850081345541</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/ocean-magnezyum-complex-60-tablet-11282.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/ocean-magnezyum-complex-60-tablet-11283.webp</Image2>
+<Description><![CDATA[<section><p><strong>Ocean Magnezyum Complex 60 Tablet</strong>, bisglisinat, malat, sitrat ve taurat olmak üzere dört farklı magnezyum formunu B6 vitamini ile birlikte içeren bir takviye edici gıdadır. Günlük magnezyum alımını tamamlamak isteyen yetişkinler için 60 tabletlik ambalajda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Bisglisinat, malat, sitrat ve taurat magnezyum formlarını bir arada içerir</li><li>Tablet başına 125 mg elementel magnezyum sağlar</li><li>Tablet başına 5 mg B6 vitamini içerir</li><li>Tablet formu kolay tüketilir</li><li>60 tabletlik ambalajda sunulur</li><li>Ocean markasının ürünüdür</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1-2 tablet, tercihen yemeklerle birlikte bir bardak su ile alınır. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Böbrek rahatsızlığı olanlar hekime danışmadan kullanmamalıdır.</p><p>Magnezyum formları arasındaki farkları <a href="https://www.farmaneva.com/magnezyum-cesitleri-hangisi-ne-icin">Magnezyum Çeşitleri</a> yazımızda bulabilirsiniz.</p><p>Ocean Magnezyum Complex 60 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01468]]></Product_code>
@@ -60808,7 +60889,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>6</Stock>
 <Miad>2028-02-01</Miad>
 <Price>181.05</Price>
 <Price2>254.68</Price2>
@@ -65485,7 +65566,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>15</Stock>
 <Miad>2027-06-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -72511,7 +72592,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2027-12-01</Miad>
 <Price>386.66</Price>
 <Price2>488.04</Price2>
@@ -81326,7 +81407,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>129</Stock>
+<Stock>130</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
