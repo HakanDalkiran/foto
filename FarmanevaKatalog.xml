@@ -5332,17 +5332,17 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>322.91</Price>
-<Price2>423.24</Price2>
-<Price3>423.24</Price3>
-<Price4>434.15</Price4>
-<Price5>424.61</Price5>
-<Price6>418.25</Price6>
-<Price7>713.67</Price7>
-<Price8>656.55</Price8>
-<Price9>418.25</Price9>
+<Price>322.06</Price>
+<Price2>422.23</Price2>
+<Price3>422.23</Price3>
+<Price4>433.03</Price4>
+<Price5>423.50</Price5>
+<Price6>417.17</Price6>
+<Price7>712.34</Price7>
+<Price8>655.27</Price8>
+<Price9>417.17</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKXI7</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00155</SaticiStokKodu>
@@ -34011,7 +34011,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2027-10-01</Miad>
 <Price>232.90</Price>
 <Price2>301.05</Price2>
@@ -59353,7 +59353,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>2</Stock>
 <Miad>2028-11-01</Miad>
 <Price>449.65</Price>
 <Price2>551.15</Price2>
@@ -59381,7 +59381,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad>2028-10-01</Miad>
 <Price>297.41</Price>
 <Price2>375.49</Price2>
@@ -64741,7 +64741,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2027-11-01</Miad>
 <Price>781.91</Price>
 <Price2>934.52</Price2>
