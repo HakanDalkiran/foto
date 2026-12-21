@@ -566,7 +566,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2027-02-01</Miad>
 <Price>275.00</Price>
 <Price2>349.63</Price2>
@@ -3840,7 +3840,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6239,7 +6239,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>45</Stock>
+<Stock>43</Stock>
 <Miad></Miad>
 <Price>667.25</Price>
 <Price2>816.29</Price2>
@@ -6545,7 +6545,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>94</Stock>
+<Stock>92</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -7125,7 +7125,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>779.37</Price>
 <Price2>965.61</Price2>
@@ -7231,7 +7231,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>721.56</Price>
 <Price2>896.92</Price2>
@@ -10093,7 +10093,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>360.40</Price>
 <Price2>467.79</Price2>
@@ -11486,7 +11486,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>81</Stock>
+<Stock>66</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -12764,35 +12764,6 @@
 <Description><![CDATA[<section> <p><strong>Enterogermina Kids 5 ml 10 Flakon</strong>, her 5 ml'lik flakonunda 2 milyar Bacillus clausii sporu bulunan, çocuklar için hazırlanmış içilebilir bir takviye edici gıdadır. Kutuda 10 adet tek kullanımlık flakon yer alır ve günlük rutine kolayca eklenir.</p> <h2>Enterogermina Kids Özellikleri</h2> <ul> <li>Kutuda 5 ml'lik 10 adet içilebilir flakon bulunur.</li> <li>Her flakon 2 milyar Bacillus clausii sporu içerir.</li> <li>Çocuklar için hazırlanmış formda sunulur.</li> <li>Kullanmadan önce flakon çalkalanır, içeriği doğrudan içilir.</li> <li>Tek kullanımlık flakonlar hijyenik kullanım sağlar.</li> <li>Buzdolabında saklanması gerekmez.</li> <li>Yanında ölçek veya kaşık gerektirmez.</li> <li>Seyahatte ve okulda taşınması kolaydır.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Flakon kullanmadan önce çalkalanır ve içeriği doğrudan içilir. Günlük kullanım miktarı için ambalaj üzerindeki talimata ve hekim önerisine uyulmalıdır.</p> <h2>Uyarılar</h2> <p>Takviye edici gıdadır; normal beslenmenin yerini tutmaz, ilaç değildir ve hastalıkların önlenmesi veya tedavisi amacıyla kullanılamaz. Önerilen günlük dozu aşmayın. Hamilelik, emzirme, hastalık veya ilaç kullanımı durumunda hekime danışın. Çocukların ulaşamayacağı yerde saklayın.</p> <p>Enterogermina Kids 5 ml 10 Flakon ürününü Farmaneva'da bulabilirsiniz.</p> </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00357]]></Product_code>
-<Barcode>8683060770131</Barcode>
-<Name><![CDATA[Enterogermina Kids 5 ml 20 Flakon]]></Name>
-<Brand><![CDATA[Enterogermina]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Probiyotik]]></category>
-<Tax>10</Tax>
-<Stock>72</Stock>
-<Miad>2028-05-01</Miad>
-<Price>460.00</Price>
-<Price2>652.12</Price2>
-<Price3>530.00</Price3>
-<Price4>684.52</Price4>
-<Price5>675.16</Price5>
-<Price6>662.05</Price6>
-<Price7>969.56</Price7>
-<Price8>725.00</Price8>
-<Price9>662.05</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQLH1J</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00357</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8683060770131-0_kabdv.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8692.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8693.webp</Image3>
-<Image4>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8694.webp</Image4>
-<Description><![CDATA[<section><p><strong>Enterogermina Kids 5 ml 20 Flakon</strong>, Bacillus clausii sporları içeren, çocuklar için hazırlanmış 5 ml'lik içilebilir flakonlardan oluşan bir takviye edici gıdadır. 20 flakonluk ambalajı düzenli ve daha uzun süreli kullanım için uygundur; tek kullanımlık flakonlar okula ya da seyahate kolayca taşınır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Bacillus clausii sporları içerir</li><li>Çocuklar için hazırlanmış formda sunulur</li><li>Her kutuda 5 ml'lik 20 içilebilir flakon bulunur</li><li>Flakon içeriği doğrudan ya da bir içecekle karıştırılarak alınabilir</li><li>Tek kullanımlık flakonlar hijyenik kullanım sağlar</li><li>Oda sıcaklığında saklanabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Flakonun üst kısmı kırılarak açılır; içerik doğrudan ağza boşaltılır ya da bir miktar su, süt veya meyve suyuna karıştırılarak içirilir. Günlük kullanım miktarı için ambalaj üzerindeki talimata ve hekim önerisine uyun. Açılan flakonu bekletmeden tüketin.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Probiyotik ürünler arasında seçim yaparken nelere bakılacağını <a href="https://www.farmaneva.com/probiyotik-nasil-secilir">Probiyotik Nasıl Seçilir?</a> yazımızda bulabilirsiniz.</p><p>Enterogermina Kids 5 ml 20 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00358]]></Product_code>
 <Barcode>8683060770063</Barcode>
 <Name><![CDATA[Enterogermina Family 10x5 ml Flakon]]></Name>
@@ -12830,7 +12801,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>70</Stock>
+<Stock>68</Stock>
 <Miad>2027-08-01</Miad>
 <Price>1019.92</Price>
 <Price2>1209.14</Price2>
@@ -20635,7 +20606,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad>2028-02-01</Miad>
 <Price>671.41</Price>
 <Price2>807.02</Price2>
@@ -20661,7 +20632,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -21285,7 +21256,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
 <Price>1130.41</Price>
 <Price2>1358.12</Price2>
@@ -21874,7 +21845,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Oksimetre]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>781.91</Price>
 <Price2>950.43</Price2>
@@ -25146,7 +25117,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>1083.66</Price>
 <Price2>1282.68</Price2>
@@ -32844,7 +32815,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>8</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -32962,7 +32933,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>42</Stock>
+<Stock>32</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -34555,7 +34526,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>8</Stock>
 <Miad>2030-07-01</Miad>
 <Price>734.00</Price>
 <Price2>879.24</Price2>
@@ -35243,7 +35214,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>8</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -35276,7 +35247,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2028-11-01</Miad>
 <Price>1147.41</Price>
 <Price2>1356.24</Price2>
@@ -38608,7 +38579,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2028-10-01</Miad>
 <Price>365.41</Price>
 <Price2>453.95</Price2>
@@ -39200,7 +39171,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad>2030-10-01</Miad>
 <Price>84.06</Price>
 <Price2>134.04</Price2>
@@ -42039,7 +42010,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>21</Stock>
+<Stock>19</Stock>
 <Miad>2031-01-01</Miad>
 <Price>1019.07</Price>
 <Price2>1250.43</Price2>
@@ -43645,7 +43616,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2027-07-01</Miad>
 <Price>320.00</Price>
 <Price2>401.55</Price2>
@@ -46984,7 +46955,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>13</Stock>
 <Miad>2028-07-01</Miad>
 <Price>722.41</Price>
 <Price2>897.93</Price2>
@@ -47964,7 +47935,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>13</Stock>
 <Miad>2029-02-01</Miad>
 <Price>883.15</Price>
 <Price2>1088.92</Price2>
@@ -48373,9 +48344,9 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>11</Stock>
 <Miad>2028-07-01</Miad>
-<Price>828.74</Price>
+<Price>828.75</Price>
 <Price2>1024.28</Price2>
 <Price3>1024.28</Price3>
 <Price4>1101.83</Price4>
@@ -48383,7 +48354,7 @@
 <Price6>1061.48</Price6>
 <Price7>1504.04</Price7>
 <Price8>1418.36</Price8>
-<Price9>1061.47</Price9>
+<Price9>1061.48</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3282770203196</HepsiburadaSku>
 <SaticiStokKodu>3282770203196</SaticiStokKodu>
@@ -52595,7 +52566,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-11-01</Miad>
 <Price>348.41</Price>
 <Price2>453.54</Price2>
@@ -53665,7 +53636,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>151</Stock>
+<Stock>150</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -53779,7 +53750,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Onarıcı & Yenileyici Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2028-09-01</Miad>
 <Price>412.16</Price>
 <Price2>529.29</Price2>
@@ -57240,7 +57211,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-05-01</Miad>
 <Price>584.71</Price>
 <Price2>734.31</Price2>
@@ -57474,7 +57445,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -64609,7 +64580,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2028-02-01</Miad>
 <Price>548.16</Price>
 <Price2>664.81</Price2>
@@ -65626,7 +65597,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>100</Stock>
+<Stock>98</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -65685,7 +65656,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Medikal Krem & Sprey]]></category>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>21</Stock>
 <Miad>2029-06-01</Miad>
 <Price>266.90</Price>
 <Price2>356.69</Price2>
@@ -65774,7 +65745,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>41</Stock>
+<Stock>37</Stock>
 <Miad></Miad>
 <Price>616.16</Price>
 <Price2>756.52</Price2>
@@ -65991,7 +65962,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>15</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>123.17</Price>
 <Price2>179.79</Price2>
@@ -66241,7 +66212,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tens Cihazı Aksesuarları]]></category>
 <Tax>10</Tax>
-<Stock>250</Stock>
+<Stock>249</Stock>
 <Miad>2027-11-01</Miad>
 <Price>55.17</Price>
 <Price2>100.24</Price2>
@@ -66708,7 +66679,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-08-01</Miad>
 <Price>382.41</Price>
 <Price2>473.56</Price2>
@@ -66767,7 +66738,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2028-03-01</Miad>
 <Price>312.71</Price>
 <Price2>393.14</Price2>
@@ -67429,7 +67400,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>5</Stock>
 <Miad>2028-01-01</Miad>
 <Price>567.71</Price>
 <Price2>687.37</Price2>
@@ -67597,7 +67568,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>136</Stock>
+<Stock>134</Stock>
 <Miad>2028-07-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -67625,7 +67596,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2027-10-01</Miad>
 <Price>399.41</Price>
 <Price2>493.18</Price2>
@@ -68285,7 +68256,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad>2029-04-01</Miad>
 <Price>446.16</Price>
 <Price2>547.12</Price2>
@@ -69231,7 +69202,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1094.80</Price>
 <Price2>1295.54</Price2>
@@ -69430,7 +69401,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>186</Stock>
+<Stock>166</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -69456,7 +69427,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1286.30</Price>
 <Price2>1516.50</Price2>
@@ -70045,7 +70016,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>57</Stock>
+<Stock>56</Stock>
 <Miad>2029-08-01</Miad>
 <Price>498.65</Price>
 <Price2>607.68</Price2>
@@ -70453,7 +70424,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
 <Price>637.41</Price>
 <Price2>781.38</Price2>
@@ -70759,7 +70730,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2028-11-01</Miad>
 <Price>1317.41</Price>
 <Price2>1552.39</Price2>
@@ -71560,7 +71531,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-09-01</Miad>
 <Price>726.66</Price>
 <Price2>870.77</Price2>
@@ -71976,7 +71947,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>83</Stock>
+<Stock>82</Stock>
 <Miad>2028-01-01</Miad>
 <Price>190.31</Price>
 <Price2>251.91</Price2>
@@ -72436,7 +72407,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -81270,7 +81241,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2029-09-01</Miad>
 <Price>690.96</Price>
 <Price2>829.58</Price2>
@@ -81298,7 +81269,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad>2029-10-01</Miad>
 <Price>202.22</Price>
 <Price2>265.65</Price2>
@@ -81352,7 +81323,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad>2029-07-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -82116,7 +82087,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>259.25</Price>
 <Price2>347.60</Price2>
@@ -83158,7 +83129,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2028-06-01</Miad>
 <Price>63.20</Price>
 <Price2>114.65</Price2>
@@ -83625,7 +83596,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>5</Stock>
 <Miad>2029-01-01</Miad>
 <Price>63.58</Price>
 <Price2>115.10</Price2>
@@ -84153,7 +84124,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2028-09-01</Miad>
 <Price>575.37</Price>
 <Price2>696.21</Price2>
