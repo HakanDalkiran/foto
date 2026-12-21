@@ -157,7 +157,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>1564.77</Price>
 <Price2>1866.27</Price2>
@@ -2758,7 +2758,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>7</Stock>
 <Miad>2029-02-01</Miad>
 <Price>752.16</Price>
 <Price2>933.28</Price2>
@@ -5334,15 +5334,15 @@
 <Tax>20</Tax>
 <Stock>1</Stock>
 <Miad></Miad>
-<Price>322.06</Price>
-<Price2>422.23</Price2>
-<Price3>422.23</Price3>
-<Price4>433.03</Price4>
-<Price5>423.50</Price5>
-<Price6>417.17</Price6>
-<Price7>712.34</Price7>
-<Price8>655.27</Price8>
-<Price9>417.17</Price9>
+<Price>322.91</Price>
+<Price2>423.24</Price2>
+<Price3>423.24</Price3>
+<Price4>434.15</Price4>
+<Price5>424.61</Price5>
+<Price6>418.25</Price6>
+<Price7>713.67</Price7>
+<Price8>656.55</Price8>
+<Price9>418.25</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKXI7</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00155</SaticiStokKodu>
@@ -6022,7 +6022,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>139</Stock>
+<Stock>140</Stock>
 <Miad>2027-10-01</Miad>
 <Price>344.16</Price>
 <Price2>438.32</Price2>
@@ -6239,7 +6239,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>29</Stock>
+<Stock>33</Stock>
 <Miad></Miad>
 <Price>667.25</Price>
 <Price2>816.29</Price2>
@@ -7125,7 +7125,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>779.37</Price>
 <Price2>965.61</Price2>
@@ -9327,7 +9327,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>156</Stock>
+<Stock>160</Stock>
 <Miad></Miad>
 <Price>161.41</Price>
 <Price2>231.34</Price2>
@@ -10093,7 +10093,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>360.40</Price>
 <Price2>467.79</Price2>
@@ -10249,7 +10249,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Yüz Makyajı (BB & CC)]]></subCategory>
 <Tax>20</Tax>
-<Stock>64</Stock>
+<Stock>65</Stock>
 <Miad></Miad>
 <Price>482.71</Price>
 <Price2>613.12</Price2>
@@ -12801,7 +12801,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>66</Stock>
 <Miad>2027-08-01</Miad>
 <Price>1019.92</Price>
 <Price2>1209.14</Price2>
@@ -13303,7 +13303,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>21</Stock>
+<Stock>23</Stock>
 <Miad></Miad>
 <Price>127.42</Price>
 <Price2>184.76</Price2>
@@ -15230,7 +15230,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>70</Stock>
+<Stock>71</Stock>
 <Miad>2027-09-01</Miad>
 <Price>849.06</Price>
 <Price2>1012.00</Price2>
@@ -20632,7 +20632,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -20823,7 +20823,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>86</Stock>
+<Stock>87</Stock>
 <Miad>2029-04-01</Miad>
 <Price>777.66</Price>
 <Price2>929.61</Price2>
@@ -20877,7 +20877,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>116</Stock>
+<Stock>117</Stock>
 <Miad>2028-04-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -21208,7 +21208,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>11</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>594.06</Price>
 <Price2>730.67</Price2>
@@ -21284,7 +21284,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>1130.41</Price>
 <Price2>1358.12</Price2>
@@ -21873,7 +21873,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Oksimetre]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>781.91</Price>
 <Price2>950.43</Price2>
@@ -27740,7 +27740,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>8</Stock>
 <Miad>2029-08-01</Miad>
 <Price>238.76</Price>
 <Price2>307.82</Price2>
@@ -31325,7 +31325,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>9</Stock>
 <Miad>2027-08-01</Miad>
 <Price>337.45</Price>
 <Price2>421.69</Price2>
@@ -33331,7 +33331,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>48</Stock>
+<Stock>50</Stock>
 <Miad>2029-01-01</Miad>
 <Price>568.56</Price>
 <Price2>688.35</Price2>
@@ -34131,7 +34131,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>19</Stock>
 <Miad>2028-07-01</Miad>
 <Price>288.06</Price>
 <Price2>364.70</Price2>
@@ -34157,7 +34157,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>5</Stock>
 <Miad>2029-06-01</Miad>
 <Price>365.41</Price>
 <Price2>453.95</Price2>
@@ -34307,7 +34307,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2028-04-01</Miad>
 <Price>344.16</Price>
 <Price2>429.43</Price2>
@@ -34395,7 +34395,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>59</Stock>
+<Stock>60</Stock>
 <Miad>2028-12-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -35058,7 +35058,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2028-01-01</Miad>
 <Price>847.37</Price>
 <Price2>1010.05</Price2>
@@ -35227,7 +35227,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>3</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -37423,7 +37423,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>43</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -39041,7 +39041,7 @@
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
 <Stock>42</Stock>
-<Miad>2029-01-01</Miad>
+<Miad>2029-02-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
 <Price3>93.77</Price3>
@@ -43586,7 +43586,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>7</Stock>
 <Miad>2027-07-01</Miad>
 <Price>320.00</Price>
 <Price2>401.55</Price2>
@@ -43791,7 +43791,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>10</Stock>
 <Miad>2030-02-01</Miad>
 <Price>752.16</Price>
 <Price2>900.19</Price2>
@@ -47934,7 +47934,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>10</Tax>
-<Stock>68</Stock>
+<Stock>69</Stock>
 <Miad>2028-09-01</Miad>
 <Price>1274.07</Price>
 <Price2>1526.19</Price2>
@@ -48316,15 +48316,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-07-01</Miad>
-<Price>828.75</Price>
-<Price2>1024.28</Price2>
-<Price3>1024.28</Price3>
-<Price4>1101.83</Price4>
-<Price5>1089.77</Price5>
-<Price6>1061.48</Price6>
-<Price7>1504.04</Price7>
-<Price8>1418.36</Price8>
-<Price9>1061.48</Price9>
+<Price>929.90</Price>
+<Price2>1144.47</Price2>
+<Price3>1144.47</Price3>
+<Price4>1235.35</Price4>
+<Price5>1222.78</Price5>
+<Price6>1190.11</Price6>
+<Price7>1662.09</Price7>
+<Price8>1570.69</Price8>
+<Price9>1190.11</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3282770203196</HepsiburadaSku>
 <SaticiStokKodu>3282770203196</SaticiStokKodu>
@@ -48344,7 +48344,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>26</Stock>
+<Stock>25</Stock>
 <Miad>2027-06-01</Miad>
 <Price>1215.41</Price>
 <Price2>1483.72</Price2>
@@ -49357,15 +49357,15 @@
 <Tax>1</Tax>
 <Stock>1</Stock>
 <Miad>2027-09-01</Miad>
-<Price>517.56</Price>
-<Price2>629.50</Price2>
-<Price3>629.50</Price3>
-<Price4>656.56</Price4>
-<Price5>648.24</Price5>
-<Price6>637.16</Price6>
-<Price7>904.17</Price7>
-<Price8>739.71</Price8>
-<Price9>637.16</Price9>
+<Price>509.06</Price>
+<Price2>619.70</Price2>
+<Price3>619.70</Price3>
+<Price4>645.88</Price4>
+<Price5>637.60</Price5>
+<Price6>626.80</Price6>
+<Price7>891.97</Price7>
+<Price8>729.45</Price8>
+<Price9>626.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0FU62</HepsiburadaSku>
 <SaticiStokKodu>9062300125303</SaticiStokKodu>
@@ -50109,7 +50109,7 @@
 <category><![CDATA[Göz Çevresi Bakımı]]></category>
 <subCategory><![CDATA[Göz Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2029-02-01</Miad>
 <Price>1315.72</Price>
 <Price2>1602.91</Price2>
@@ -50484,7 +50484,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>32</Stock>
+<Stock>33</Stock>
 <Miad>2029-04-01</Miad>
 <Price>415.56</Price>
 <Price2>521.85</Price2>
@@ -50705,7 +50705,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>51</Stock>
+<Stock>56</Stock>
 <Miad>2028-11-01</Miad>
 <Price>143.56</Price>
 <Price2>203.64</Price2>
@@ -50997,7 +50997,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-04-01</Miad>
 <Price>747.91</Price>
 <Price2>895.29</Price2>
@@ -53355,15 +53355,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53608,15 +53608,15 @@
 <Tax>20</Tax>
 <Stock>150</Stock>
 <Miad>2028-01-01</Miad>
-<Price>469.96</Price>
-<Price2>597.97</Price2>
-<Price3>597.97</Price3>
-<Price4>628.25</Price4>
-<Price5>617.98</Price5>
-<Price6>605.24</Price6>
-<Price7>943.43</Price7>
-<Price8>878.01</Price8>
-<Price9>605.24</Price9>
+<Price>442.00</Price>
+<Price2>564.74</Price2>
+<Price3>564.74</Price3>
+<Price4>591.34</Price4>
+<Price5>581.21</Price5>
+<Price6>569.68</Price6>
+<Price7>899.74</Price7>
+<Price8>835.90</Price8>
+<Price9>569.68</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -54178,15 +54178,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2029-02-01</Miad>
-<Price>408.00</Price>
-<Price2>524.34</Price2>
-<Price3>524.34</Price3>
-<Price4>546.46</Price4>
-<Price5>536.50</Price5>
-<Price6>526.45</Price6>
-<Price7>846.62</Price7>
-<Price8>784.70</Price8>
-<Price9>526.45</Price9>
+<Price>348.41</Price>
+<Price2>453.54</Price2>
+<Price3>453.54</Price3>
+<Price4>467.81</Price4>
+<Price5>458.14</Price5>
+<Price6>450.67</Price6>
+<Price7>753.51</Price7>
+<Price8>694.95</Price8>
+<Price9>450.67</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099237</HepsiburadaSku>
 <SaticiStokKodu>8681511099237</SaticiStokKodu>
@@ -54230,7 +54230,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>29</Stock>
+<Stock>31</Stock>
 <Miad>2029-10-01</Miad>
 <Price>240.55</Price>
 <Price2>325.38</Price2>
@@ -54424,15 +54424,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2028-04-01</Miad>
-<Price>323.00</Price>
-<Price2>423.35</Price2>
-<Price3>423.35</Price3>
-<Price4>434.27</Price4>
-<Price5>424.73</Price5>
-<Price6>418.36</Price6>
-<Price7>713.81</Price7>
-<Price8>656.69</Price8>
-<Price9>418.36</Price9>
+<Price>290.61</Price>
+<Price2>384.86</Price2>
+<Price3>384.86</Price3>
+<Price4>391.51</Price4>
+<Price5>382.14</Price5>
+<Price6>377.17</Price6>
+<Price7>663.20</Price7>
+<Price8>607.91</Price8>
+<Price9>377.17</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099602</HepsiburadaSku>
 <SaticiStokKodu>8681511099602</SaticiStokKodu>
@@ -54964,7 +54964,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>60</Stock>
+<Stock>61</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1868.21</Price>
 <Price2>2187.92</Price2>
@@ -55492,7 +55492,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>4</Stock>
 <Miad>2028-09-01</Miad>
 <Price>365.41</Price>
 <Price2>463.18</Price2>
@@ -57070,7 +57070,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
 <Price>237.91</Price>
 <Price2>322.24</Price2>
@@ -57443,7 +57443,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Alıştırma Bardağı]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>515.87</Price>
 <Price2>652.52</Price2>
@@ -59404,7 +59404,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>14</Stock>
 <Miad>2028-10-01</Miad>
 <Price>297.41</Price>
 <Price2>375.49</Price2>
@@ -66650,16 +66650,16 @@
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-10-01</Miad>
-<Price>381.88</Price>
-<Price2>472.95</Price2>
-<Price3>472.95</Price3>
-<Price4>486.11</Price4>
-<Price5>478.30</Price5>
-<Price6>471.74</Price6>
-<Price7>709.51</Price7>
-<Price8>665.12</Price8>
-<Price9>471.74</Price9>
+<Miad>2029-08-01</Miad>
+<Price>382.41</Price>
+<Price2>473.56</Price2>
+<Price3>473.56</Price3>
+<Price4>486.77</Price4>
+<Price5>478.97</Price5>
+<Price6>472.39</Price6>
+<Price7>710.27</Price7>
+<Price8>665.86</Price8>
+<Price9>472.39</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680590189</HepsiburadaSku>
 <SaticiStokKodu>8699680590189</SaticiStokKodu>
@@ -66790,7 +66790,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>34</Stock>
 <Miad>2029-06-01</Miad>
 <Price>828.66</Price>
 <Price2>988.46</Price2>
@@ -67343,7 +67343,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>7</Stock>
 <Miad>2028-01-01</Miad>
 <Price>567.71</Price>
 <Price2>687.37</Price2>
@@ -67539,7 +67539,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>11</Stock>
 <Miad>2027-10-01</Miad>
 <Price>399.41</Price>
 <Price2>493.18</Price2>
@@ -67596,7 +67596,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>19</Stock>
 <Miad>2030-06-01</Miad>
 <Price>338.68</Price>
 <Price2>423.11</Price2>
@@ -67668,7 +67668,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>11</Stock>
 <Miad>2029-06-01</Miad>
 <Price>1929.41</Price>
 <Price2>2258.54</Price2>
@@ -68060,7 +68060,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>24</Stock>
 <Miad>2029-03-01</Miad>
 <Price>466.56</Price>
 <Price2>570.66</Price2>
@@ -68561,7 +68561,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>31</Stock>
+<Stock>33</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -68948,7 +68948,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>20</Stock>
+<Stock>21</Stock>
 <Miad>2027-09-01</Miad>
 <Price>339.91</Price>
 <Price2>433.35</Price2>
@@ -69145,7 +69145,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1094.80</Price>
 <Price2>1295.54</Price2>
@@ -69258,7 +69258,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2029-10-01</Miad>
 <Price>412.16</Price>
 <Price2>507.89</Price2>
@@ -69316,7 +69316,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>37</Stock>
+<Stock>38</Stock>
 <Miad>2029-04-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -69370,7 +69370,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1286.30</Price>
 <Price2>1516.50</Price2>
@@ -72378,7 +72378,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>5</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -79803,7 +79803,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad>2029-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -82030,7 +82030,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>259.25</Price>
 <Price2>347.60</Price2>
@@ -86116,9 +86116,9 @@
 <HepsiburadaSku>8680512656678</HepsiburadaSku>
 <SaticiStokKodu>8680512656678</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57687.webp</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57688.webp</Image2>
-<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-caffein-arginine-sampuan-500-ml-57689.jpg</Image3>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680512656678-0_z26cv.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8680512656678-1_kb7w6.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8680512656678-2_b2gvw.jpg</Image3>
 <Description><![CDATA[<section><p><strong>Bioxcin Caffein Arginine &#350;ampuan 500 ml</strong>, kafein, arjinin ve NADH i&#231;eren, sa&#231; d&#246;k&#252;lmesine kar&#351;&#305; geli&#351;tirilmi&#351; bir sa&#231; &#351;ampuan&#305;d&#305;r. Ambalaj&#305;nda t&#252;m sa&#231; tipleri i&#231;in oldu&#287;u belirtilir; sa&#231; derisi ve sa&#231; tellerinin g&#252;nl&#252;k bak&#305;m&#305;nda kullan&#305;lmak &#252;zere 500 ml'lik pompal&#305; &#351;i&#351;ede sunulur.</p><h2>Bioxcin Caffein Arginine &#350;ampuan &#214;zellikleri</h2><ul><li>500 ml hacimli pompal&#305; &#351;i&#351;ede sunulur.</li><li>Kafein, arjinin HCl ve NADH i&#231;erir.</li><li>Bitki &#246;zlerinden olu&#351;an Biocomplex B11 kar&#305;&#351;&#305;m&#305;n&#305; i&#231;erir.</li><li>Form&#252;l&#252;nde biotin, pantenol, karnitin ve &#231;inko glukonat yer al&#305;r.</li><li>Ambalaj&#305;nda sa&#231; d&#246;k&#252;lmesine kar&#351;&#305; &#351;ampuan olarak tan&#305;mlan&#305;r.</li><li>T&#252;m sa&#231; tipleri i&#231;in uygundur.</li><li>Vegan form&#252;ld&#252;r ve paraben i&#231;ermez.</li><li>Dermatolojik olarak test edilmi&#351;tir.</li><li>T&#252;rkiye'de &#252;retilmi&#351;tir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Islak sa&#231;a uygulayarak hafif&#231;e masaj yap&#305;n, 1-2 dakika bekletin ve iyice durulay&#305;n. Ambalaj&#305;nda t&#252;m sa&#231; tiplerinin g&#252;nl&#252;k kullan&#305;m&#305;na uygun oldu&#287;u belirtilir.</p><h2>Uyar&#305;lar</h2><p>G&#246;zle temas halinde bol su ile durulay&#305;n. &#304;&#231;eri&#287;indeki maddelerden birine alerjiniz varsa kullanmay&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p><p>Sa&#231; d&#246;k&#252;lmesine kar&#351;&#305; g&#252;nl&#252;k bak&#305;m &#351;ampuan&#305; arayanlar Bioxcin Caffein Arginine &#350;ampuan 500 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -86144,7 +86144,7 @@
 <HepsiburadaSku>8680512660446</HepsiburadaSku>
 <SaticiStokKodu>8680512660446</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-men-hair-set-30-tablet-100-ml-sampuan-hediyeli-57690.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680512660446-0_ly32n.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, erkeklere &#246;zel &#231;ok bile&#351;enli tablet formundaki takviye edici g&#305;da ile seyahat boyu &#351;ampuan&#305; bir arada sunan settir. Kutuda 30 tablet bulunur; hediye olarak 100 ml erkeklere &#246;zel multivitamin &#351;ampuan verilir.</p><h2>Bioxcin Men Hair Set &#214;zellikleri</h2><ul><li>Sette 30 tablet ve 100 ml seyahat boy &#351;ampuan bulunur.</li><li>Ambalaj&#305;nda 21 vitamin, mineral ve bitkisel kompleks ibaresi yer al&#305;r.</li><li>Tablet ba&#351;&#305;na 150 mg hidrolize keratin ve 50 mg L-arjinin i&#231;erir.</li><li>Is&#305;rgan k&#246;k&#252; ve c&#252;ce palmiye ekstresi ile L-sistein, L-karnitin i&#231;erir.</li><li>Tablet ba&#351;&#305;na 2500 mcg biotin ve 10 mg &#231;inko i&#231;erir.</li><li>Yeti&#351;kinler i&#231;in takviye edici g&#305;dad&#305;r.</li><li>Hediye &#351;ampuan erkeklere &#246;zel multivitamin &#351;ampuand&#305;r.</li><li>Seyahat boyu &#351;ampuan &#231;antada kolayca ta&#351;&#305;n&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Yeti&#351;kinler i&#231;in &#246;nerilen kullan&#305;m g&#252;nde 1 tablettir; yemekle birlikte veya yemekten sonra, &#231;i&#287;nenmeden bol suyla al&#305;n&#305;r. &#350;ampuan&#305; ambalaj&#305;ndaki talimata g&#246;re kullan&#305;n ve g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. Hamilelik, emzirme, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Serin ve kuru yerde, &#231;ocuklar&#305;n eri&#351;emeyece&#287;i &#351;ekilde saklay&#305;n. &#350;ampuan&#305;n g&#246;zle temas&#305;nda bol suyla durulay&#305;n.</p><p>Erkeklere &#246;zel tablet ve &#351;ampuan&#305; tek sette arayanlar Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli'&#305; Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
@@ -86170,7 +86170,7 @@
 <HepsiburadaSku>8680645530296</HepsiburadaSku>
 <SaticiStokKodu>8680645530296</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nbt-life-gynopol-60-sase-57694.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680645530296-0_zoy13.jpg</Image1>
 <Description><![CDATA[<section><p><strong>NBT Life Gynopol 60 Sa&#351;e</strong>, inositol, aktif B vitaminleri, D3 vitamini, &#231;inko ve prebiyotik i&#231;eren, toz sa&#351;e formunda bir takviye edici g&#305;dad&#305;r. Suda &#231;&#246;z&#252;lerek i&#231;ilen 60 sa&#351;elik kutuda sunulur ve 11 ya&#351; ve &#252;zeri kullan&#305;c&#305;lar i&#231;in haz&#305;rlanm&#305;&#351;t&#305;r.</p><h2>NBT Life Gynopol &#214;zellikleri</h2><ul><li>Kutuda 60 adet sa&#351;e bulunur.</li><li>Sa&#351;e ba&#351;&#305;na 2000 mg inositol (1935 mg miyo-inositol, 65 mg D-kiro-inositol) i&#231;erir.</li><li>Prebiyotik olarak 500 mg in&#252;lin ve 500 mg FOS i&#231;erir.</li><li>Sa&#351;e ba&#351;&#305;na 7,5 mg &#231;inko ve 500 IU D3 vitamini i&#231;erir.</li><li>Aktif B6 (piridoksal 5'-fosfat), B12 (metilkobalamin) ve folik asit i&#231;erir.</li><li>Takviye edici g&#305;dad&#305;r, ila&#231; de&#287;ildir.</li><li>11 ya&#351; ve &#252;zeri i&#231;in uygundur.</li><li>Toz sa&#351;e formunda, suda &#231;&#246;z&#252;lerek t&#252;ketilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Sa&#351;e i&#231;eri&#287;i suda &#231;&#246;z&#252;lerek i&#231;ilir. A&#231;&#305;lan sa&#351;e bekletilmeden t&#252;ketilmelidir. G&#252;nl&#252;k sa&#351;e say&#305;s&#305;n&#305; ve su miktar&#305;n&#305; ambalajdaki &#246;neriye g&#246;re belirleyin; g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. Hamilelik, emzirme, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. &#304;&#231;eri&#287;indeki maddelerden birine alerjiniz varsa kullanmay&#305;n. Serin ve kuru yerde, &#231;ocuklar&#305;n eri&#351;emeyece&#287;i &#351;ekilde saklay&#305;n.</p><p>&#304;nositol ve vitamin i&#231;eren sa&#351;e takviyesi arayanlar NBT Life Gynopol 60 Sa&#351;e'i Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
@@ -86197,7 +86197,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/sebamed-likit-liquid-face-body-wash-1000-ml-57695.png</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/4103040134509-0_kzbry.png</Image1>
 <Description><![CDATA[<section><p><strong>Sebamed Likit Liquid Face &amp; Body Wash 1000 ml</strong>, y&#252;z ve v&#252;cut temizli&#287;i i&#231;in haz&#305;rlanm&#305;&#351;, sabun ve alkali i&#231;ermeyen s&#305;v&#305; bir temizleyicidir. Hassas ciltler i&#231;in tasarlanan form&#252;l&#252; pH 5,5 de&#287;erindedir; 1000 ml'lik pompal&#305; &#351;i&#351;esi ile g&#252;nl&#252;k kullan&#305;mda pratiklik sa&#287;lar.</p><h2>Sebamed Likit Liquid Face &amp; Body Wash &#214;zellikleri</h2><ul><li>Hacmi 1000 ml'dir ve pompal&#305; &#351;i&#351;e ile sunulur.</li><li>Hassas ciltler i&#231;in tasarlanm&#305;&#351;t&#305;r.</li><li>Sabun ve alkali i&#231;ermez.</li><li>Cilt ile uyumlu pH 5,5 de&#287;erine sahiptir.</li><li>Form&#252;l&#252;nde Pentavitin, vitaminler ve allantoin yer al&#305;r.</li><li>Y&#252;z, v&#252;cut ve makyaj temizli&#287;inde kullan&#305;l&#305;r; suya dayan&#305;kl&#305; rimel d&#305;&#351;&#305;ndaki makyaj&#305; temizler.</li><li>T&#252;m cilt tipleri i&#231;in uygundur.</li><li>Ambalaj&#305;nda y&#252;ksek oranda biyolojik olarak par&#231;alanabilen temizleyici maddeler i&#231;erdi&#287;i belirtilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Islak cilde az miktarda uygulay&#305;n, ard&#305;ndan bol su ile iyice durulay&#305;n. Dilerseniz temizlik sonras&#305;nda cilt tipinize uygun bir y&#252;z ve v&#252;cut nemlendiricisi kullanabilirsiniz.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca haricen kullan&#305;l&#305;r. G&#246;zle temas&#305;ndan ka&#231;&#305;n&#305;n; temas ederse bol suyla durulay&#305;n. Cildinizde tahri&#351; olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n. &#304;&#231;erik listesi i&#231;in &#252;r&#252;n ambalaj&#305;na bak&#305;n.</p><p>Hassas ciltlere uygun, geni&#351; hacimli bir y&#252;z ve v&#252;cut temizleyicisi arayanlar Sebamed Likit Liquid Face &amp; Body Wash 1000 ml'i Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -103048,9 +103048,9 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8683060770247_29708478c3.jpg</Image1>
-<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8683060770247_ed4edbf802.jpg</Image2>
-<Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8683060770247_c2d285c4b7.jpg</Image3>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8683060770247-0_gefsi.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8683060770247-1_jj143.jpg</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/yi-8683060770247-2_zhy9f.jpg</Image3>
 <Description><![CDATA[<section><p><strong>Enterogermina Family 5 Flakon + Kids 10 Flakon Kofre</strong>, 5 flakon Enterogermina Family ile 10 flakon Enterogermina Kids'i tek kutuda bir araya getiren kofre pakettir. Her flakon 5 ml'lik, içmeye hazır sıvı formdadır; içeriğinde su ve Bacillus clausii sporları yer alır. Aynı evde hem küçük çocuğa hem büyüklere yönelik probiyotik takviye edici gıda bulundurmak isteyenler için hazırlanmış bir paket seçeneğidir.</p><h2>Enterogermina Kofre Özellikleri</h2><ul><li>Kutuda 5 adet Enterogermina Family ve 10 adet Enterogermina Kids flakonu bulunur.</li><li>Kids flakonunda 2 milyar, Family flakonunda 4 milyar Bacillus clausii sporu yer alır.</li><li>Her flakon 5 ml'dir; içmeye hazırdır, ayrıca hazırlık gerektirmez.</li><li>Takviye edici gıdadır, ilaç değildir.</li><li>Family flakonu gluten, laktoz ve şeker içermez.</li><li>Buzdolabında saklanması gerekmez; seyahatte taşınabilir.</li><li>Ambalajında Intelli-Spores ibaresi yer alır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanmadan önce flakon çalkalanır, açılır ve içilir. 2-4 yaş grubu çocuklar için günde 1 Enterogermina Kids flakonu önerilir. Enterogermina Family flakonunun yaş grubu ve günlük miktarı için ambalajdaki öneriye uyun.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar normal beslenmenin yerine geçemez. Önerilen günlük miktarı aşmayın. Hamilelik ve emzirme döneminde, bir hastalığınız varsa ya da ilaç kullanıyorsanız kullanmadan önce doktorunuza danışın. Çocukların ulaşamayacağı yerde saklayın.</p><p>Ailenin farklı yaşlardaki bireyleri için tek kutuda hazırlanan Enterogermina Family 5 Flakon + Kids 10 Flakon Kofre ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
