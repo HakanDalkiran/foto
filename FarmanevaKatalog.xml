@@ -288,7 +288,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-03-01</Miad>
 <Price>480.16</Price>
 <Price2>586.35</Price2>
@@ -15908,7 +15908,7 @@
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <subCategory><![CDATA[Şeker Ölçüm Çubukları]]></subCategory>
 <Tax>10</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2027-08-01</Miad>
 <Price>220.91</Price>
 <Price2>294.13</Price2>
@@ -35227,7 +35227,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>1</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -74234,7 +74234,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>349</Stock>
+<Stock>339</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -75989,9 +75989,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>161.00</Price>
-<Price2>214.57</Price2>
-<Price3>214.57</Price3>
+<Price>158.04</Price>
+<Price2>211.18</Price2>
+<Price3>211.18</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79412,11 +79412,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
-<Price>106.44</Price>
-<Price2>148.29</Price2>
-<Price3>148.29</Price3>
+<Price>107.27</Price>
+<Price2>149.24</Price2>
+<Price3>149.24</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79971,7 +79971,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>268</Stock>
+<Stock>267</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
