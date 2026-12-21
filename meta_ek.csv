@@ -1785,7 +1785,6 @@ FRMNV01931,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-D
 FRMNV01932,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-A
 FRMNV01933,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-A
 FRMNV01934,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-B
-FRMNV01936,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV01937,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-C
 FRMNV01938,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-D
 FRMNV01939,Kişisel Bakım > Deodorant & Parfüm > Kolonya,479,Kişisel Bakım,G-B
@@ -3094,6 +3093,7 @@ YI5-8698973762784,Medikal Ürünler > Nazal Aspiratör,5253,Medikal Ürünler,G-
 YI100-8699336432726,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-A
 YI50-8699512849041,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
 YI10-8699546020454,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
+YI20-8699546090396,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
 YI100-8699603853759,Medikal Ürünler > Göz Pedi & Göz Bandı,509,Medikal Ürünler,G-D
 YI100-8699603877922,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürünler,G-D
 YI100-8699721224066,Kişisel Bakım > El & Ayak Bakımı > Ayak Bakımı,515,Kişisel Bakım,G-C
@@ -3102,6 +3102,5 @@ YI50-8718951537057,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,K
 YI50-8694357340890,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-A
 YI10-3583316027505,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 YI10-8683060010220,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
-YI20-8699546090396,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
 YI30-8699080202354,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-B
 YI30-8699721534011,Medikal Ürünler > Göz Pedi & Göz Bandı,509,Medikal Ürünler,G-A

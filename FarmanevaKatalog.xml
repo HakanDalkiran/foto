@@ -61980,7 +61980,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>30</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -72564,7 +72564,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>12</Stock>
 <Miad>2027-12-01</Miad>
 <Price>386.66</Price>
 <Price2>488.04</Price2>
@@ -73818,9 +73818,9 @@
 <Tax>1</Tax>
 <Stock>55</Stock>
 <Miad></Miad>
-<Price>123.83</Price>
-<Price2>164.40</Price2>
-<Price3>164.40</Price3>
+<Price>123.82</Price>
+<Price2>164.39</Price2>
+<Price3>164.39</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -73847,9 +73847,9 @@
 <Tax>1</Tax>
 <Stock>15</Stock>
 <Miad></Miad>
-<Price>128.58</Price>
-<Price2>169.74</Price2>
-<Price3>169.74</Price3>
+<Price>128.57</Price>
+<Price2>169.73</Price2>
+<Price3>169.73</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74428,9 +74428,9 @@
 <Tax>20</Tax>
 <Stock>122</Stock>
 <Miad></Miad>
-<Price>267.78</Price>
-<Price2>336.67</Price2>
-<Price3>336.67</Price3>
+<Price>267.58</Price>
+<Price2>336.44</Price2>
+<Price3>336.44</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74571,7 +74571,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>345</Stock>
+<Stock>344</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -77487,7 +77487,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>145</Stock>
+<Stock>142</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -77514,7 +77514,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>71</Stock>
+<Stock>69</Stock>
 <Miad></Miad>
 <Price>1490.99</Price>
 <Price2>1717.18</Price2>
@@ -79442,11 +79442,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>88</Stock>
+<Stock>80</Stock>
 <Miad></Miad>
-<Price>107.15</Price>
-<Price2>149.10</Price2>
-<Price3>149.10</Price3>
+<Price>107.05</Price>
+<Price2>148.99</Price2>
+<Price3>148.99</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79781,9 +79781,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.57</Price>
-<Price2>209.50</Price2>
-<Price3>209.50</Price3>
+<Price>156.56</Price>
+<Price2>209.49</Price2>
+<Price3>209.49</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80227,9 +80227,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>590.23</Price>
-<Price2>705.37</Price2>
-<Price3>705.37</Price3>
+<Price>590.24</Price>
+<Price2>705.38</Price2>
+<Price3>705.38</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80452,7 +80452,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Şurup]]></subCategory>
 <Tax>1</Tax>
-<Stock>365</Stock>
+<Stock>361</Stock>
 <Miad></Miad>
 <Price>156.62</Price>
 <Price2>201.26</Price2>
@@ -81188,7 +81188,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>312</Stock>
+<Stock>308</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81379,7 +81379,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>133</Stock>
+<Stock>132</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -84793,7 +84793,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2031-09-01</Miad>
 <Price>99.37</Price>
 <Price2>151.95</Price2>
@@ -104012,6 +104012,36 @@
 <Description><![CDATA[<section><p><strong>Redoxon 3'lü Etki 30 Efervesan Tablet</strong>, portakal aromalı, suda eriyen efervesan formda C vitamini, D vitamini ve çinko içeren bir takviye edici gıdadır. Bayer tarafından sunulan ürün, kutuda 2x15 efervesan tablet olacak şekilde toplam 30 tablet içerir ve ilaç değildir.</p><h2>Redoxon 3'lü Etki Özellikleri</h2><ul><li>Bir efervesan tablette 1000 mg C vitamini bulunur.</li><li>Bir efervesan tablette 10 mcg (400 IU) D vitamini bulunur.</li><li>Bir efervesan tablette 10 mg çinko bulunur.</li><li>Portakal aromalıdır.</li><li>Kutuda 2x15 olmak üzere toplam 30 efervesan tablet yer alır.</li><li>Suda eriyen efervesan tablet formundadır.</li><li>11 yaş ve üzeri kullanıcılar için uygundur.</li><li>Tatlandırıcı içerir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 efervesan tableti bir bardak (yaklaşık 200 ml) suda tamamen eriyene kadar bekletip içebilirsiniz. Tablet suya atıldıktan sonra köpürme tamamlanınca tüketilmelidir. Tüp kullanımdan sonra kapağı sıkıca kapatılmalıdır.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük dozu aşmayın. Takviye edici gıdalar dengeli ve çeşitli beslenmenin yerini tutmaz. Hamilelik, emzirme ve düzenli ilaç kullanımı ya da belirli bir sağlık durumu varsa kullanmadan önce hekime danışın. Şeker hastalığı olanlar tatlandırıcı içeriği nedeniyle hekime danışmalıdır. Serin, kuru yerde, nemden ve ışıktan uzak, çocukların ulaşamayacağı yerde saklayın.</p><p>Günlük C vitamini, D vitamini ve çinko takviyesi arayanlar Redoxon 3'lü Etki 30 Efervesan Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[YI20-8699546090396]]></Product_code>
+<Barcode>YI-8699546090396</Barcode>
+<Name><![CDATA[Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet 20 Adet]]></Name>
+<Brand><![CDATA[Supradyn]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Koenzim Q10]]></category>
+<Tax>1</Tax>
+<Stock>5</Stock>
+<Miad>2027-06-01</Miad>
+<Price>8316.00</Price>
+<Price2>9733.90</Price2>
+<Price3>9733.90</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-0_qygn7.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-1_zkg0j.png</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-2_gf92s.png</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-3_iiwxq.png</Image4>
+<Image5>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-4_xrum8.png</Image5>
+<Description><![CDATA[<section><p><strong>Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet</strong>, günlük enerji ihtiyacını karşılamak isteyen yetişkinler için geliştirilmiştir. Koenzim Q10 içeriği ile vücudun genel zindelik seviyesini korumaya yardımcı olur.</p><h2>Supradyn Daily Özellikleri</h2><ul><li>Günlük yaşamın getirdiği yorgunluk hissinin azalmasına yardımcı olan takviye edici gıdadır.</li><li>Film kaplı tablet formu sayesinde kolayca yutulabilir ve hızlıca emilir.</li><li>Modern yaşamın stresine karşı vücut direncini artırmaya yardımcı olan bir üründür.</li><li>Besin takviyesi olarak kullanılarak günlük vitamin ve mineral eksikliklerini tamamlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürünün kullanım dozajı ve zamanlaması hakkında en doğru bilgi için doktorunuza veya eczacınıza danışınız. Genellikle günde bir tablet şeklinde, bol su ile birlikte tüketilmesi önerilmektedir.</p><h2>Uyarılar</h2><p>Serin ve kuru bir ortamda, güneş ışığından uzakta muhafaza edilmelidir. Çocukların erişemeyeceği yerlerde saklanmalı ve takviye edici gıda olduğu unutulmamalıdır. Herhangi bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışınız.</p><p>Enerji ve zindelik arayan yetişkinler bu ürünü Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[YI100-8699603853759]]></Product_code>
 <Barcode>YI-8699603853759</Barcode>
 <Name><![CDATA[Betasan Hipoalerjenik Göz Pedi 5 Adet - 100 Paket]]></Name>
@@ -104231,36 +104261,6 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-0_xjsb3.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8683060010220-1_41acf.webp</Image2>
 <Description><![CDATA[<section><p><strong>Pharmaton Vitality 30 Tablet</strong>, Kore ginsengi (Ginseng G115®), vitaminler ve mineraller içeren tablet formunda bir takviye edici gıdadır.</p><h2>Pharmaton Vitality Özellikleri</h2><ul><li>Standardize Kore ginsengi ekstresi Ginseng G115® içerir.</li><li>C, B1, B2, B3, B5, B6, B12 vitaminleri ile biotin, demir, magnezyum, manganez ve bakır içerir.</li><li>Tablet formundadır; günde 1 tablet kullanılır.</li><li>Gluten içermez.</li><li>Kutuda 30 tablet bulunur.</li><li>B vitaminleri normal enerji oluşum metabolizmasına katkıda bulunur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 tablet, sabahları tercihen kahvaltıda su ile alınması önerilir. 3-4 aylık kullanımın ardından 1-2 hafta ara verilmesi önerilir.</p><h2>Uyarılar</h2><p>Bu ürün bir takviye edici gıdadır; dengeli ve çeşitli beslenmenin yerini tutmaz. Ürünü orijinal ambalajında saklayın. Ambalajı hasarlı ürünü kullanmayın. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik ve emzirme döneminde, bir hastalığınız varsa veya düzenli ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Serin ve kuru yerde, doğrudan güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın. İlaç değildir.</p><p>Pharmaton Vitality 30 Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[YI20-8699546090396]]></Product_code>
-<Barcode>YI-8699546090396</Barcode>
-<Name><![CDATA[Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet 20 Adet]]></Name>
-<Brand><![CDATA[Supradyn]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Koenzim Q10]]></category>
-<Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2027-06-01</Miad>
-<Price>8316.00</Price>
-<Price2>9733.90</Price2>
-<Price3>9733.90</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-0_qygn7.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-1_zkg0j.png</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-2_gf92s.png</Image3>
-<Image4>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-3_iiwxq.png</Image4>
-<Image5>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-4_xrum8.png</Image5>
-<Description><![CDATA[<section><p><strong>Supradyn Daily Koenzim Q10 30 Film Kaplı Tablet</strong>, günlük enerji ihtiyacını karşılamak isteyen yetişkinler için geliştirilmiştir. Koenzim Q10 içeriği ile vücudun genel zindelik seviyesini korumaya yardımcı olur.</p><h2>Supradyn Daily Özellikleri</h2><ul><li>Günlük yaşamın getirdiği yorgunluk hissinin azalmasına yardımcı olan takviye edici gıdadır.</li><li>Film kaplı tablet formu sayesinde kolayca yutulabilir ve hızlıca emilir.</li><li>Modern yaşamın stresine karşı vücut direncini artırmaya yardımcı olan bir üründür.</li><li>Besin takviyesi olarak kullanılarak günlük vitamin ve mineral eksikliklerini tamamlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürünün kullanım dozajı ve zamanlaması hakkında en doğru bilgi için doktorunuza veya eczacınıza danışınız. Genellikle günde bir tablet şeklinde, bol su ile birlikte tüketilmesi önerilmektedir.</p><h2>Uyarılar</h2><p>Serin ve kuru bir ortamda, güneş ışığından uzakta muhafaza edilmelidir. Çocukların erişemeyeceği yerlerde saklanmalı ve takviye edici gıda olduğu unutulmamalıdır. Herhangi bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışınız.</p><p>Enerji ve zindelik arayan yetişkinler bu ürünü Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayınız.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI30-8699080202354]]></Product_code>
