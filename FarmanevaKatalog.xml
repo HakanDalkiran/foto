@@ -5656,17 +5656,17 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad></Miad>
-<Price>322.91</Price>
-<Price2>423.24</Price2>
-<Price3>423.24</Price3>
-<Price4>434.15</Price4>
-<Price5>424.61</Price5>
-<Price6>418.25</Price6>
-<Price7>713.67</Price7>
-<Price8>656.55</Price8>
-<Price9>418.25</Price9>
+<Stock>9</Stock>
+<Miad>2029-03-01</Miad>
+<Price>327.16</Price>
+<Price2>428.29</Price2>
+<Price3>428.29</Price3>
+<Price4>439.76</Price4>
+<Price5>430.20</Price5>
+<Price6>423.65</Price6>
+<Price7>720.31</Price7>
+<Price8>662.95</Price8>
+<Price9>423.65</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQLKME</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00163</SaticiStokKodu>
@@ -7864,7 +7864,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>0</Stock>
 <Miad>2029-01-01</Miad>
 <Price>695.30</Price>
 <Price2>834.58</Price2>
@@ -25775,17 +25775,17 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad>2027-11-01</Miad>
-<Price>92.56</Price>
-<Price2>149.53</Price2>
-<Price3>149.53</Price3>
-<Price4>130.10</Price4>
-<Price5>121.71</Price5>
-<Price6>125.33</Price6>
-<Price7>346.53</Price7>
-<Price8>295.54</Price8>
-<Price9>125.33</Price9>
+<Stock>1</Stock>
+<Miad>2028-01-01</Miad>
+<Price>100.22</Price>
+<Price2>158.64</Price2>
+<Price3>158.64</Price3>
+<Price4>140.21</Price4>
+<Price5>131.79</Price5>
+<Price6>135.07</Price6>
+<Price7>365.71</Price7>
+<Price8>307.08</Price8>
+<Price9>135.07</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>4006000002156</HepsiburadaSku>
 <SaticiStokKodu>4006000002156</SaticiStokKodu>
@@ -34323,7 +34323,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2027-11-01</Miad>
 <Price>350.20</Price>
 <Price2>436.40</Price2>
@@ -59434,7 +59434,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2028-10-01</Miad>
 <Price>297.41</Price>
 <Price2>375.49</Price2>
@@ -60861,7 +60861,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2028-02-01</Miad>
 <Price>181.05</Price>
 <Price2>254.68</Price2>
@@ -65538,7 +65538,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2027-06-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -81379,7 +81379,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>132</Stock>
+<Stock>133</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
