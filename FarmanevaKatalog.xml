@@ -15796,8 +15796,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>96</Stock>
-<Miad>2027-04-01</Miad>
+<Stock>12</Stock>
+<Miad>2029-09-01</Miad>
 <Price>643.37</Price>
 <Price2>774.67</Price2>
 <Price3>774.67</Price3>
@@ -32627,7 +32627,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -32857,7 +32857,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -57671,15 +57671,15 @@
 <Tax>20</Tax>
 <Stock>6</Stock>
 <Miad></Miad>
-<Price>350.61</Price>
-<Price2>456.15</Price2>
-<Price3>456.15</Price3>
-<Price4>470.71</Price4>
-<Price5>461.04</Price5>
-<Price6>453.47</Price6>
-<Price7>756.95</Price7>
-<Price8>698.27</Price8>
-<Price9>453.47</Price9>
+<Price>356.91</Price>
+<Price2>463.64</Price2>
+<Price3>463.64</Price3>
+<Price4>479.03</Price4>
+<Price5>469.32</Price5>
+<Price6>461.48</Price6>
+<Price7>766.79</Price7>
+<Price8>707.76</Price8>
+<Price9>461.48</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9LHY</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01667</SaticiStokKodu>
@@ -60651,7 +60651,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>19</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -72318,7 +72318,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>201</Stock>
+<Stock>191</Stock>
 <Miad>2028-11-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -73329,7 +73329,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
