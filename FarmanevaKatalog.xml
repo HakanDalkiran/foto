@@ -6268,7 +6268,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>40</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>667.25</Price>
 <Price2>816.29</Price2>
@@ -6574,7 +6574,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>81</Stock>
+<Stock>82</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -7313,7 +7313,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>654.41</Price>
 <Price2>817.13</Price2>
@@ -16780,7 +16780,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2029-08-01</Miad>
 <Price>254.06</Price>
 <Price2>341.43</Price2>
@@ -20933,7 +20933,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>140</Stock>
+<Stock>141</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -34564,7 +34564,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2030-07-01</Miad>
 <Price>687.56</Price>
 <Price2>825.65</Price2>
@@ -35084,7 +35084,7 @@
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2028-01-01</Miad>
 <Price>860.96</Price>
 <Price2>1025.73</Price2>
 <Price3>1025.73</Price3>
@@ -53406,15 +53406,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53659,15 +53659,15 @@
 <Tax>20</Tax>
 <Stock>114</Stock>
 <Miad>2028-01-01</Miad>
-<Price>442.00</Price>
-<Price2>564.74</Price2>
-<Price3>564.74</Price3>
-<Price4>591.34</Price4>
-<Price5>581.21</Price5>
-<Price6>569.68</Price6>
-<Price7>899.74</Price7>
-<Price8>835.90</Price8>
-<Price9>569.68</Price9>
+<Price>469.96</Price>
+<Price2>597.97</Price2>
+<Price3>597.97</Price3>
+<Price4>628.25</Price4>
+<Price5>617.98</Price5>
+<Price6>605.24</Price6>
+<Price7>943.43</Price7>
+<Price8>878.01</Price8>
+<Price9>605.24</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -53715,15 +53715,15 @@
 <Tax>20</Tax>
 <Stock>100</Stock>
 <Miad>2028-08-01</Miad>
-<Price>433.50</Price>
-<Price2>554.64</Price2>
-<Price3>554.64</Price3>
-<Price4>580.12</Price4>
-<Price5>570.03</Price5>
-<Price6>558.88</Price6>
-<Price7>886.46</Price7>
-<Price8>823.10</Price8>
-<Price9>558.88</Price9>
+<Price>531.00</Price>
+<Price2>670.49</Price2>
+<Price3>670.49</Price3>
+<Price4>708.82</Price4>
+<Price5>698.24</Price5>
+<Price6>682.86</Price6>
+<Price7>1038.81</Price7>
+<Price8>969.94</Price8>
+<Price9>682.86</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EBAG</HepsiburadaSku>
 <SaticiStokKodu>850069595845</SaticiStokKodu>
@@ -53745,15 +53745,15 @@
 <Tax>20</Tax>
 <Stock>28</Stock>
 <Miad>2028-04-01</Miad>
-<Price>382.50</Price>
-<Price2>494.04</Price2>
-<Price3>494.04</Price3>
-<Price4>512.80</Price4>
-<Price5>502.97</Price5>
-<Price6>494.02</Price6>
-<Price7>806.78</Price7>
-<Price8>746.30</Price8>
-<Price9>494.02</Price9>
+<Price>424.79</Price>
+<Price2>544.29</Price2>
+<Price3>544.29</Price3>
+<Price4>568.62</Price4>
+<Price5>558.58</Price5>
+<Price6>547.80</Price6>
+<Price7>872.85</Price7>
+<Price8>809.98</Price8>
+<Price9>547.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCBMT0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01534</SaticiStokKodu>
@@ -57466,7 +57466,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>20</Stock>
+<Stock>19</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -60651,7 +60651,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -65612,7 +65612,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>47</Stock>
+<Stock>45</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -65912,7 +65912,7 @@
 <HepsiburadaSku>HBCV0000JNC12C</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01906</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8699080225186-0_vy81p.webp</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699080225186-0_3swi3.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Ds Plus Gaz Kompres Steril 7,5x7,5 cm 50'li</strong>, yara bakımı ve hijyenik temizlik uygulamalarında kullanılan steril kompres ürünüdür. 7,5x7,5 cm ebadı ve 50 adetlik paketi ile evde ve bakım sırasında temiz bir yüzey arayanlar için uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Steril, nonwoven (dokusuz yüzey) kumaş yapısındadır.</li><li>7,5x7,5 cm standart ölçüdedir; yara çevresi temizliği ve yara üzeri kapama gibi uygulamalarda kullanılabilir.</li><li>Pakette 50 adet kompres bulunur.</li><li>Yumuşak dokusu cilt ile temasta konfor sağlamayı hedefler.</li><li>Tek kullanımlıktır.</li><li>Ev bakımı ve sağlık kuruluşlarında kullanıma uygundur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanımdan önce eller yıkanır. Steril ambalaj dikkatle açılır ve kompres temiz elle çıkarılır. Yara bölgesinin temizliğinde ya da yara üzerinin kapatılmasında kullanılır; gerekirse bandajla sabitlenir. Yara durumuna ve hekim ya da sağlık personelinin önerisine göre değiştirilir. Kullanım sonrası atık düzenlemelerine uygun şekilde atılır.</p><h2>Uyarılar</h2><p>Tek kullanımlıktır, yeniden sterilize edilip kullanılmaz. Ambalajı açılmış, yırtılmış veya hasar görmüş ürünü kullanmayın. Çocukların erişemeyeceği, serin ve kuru bir yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Pakette kaç adet kompres var?</strong><br>Ürün 50'li pakettir ve her kompres 7,5x7,5 cm ölçüsündedir.</p><p><strong>Kompres steril mi?</strong><br>Evet, ürün steril olarak sunulur. Ambalajı açılmış veya zarar görmüş ürün kullanılmamalıdır.</p><p><strong>Aynı kompres tekrar kullanılabilir mi?</strong><br>Hayır, tek kullanımlıktır; her uygulamada yeni kompres kullanılır.</p><p>Ds Plus Gaz Kompres Steril 7,5x7,5 cm 50’li ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
@@ -68908,7 +68908,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>6</Stock>
 <Miad>2029-03-01</Miad>
 <Price>157.16</Price>
 <Price2>226.29</Price2>
@@ -69388,7 +69388,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>177</Stock>
+<Stock>179</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -74333,7 +74333,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>107</Stock>
+<Stock>97</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74360,7 +74360,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>135</Stock>
+<Stock>129</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74386,7 +74386,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>179</Stock>
+<Stock>177</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -74442,9 +74442,9 @@
 <Tax>20</Tax>
 <Stock>119</Stock>
 <Miad></Miad>
-<Price>263.38</Price>
-<Price2>331.63</Price2>
-<Price3>331.63</Price3>
+<Price>263.34</Price>
+<Price2>331.59</Price2>
+<Price3>331.59</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74585,7 +74585,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>335</Stock>
+<Stock>331</Stock>
 <Miad></Miad>
 <Price>215.68</Price>
 <Price2>277.09</Price2>
@@ -74695,7 +74695,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>313.10</Price>
 <Price2>388.49</Price2>
@@ -76251,7 +76251,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>20</Tax>
-<Stock>495</Stock>
+<Stock>494</Stock>
 <Miad></Miad>
 <Price>516.88</Price>
 <Price2>621.50</Price2>
@@ -77080,7 +77080,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>307</Stock>
+<Stock>306</Stock>
 <Miad></Miad>
 <Price>261.62</Price>
 <Price2>319.28</Price2>
@@ -77528,7 +77528,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>65</Stock>
+<Stock>63</Stock>
 <Miad></Miad>
 <Price>1490.99</Price>
 <Price2>1717.18</Price2>
@@ -78112,7 +78112,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>78</Stock>
+<Stock>69</Stock>
 <Miad></Miad>
 <Price>283.95</Price>
 <Price2>355.16</Price2>
@@ -79456,11 +79456,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
-<Price>106.80</Price>
-<Price2>148.70</Price2>
-<Price3>148.70</Price3>
+<Price>106.72</Price>
+<Price2>148.61</Price2>
+<Price3>148.61</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79678,7 +79678,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>181</Stock>
+<Stock>166</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>416.26</Price2>
@@ -80495,7 +80495,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>117</Stock>
+<Stock>116</Stock>
 <Miad></Miad>
 <Price>400.58</Price>
 <Price2>475.47</Price2>
@@ -81202,7 +81202,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>276</Stock>
+<Stock>273</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81823,7 +81823,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>351</Stock>
+<Stock>349</Stock>
 <Miad></Miad>
 <Price>395.12</Price>
 <Price2>469.34</Price2>
@@ -86198,7 +86198,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>31</Stock>
+<Stock>28</Stock>
 <Miad></Miad>
 <Price>893.60</Price>
 <Price2>1052.26</Price2>
@@ -86240,7 +86240,7 @@
 <HepsiburadaSku>3282770145175</HepsiburadaSku>
 <SaticiStokKodu>3282770145175</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/ducray-keracnyl-akneye-egilimli-ciltler-icin-leke-karsiti-gunes-koruyucu-uv-spf50-50-ml-57706.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/3282770145175-0_nsxw0.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Ducray Keracnyl Akneye E&#287;ilimli Ciltler &#304;&#231;in Leke Kar&#351;&#305;t&#305; G&#252;ne&#351; Koruyucu UV SPF50+ 50 ml</strong>, ya&#287;l&#305; ve akneye e&#287;ilimli ciltlerin g&#252;ne&#351;ten korunmas&#305; i&#231;in geli&#351;tirilmi&#351; ak&#305;&#351;kan yap&#305;da bir y&#252;z g&#252;ne&#351; koruyucusudur. Y&#252;ksek UV korumas&#305; ile cilt bak&#305;m&#305;n&#305; tek &#252;r&#252;nde bir araya getirir ve g&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Ducray Keracnyl UV SPF50+ &#214;zellikleri</h2><ul><li>50 ml t&#252;pte, ak&#305;&#351;kan (fluid) dokuda y&#252;z g&#252;ne&#351; koruyucusudur.</li><li>SPF50+ koruma fakt&#246;r&#252; ile cildi UVA ve UVB &#305;&#351;&#305;nlar&#305;na kar&#351;&#305; korumaya yard&#305;mc&#305; olur.</li><li>Ya&#287;l&#305; ve akneye e&#287;ilimli ciltler i&#231;in geli&#351;tirilmi&#351;tir.</li><li>Form&#252;l&#252;nde Myrtacine ve niasinamid bulunur.</li><li>G&#252;ne&#351;e ba&#287;l&#305; cilt kusurlar&#305;n&#305;n g&#246;r&#252;n&#252;m&#252;n&#252; azaltmaya yard&#305;mc&#305; olur.</li><li>Suya ve tere dayan&#305;kl&#305;d&#305;r.</li><li>Komedojenik de&#287;ildir; kuru dokunu&#351; hissi ve g&#246;r&#252;nmez biti&#351; sunar.</li><li>12 ya&#351; ve &#252;zeri gen&#231;ler ile yeti&#351;kinlerin kullan&#305;m&#305;na uygundur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>G&#252;ne&#351;e &#231;&#305;kmadan &#246;nce y&#252;ze yeterli miktarda, yakla&#351;&#305;k bir parmak boyu kadar uygulay&#305;n ve e&#351;it &#351;ekilde yay&#305;n. Koruman&#305;n s&#252;rmesi i&#231;in s&#305;k s&#305;k, &#246;zellikle y&#252;zd&#252;kten, terledikten veya havluyla kuruland&#305;ktan sonra yeniden s&#252;r&#252;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca haricen kullan&#305;l&#305;r. G&#252;ne&#351; koruyucu kullan&#305;lsa bile g&#252;ne&#351; alt&#305;nda uzun s&#252;re kalmay&#305;n; a&#351;&#305;r&#305; g&#252;ne&#351; zararl&#305;d&#305;r. &#214;nerilenden az miktarda uygulamak korumay&#305; belirgin &#351;ekilde azalt&#305;r. G&#246;zle temas&#305;ndan ka&#231;&#305;n&#305;n, temas ederse bol suyla durulay&#305;n. Tahri&#351; olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p><p>Ya&#287;l&#305; ve akneye e&#287;ilimli cildi i&#231;in y&#252;ksek korumal&#305; bir g&#252;ne&#351; &#252;r&#252;n&#252; arayanlar Ducray Keracnyl UV SPF50+ 50 ml'yi Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -86267,12 +86267,11 @@
 <HepsiburadaSku>HBCV0000VEQ96T</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02369</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-besleyici-yaglar-sac-bakim-sampuani-300-ml-57707.webp</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-besleyici-yaglar-sac-bakim-sampuani-300-ml-57708.webp</Image2>
-<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-besleyici-yaglar-sac-bakim-sampuani-300-ml-57709.webp</Image3>
-<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-besleyici-yaglar-sac-bakim-sampuani-300-ml-57710.webp</Image4>
-<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-besleyici-yaglar-sac-bakim-sampuani-300-ml-57713.webp</Image5>
-<Description><![CDATA[<section><p><strong>Bioxcin Besleyici Ya&#287;lar Sa&#231; Bak&#305;m &#350;ampuan&#305; 300 ml</strong>, 9 &#231;i&#231;ek ya&#287;&#305;, vitamin B5 ve BioComplex B11 i&#231;eren, s&#252;lfats&#305;z bir sa&#231; bak&#305;m &#351;ampuan&#305;d&#305;r. Kuru ve y&#305;pranm&#305;&#351; sa&#231;lar&#305;n bak&#305;m&#305; i&#231;in haz&#305;rlanm&#305;&#351;t&#305;r. Sa&#231;&#305; nemlendirip beslemeye ve ipeksi bir yumu&#351;akl&#305;k kazand&#305;rmaya yard&#305;mc&#305; olur.</p><h2>Bioxcin Besleyici Ya&#287;lar &#350;ampuan &#214;zellikleri</h2><ul><li>300 ml &#351;i&#351;ede sunulur.</li><li>Y&#305;pranm&#305;&#351; sa&#231; tellerinin beslenmesine ve onar&#305;lmas&#305;na yard&#305;mc&#305; olur.</li><li>Sa&#231;&#305;n parlak ve ipeksi g&#246;r&#252;nmesine yard&#305;mc&#305; olur.</li><li>9 &#231;i&#231;ek ya&#287;&#305;: yasemin, lavanta, &#305;t&#305;r, lotus, manolya, han&#305;meli, portakal &#231;i&#231;e&#287;i, monoi ve g&#252;l.</li><li>Pantenol (provitamin B5) i&#231;erir.</li><li>BioComplex B11: alman papatyas&#305;, &#305;s&#305;rgan otu, civanper&#231;emi, atkuyru&#287;u ve ke&#231;iboynuzu bitki ekstreleri.</li><li>S&#252;lfat ve paraben i&#231;ermez.</li><li>Dermatolojik olarak test edilmi&#351;tir.</li><li>Hassas sa&#231; derisinde kullan&#305;ma uygundur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>&#350;ampuan&#305; &#305;slak sa&#231;a hafif&#231;e masaj yaparak uygulay&#305;n, sa&#231;ta 1&#8211;2 dakika beklettikten sonra iyice durulay&#305;n. G&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Uyar&#305;lar</h2><p>G&#246;zlerle temas halinde bol su ile durulay&#305;n.</p><p>Kuru ve y&#305;pranm&#305;&#351; sa&#231;lar i&#231;in bak&#305;m &#351;ampuan&#305; arayanlar Bioxcin Besleyici Ya&#287;lar Sa&#231; Bak&#305;m &#350;ampuan&#305; 300 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680512633778-0_5csh0.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8680512633778-1_4j4kg.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8680512633778-2_unrko.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/8680512633778-3_fkdxd.webp</Image4>
+<Description><![CDATA[<section><p><strong>Bioxcin Besleyici Yağlar Saç Bakım Şampuanı 300 ml</strong>, 9 çiçek yağı, vitamin B5 ve BioComplex B11 içeren, sülfatsız bir saç bakım şampuanıdır. Kuru ve yıpranmış saçların bakımı için hazırlanmıştır. Saçı nemlendirip beslemeye ve ipeksi bir yumuşaklık kazandırmaya yardımcı olur.</p><h2>Bioxcin Besleyici Yağlar Şampuan Özellikleri</h2><ul><li>300 ml şişede sunulur.</li><li>Yıpranmış saç tellerinin beslenmesine ve onarılmasına yardımcı olur.</li><li>Saçın parlak ve ipeksi görünmesine yardımcı olur.</li><li>9 çiçek yağı: yasemin, lavanta, ıtır, lotus, manolya, hanımeli, portakal çiçeği, monoi ve gül.</li><li>Pantenol (provitamin B5) içerir.</li><li>BioComplex B11: alman papatyası, ısırgan otu, civanperçemi, atkuyruğu ve keçiboynuzu bitki ekstreleri.</li><li>Sülfat ve paraben içermez.</li><li>Dermatolojik olarak test edilmiştir.</li><li>Hassas saç derisinde kullanıma uygundur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Şampuanı ıslak saça hafifçe masaj yaparak uygulayın, saçta 1–2 dakika beklettikten sonra iyice durulayın. Günlük kullanıma uygundur.</p><h2>Uyarılar</h2><p>Gözlerle temas halinde bol su ile durulayın.</p><p>Kuru ve yıpranmış saçlar için bakım şampuanı arayanlar Bioxcin Besleyici Yağlar Saç Bakım Şampuanı 300 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02370]]></Product_code>
@@ -86298,8 +86297,7 @@
 <HepsiburadaSku>8699680510132</HepsiburadaSku>
 <SaticiStokKodu>8699680510132</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/wellcare-vitamin-d3-1000-iu-sprey-30-ml-57711.jpg</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/wellcare-vitamin-d3-1000-iu-sprey-30-ml-57717.jpg</Image2>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699680510132-0_yfzer.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Wellcare Vitamin D3 1000 IU Sprey 30 ml</strong>, D3 vitamini i&#231;eren, sprey formunda bir takviye edici g&#305;dad&#305;r. Bir &#351;i&#351;ede 30 ml &#252;r&#252;n, yani 200 f&#305;s bulunur.</p><h2>Wellcare D3 1000 IU &#214;zellikleri</h2><ul><li>1 f&#305;s 1000 IU (25 &#181;g) D3 vitamini i&#231;erir.</li><li>Bu miktar beslenme referans de&#287;erinin %500'&#252;d&#252;r.</li><li>&#304;&#231;indekiler: zeytinya&#287;&#305; ve D3 vitamini (kolekalsiferol).</li><li>Koruyucu ve katk&#305; maddesi i&#231;ermez.</li><li>Renklendirici i&#231;ermez.</li><li>Gluten ve laktoz i&#231;ermez.</li><li>&#350;eker ve tatland&#305;r&#305;c&#305; i&#231;ermez.</li><li>A&#287;za p&#252;sk&#252;rt&#252;lerek kullan&#305;lan sprey formundad&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>11 ya&#351; ve &#252;zerindeki yeti&#351;kinlerde g&#252;nde bir defa 1 f&#305;s a&#287;za p&#252;sk&#252;rt&#252;lerek uygulan&#305;r. Belirtilen g&#252;nl&#252;k miktar 1 f&#305;st&#305;r; daha fazlas&#305; kullan&#305;lmamal&#305;d&#305;r.</p><h2>Uyar&#305;lar</h2><p>Tavsiye edilen g&#252;nl&#252;k al&#305;m dozunu a&#351;may&#305;n. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. &#304;la&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Hamilelik ve emzirme d&#246;neminde ya da hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde, 25&#176;C'nin alt&#305;nda, a&#287;z&#305; s&#305;k&#305;ca kapal&#305; olarak &#305;&#351;&#305;ktan uzakta saklay&#305;n. A&#231;&#305;lm&#305;&#351; ya da kesilmi&#351; ambalajlar&#305; sat&#305;n almay&#305;n.</p><p>Sprey formunda 1000 IU D3 vitamini arayanlar Wellcare Vitamin D3 1000 IU Sprey 30 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -86326,8 +86324,7 @@
 <HepsiburadaSku>8699680510118</HepsiburadaSku>
 <SaticiStokKodu>8699680510118</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/wellcare-vitamin-d3-400-iu-sprey-30-ml-57712.jpg</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/wellcare-vitamin-d3-400-iu-sprey-30-ml-57718.jpg</Image2>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699680510118-0_is2a7.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Wellcare Vitamin D3 400 IU Sprey 30 ml</strong>, D3 vitamini i&#231;eren, sprey formunda bir takviye edici g&#305;dad&#305;r. Bir &#351;i&#351;ede 30 ml &#252;r&#252;n, yani 200 f&#305;s bulunur.</p><h2>Wellcare D3 400 IU &#214;zellikleri</h2><ul><li>1 f&#305;s veya 4 damla 400 IU (10 &#181;g) D3 vitamini i&#231;erir; bu miktar beslenme referans de&#287;erinin %200'&#252;d&#252;r.</li><li>2 f&#305;s veya 8 damla 800 IU (20 &#181;g) D3 vitaminine kar&#351;&#305;l&#305;k gelir.</li><li>&#304;&#231;indekiler: zeytinya&#287;&#305; ve D3 vitamini (kolekalsiferol).</li><li>Koruyucu ve katk&#305; maddesi i&#231;ermez.</li><li>Renklendirici i&#231;ermez.</li><li>Gluten ve laktoz i&#231;ermez.</li><li>&#350;eker ve tatland&#305;r&#305;c&#305; i&#231;ermez.</li><li>Sprey olarak a&#287;za p&#252;sk&#252;rt&#252;l&#252;r; damlal&#305;k kapa&#287;&#305; tak&#305;larak damla &#351;eklinde de kullan&#305;labilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>2&#8211;10 ya&#351; grubundaki &#231;ocuklarda g&#252;nde bir defa 1 f&#305;s (veya 4 damla), 11 ya&#351; ve &#252;zerinde g&#252;nde bir defa 2 f&#305;s (veya 8 damla) a&#287;za p&#252;sk&#252;rt&#252;lerek uygulan&#305;r. Damla olarak kullanmak i&#231;in sprey ba&#351;l&#305;&#287;&#305;n&#305; &#231;&#305;kar&#305;p damlal&#305;k kapa&#287;&#305;n&#305; &#351;i&#351;eye tak&#305;n. Kapa&#287;&#305;n iyice oturdu&#287;undan emin olduktan sonra kapanma y&#246;n&#252;nde son d&#246;n&#252;&#351;&#252;ne kadar &#231;evirin, ard&#305;ndan kapa&#287;&#305; a&#231;&#305;n; damlal&#305;k &#351;i&#351;enin i&#231;inde kal&#305;r. &#350;i&#351;eyi &#231;evirdikten birka&#231; saniye sonra damlama ba&#351;lar.</p><h2>Uyar&#305;lar</h2><p>Tavsiye edilen g&#252;nl&#252;k al&#305;m dozunu a&#351;may&#305;n. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. &#304;la&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Hamilelik ve emzirme d&#246;neminde ya da hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde, 25&#176;C'nin alt&#305;nda, a&#287;z&#305; s&#305;k&#305;ca kapal&#305; olarak &#305;&#351;&#305;ktan uzakta saklay&#305;n. A&#231;&#305;lm&#305;&#351; ya da kesilmi&#351; ambalajlar&#305; sat&#305;n almay&#305;n.</p><p>Sprey formunda D3 vitamini arayanlar Wellcare Vitamin D3 400 IU Sprey 30 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -86353,7 +86350,7 @@
 <HepsiburadaSku>HBCV0000VEPZVM</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02372</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-women-hair-set-30-tablet-100-ml-sampuan-hediyeli-57719.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680512660453-0_fwjbt.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, 30 tabletlik Bioxcin Women's Hair takviye edici g&#305;da ile 100 ml Bioxcin Kad&#305;nlara &#214;zel Multivitamin &#350;ampuan&#305; bir araya getiren settir. Tablet, kad&#305;nlar&#305;n kullan&#305;m&#305;na &#246;zel olarak geli&#351;tirilmi&#351;tir.</p><h2>Bioxcin Women Hair Set &#214;zellikleri</h2><ul><li>Her tablette 150 mg hidrolize keratin ve 10 mg hidrolize kolajen bulunur.</li><li>Her tablette 10 mg &#231;inko ve 7 mg demir bulunur.</li><li>Her tablette 40 mg C vitamini ve 20 mcg D3 vitamini vard&#305;r.</li><li>Is&#305;rgan k&#246;k, &#252;z&#252;m meyve ve dulavrat otu k&#246;k ekstresi i&#231;erir.</li><li>Tablet zaman sal&#305;n&#305;m teknolojisine sahiptir.</li><li>Tablet &#351;eker, tuz, maya, gl&#252;ten, soya ve s&#252;t &#252;r&#252;nleri i&#231;ermez.</li><li>100 ml &#351;ampuan t&#252;m sa&#231; tipleri i&#231;in uygundur ve BioComplex B11 i&#231;erir.</li><li>&#350;ampuan sa&#231;lar&#305;n dolgun ve parlak g&#246;r&#252;nmesine, nem kazanmas&#305;na yard&#305;mc&#305; olur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Tabletten yeti&#351;kinler g&#252;nde 1 adet kullan&#305;r. &#350;ampuan&#305; &#305;slak sa&#231;lara masaj yaparak uygulay&#305;n, sa&#231; diplerine yo&#287;unla&#351;arak 1&#8211;2 dakika beklettikten sonra bol suyla durulay&#305;n. &#350;ampuan g&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Uyar&#305;lar</h2><p>Tablet ila&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez; tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n. 25&#176;C'nin alt&#305;nda, serin ve kuru yerde saklay&#305;n. &#350;ampuan g&#246;zlerle temas ederse bol su ile durulay&#305;n.</p><p>Sa&#231; bak&#305;m&#305;nda tablet ve &#351;ampuan&#305; birlikte isteyenler Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli setini Farmaneva'da bulabilir.</p></section><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
@@ -86380,8 +86377,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/parodontax-tam-koruma-ferahlik-dis-macunu-50-ml-57726.jpg</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/parodontax-tam-koruma-ferahlik-dis-macunu-50-ml-57727.jpg</Image2>
+<Image1>https://www.farmaneva.com/uploads/urunler/8681291004711-0_92n3c.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8681291004711-1_a5u2a.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Parodontax Tam Koruma Ferahl&#305;k Di&#351; Macunu 50 ml</strong>, sodyum bikarbonat i&#231;eren, flor&#252;rl&#252; g&#252;nl&#252;k bir di&#351; macunudur. Ferahl&#305;k &#231;e&#351;idi olarak 50 ml'lik t&#252;p ve karton kutu i&#231;inde sunulur.</p><h2>Parodontax Tam Koruma Ferahl&#305;k &#214;zellikleri</h2><ul><li>Ambalaj&#305;nda &quot;8 fayda i&#231;in &#246;zel olarak geli&#351;tirilmi&#351; form&#252;l&quot; ve &quot;daha bak&#305;ml&#305; di&#351; eti ve g&#252;&#231;l&#252; di&#351;ler i&#231;in&quot; ifadeleri yer al&#305;r.</li><li>Ambalajda s&#305;ralanan 8 fayda: ferah nefes, g&#252;&#231;l&#252; di&#351; minesi, derin temizlik, beyazlat&#305;c&#305;, do&#287;al di&#351; eti rengi, do&#287;al di&#351; eti formu, plak uzakla&#351;t&#305;rma ve g&#252;&#231;l&#252; di&#351; eti.</li><li>&#304;&#231;indekiler: Sodium Bicarbonate, Aqua, Glycerin, Hydrated Silica, Sodium Lauryl Sulfate, Aroma, Xanthan Gum, Cocamidopropyl Betaine, Sodium Saccharin, Sodium Fluoride, Steviol Glycosides, Limonene, CI 77491.</li><li>Flor&#252;r kayna&#287;&#305; olarak sodyum flor&#252;r i&#231;erir (%0,31 w/w).</li><li>A&#287;&#305;z bak&#305;m&#305;nda g&#252;nl&#252;k kullan&#305;ma uygun flor&#252;rl&#252; bir macundur.</li><li>Tam Koruma serisinin Ferahl&#305;k &#231;e&#351;ididir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Di&#351;ler g&#252;nde 2 kez f&#305;r&#231;alan&#305;r; g&#252;nde 3 kereden fazla kullan&#305;lmamal&#305;d&#305;r. F&#305;r&#231;alama s&#305;ras&#305;nda macunu yutmamaya &#231;al&#305;&#351;&#305;n ve f&#305;r&#231;alaman&#305;n ard&#305;ndan t&#252;k&#252;r&#252;n. Bir di&#351; hekimi veya hekim &#246;nermedik&#231;e 12 ya&#351;&#305;n alt&#305;ndaki &#231;ocuklarda kullan&#305;lmamal&#305;d&#305;r.</p><h2>Uyar&#305;lar</h2><p>Tahri&#351; olu&#351;ursa kullanmay&#305; b&#305;rak&#305;n. A&#287;&#305;zda ya da y&#252;zde &#351;i&#351;lik olu&#351;ursa hemen kullanmay&#305; b&#305;rak&#305;n ve di&#351; doktorunuzla g&#246;r&#252;&#351;&#252;n. &#350;ikayetler devam ederse di&#351; hekimine dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerlerde saklay&#305;n.</p><p>Flor&#252;rl&#252; g&#252;nl&#252;k di&#351; macunu arayanlar Parodontax Tam Koruma Ferahl&#305;k Di&#351; Macunu 50 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -89675,7 +89672,7 @@
 <category><![CDATA[Hasta Bezi]]></category>
 <subCategory><![CDATA[Hasta Altı Bezi]]></subCategory>
 <Tax>10</Tax>
-<Stock>25</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>6120.00</Price>
 <Price2>7449.57</Price2>
@@ -90658,7 +90655,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>0</Stock>
 <Miad>2028-01-01</Miad>
 <Price>3690.00</Price>
 <Price2>7012.25</Price2>
@@ -95710,7 +95707,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690506492083-0_7vub0.webp</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690506492083-0_u03fn.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8690506492083-1_v5xiz.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/yi-8690506492083-2_o2jnb.webp</Image3>
 <Description><![CDATA[<section><p><strong>Arko Nem Değerli Yağlar Serisi Zeytinyağı Özlü Krem Kavanoz 250 ml</strong>, zeytinyağı ve E vitamini içeriğiyle kuru ve hassas cildi yoğun şekilde besleyen, hafif dokulu bir vücut nemlendirici kremidir. Cildine doğal bir parlaklık ve derin nem kazandırmak isteyenler için tasarlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Zeytinyağı özü içeriğiyle cildi yoğun şekilde besler.</li><li>Hafif ve hızlı emilen kremsi doku sunar.</li><li>Cilde yumuşak, pürüzsüz ve sağlıklı bir görünüm kazandırır.</li><li>250 ml'lik geniş kavanoz ambalajında sunulur.</li><li>Günlük vücut bakım rutinine kolayca eklenir.</li><li>Yağlı ve yapışkan iz bırakmayan formüle sahiptir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Temiz cilde yeterli miktarda krem alınır ve masaj hareketleriyle emilene kadar uygulanır. Vücuda, özellikle kuru bölgelere günde bir veya iki kez sürülebilir. Duş sonrası nemli ciltte uygulandığında etkisi artar.</p><h2>Uyarılar</h2><p>Yalnızca harici kullanım içindir, göz ile temasından kaçınılmalıdır. Ciltte kızarıklık, kaşıntı veya tahriş görülmesi durumunda kullanıma ara verilmeli ve gerekirse hekime danışılmalıdır. Açık yara veya tahriş olmuş ciltte kullanılmamalıdır. Kavanoz kapağı her kullanım sonrası sıkıca kapatılmalı, çocukların erişemeyeceği serin ve kuru bir yerde saklanmalıdır. </p><p>Arko Nem Değerli Yağlar Serisi Zeytinyağı Özlü Krem Kavanoz 250 ml 50 Adet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
@@ -96024,7 +96021,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690530048096-0_b1wm0.webp</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690530048096-0_tjn2l.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Defans Sinek Kovucu Vücut Losyonu 50 ml</strong>, açık havada vakit geçirenler için geliştirilmiş, cilt üzerinde uygulanan bir sinek kovucu losyondur. Sivrisinek ve böceklerin cilde yaklaşmasını azaltmaya yardımcı olur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>50 ml pratik ambalaj boyutu ile çanta ve valizde kolayca taşınabilir.</li><li>Vücut losyonu formunda olup ciltte yağlı his bırakmadan hızla emilir.</li><li>Sivrisinek ve çeşitli uçucu böceklere karşı kovucu etki sağlamaya yardımcı olur.</li><li>Açık hava aktiviteleri, piknik, kamp ve bahçe işleri sırasında konfor sunar.</li><li>Ciltle uyumlu, losyon dokusu sayesinde geniş yüzeylere kolayca yayılır.</li><li>Kullanıma hazır formülü ile ek bir hazırlık gerektirmeden uygulanır.</li><li>Açıkta kalan cilt bölgelerine uygulanır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Temiz ve kuru ciltte, özellikle kol, bacak, ense ve bilek gibi açıkta kalan bölgelere ince bir tabaka halinde sürülür. İhtiyaç duyuldukça ve uzun süreli dış mekan aktivitelerinde birkaç saatte bir uygulama tekrarlanabilir. Göz çevresi, dudak ve mukoza bölgelerine temas ettirilmemelidir.</p><h2>Uyarılar</h2><p>Çocuklarda kullanım için ambalaj üzerindeki yaş bilgisine uyulmalıdır. Çocukların erişemeyeceği serin ve kuru yerde, direkt güneş ışığından uzakta saklanmalıdır. Göz ile temasından kaçınılmalı, temas halinde bol su ile yıkanmalıdır. Yutulmamalı; yutulması durumunda en yakın sağlık kuruluşuna başvurulmalıdır. Hassas ciltlerde kullanmadan önce küçük bir bölgede test edilmesi önerilir. Açık yara, kesik veya tahriş olmuş cilt üzerine uygulanmamalıdır.</p><p>Defans Protect Sinek Kovucu Vücut Losyonu 50 ml 50 Adet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
@@ -96318,7 +96315,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690605061036-0_qtb01.webp</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690605061036-0_zyon8.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Dalin Bebek Şampuanı 500 ml</strong>, bebeklerin saç ve saç derisi bakımı için geliştirilmiş bir bebek şampuanıdır. Bebeğin hassas saç derisini nazikçe temizlerken saçların yumuşak ve kolay taranabilir kalmasına yardımcı olur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>500 ml'lik kullanışlı aile boyu ambalajda sunulur.</li><li>Civciv desenli ambalajı ile bebek banyolarına neşeli bir görünüm katar.</li><li>Bebeklerin saç derisi için uygun, nazik temizleme özelliği sunar.</li><li>Banyo sırasında saçlara uygulanan köpüğü kolayca durulanır.</li><li>Günlük kullanıma uygun bir bebek şampuanı formülasyonuna sahiptir.</li><li>Bebeğin saç bakım rutini için pratik bir seçenek oluşturur.</li><li>Geniş hacimli şişesi sayesinde uzun süreli kullanım sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Bebeğin ıslak saçlarına yeterli miktarda Dalin Bebek Şampuanı uygulayın, nazikçe köpürtün ve bol su ile iyice durulayın. Göz ile temasından kaçının; temas halinde bol su ile yıkayın. Günlük banyo rutininin bir parçası olarak kullanılabilir.</p><h2>Uyarılar</h2><p>Ürünü kuru ve serin yerde, doğrudan güneş ışığından uzakta saklayın. Şişeyi sıkıca kapatın ve çocukların ulaşamayacağı yerde muhafaza edin. Yalnızca harici kullanım içindir; beklenmeyen bir hassasiyet durumunda kullanımı bırakıp doktora danışmanız önerilir.</p><p>Dalin Bebek Şampuanı 500 ml 30 Adet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
@@ -97000,7 +96997,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690927520358-0_hirck.webp</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690927520358-0_0m8on.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8690927520358-1_dqnna.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/yi-8690927520358-2_r6v9h.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/yi-8690927520358-3_njpk8.webp</Image4>
@@ -97999,7 +97996,7 @@
 <category><![CDATA[Hasta Bezi]]></category>
 <subCategory><![CDATA[Hasta Altı Bezi]]></subCategory>
 <Tax>10</Tax>
-<Stock>50</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>4320.00</Price>
 <Price2>6253.29</Price2>
@@ -98970,7 +98967,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>25</Stock>
+<Stock>0</Stock>
 <Miad>2027-12-01</Miad>
 <Price>5219.64</Price>
 <Price2>6259.35</Price2>
@@ -99022,7 +99019,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>25</Stock>
+<Stock>0</Stock>
 <Miad>2027-03-01</Miad>
 <Price>5202.00</Price>
 <Price2>6375.64</Price2>
@@ -103833,7 +103830,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://itriyatcim.com/Resim/Minik/1500x1500_thumb_st06152.jpg</Image1>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8697429203031_3561b0b6cb.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Dermateks Steril Gaz Kompres 7,5x7,5 cm 4 Kat 5'li Zarf 25 Adet</strong>, hidrofilize pamuk ipliğinden üretilen gazlı bezin katlanmasıyla hazırlanan steril bir tıbbi sarf malzemesidir. Kutuda 5'li zarflar halinde toplam 25 adet kompres bulunur.</p><h2>Dermateks Steril Gaz Kompres Özellikleri</h2><ul><li>Kompres ölçüsü 7,5 x 7,5 cm'dir.</li><li>4 katlı olarak hazırlanmıştır.</li><li>Her zarfta 5 adet, kutuda 5 zarf olmak üzere toplam 25 adet yer alır.</li><li>Steril olarak sunulur; üretici gaz kompres grubunda gama ışınıyla sterilizasyon belirtir.</li><li>Hidrofilize pamuk ipliğinden üretilen, emici gazlı bezdir.</li><li>Kenarlarından lif vermeyecek şekilde cerrahi katlama biçimiyle katlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Gaz kompres, operasyon sırasında yaranın temizlenmesi ve doku üzerinde tampon yapılması için kullanılan bir sarf malzemesidir. Kullanacağınız zarfı işlemden hemen önce açın ve kompresi temiz elle ya da eldivenle alın. Yaraya nasıl uygulanacağı konusunda sağlık personelinin yönlendirmesine uyun.</p><h2>Uyarılar</h2><p>Zarfı hasarlı ya da önceden açılmış kompresi steril kabul etmeyin. Ambalajdaki son kullanma tarihini kontrol edin. Derin, kanaması durmayan veya enfeksiyon belirtisi gösteren yaralarda sağlık kuruluşuna başvurun. Kuru, serin ve çocukların ulaşamayacağı bir yerde saklayın.</p><p>Evde ya da ilk yardım dolabında küçük zarflı steril kompres bulundurmak isteyenler Dermateks Steril Gaz Kompres 7,5x7,5 cm 4 Kat 5'li Zarf 25 Adet ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -103913,7 +103910,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8697512329563_1c03065960.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8697512329563-0_wkfme.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Puremed Yatak Koruyucu 60x90 cm 30'lu</strong>, yatak ve oturma yüzeylerini nemden ve sıvı sızıntısından korumak için hazırlanmış tek kullanımlık serme örtüdür. Paket içinde 60x90 cm ebadında 30 adet örtü bulunur; hasta altı bezi olarak yatak, koltuk ve sandalye üzerinde kullanılabilir.</p><h2>Puremed Yatak Koruyucu Özellikleri</h2><ul><li>Pakette 30 adet örtü bulunur.</li><li>Her örtü 60x90 cm ebadındadır.</li><li>Üst yüzeyi yumuşak, pamuğa benzer dokudadır.</li><li>Alt yüzeyi sıvıyı yatağa geçirmeyen koruyucu katmandır.</li><li>Dış yüzeyi kaymaz yapıdadır, esnektir ve yırtılmaya karşı dayanıklıdır.</li><li>Geniş ebadı sayesinde yatak altına sıkıştırılarak yerleştirilebilir.</li><li>Katlı kenar yapısı sıvının kenarlardan akmasını zorlaştırır.</li><li>Yatak, yatak örtüsü, koltuk, tekerlekli sandalye ve araç koltuğu üzerinde kullanılabilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Örtüyü paketinden çıkarıp açın ve korunacak yüzeye üst katmanı yukarı bakacak şekilde serin. Kirlendiğinde ya da ıslandığında yenisiyle değiştirin. Tek kullanımlıktır, yıkanıp tekrar kullanılmaz.</p><h2>Uyarılar</h2><p>Yalnızca dış yüzeylerde kullanım içindir; kullanılmış örtüyü evsel atık olarak atın. Ambalajı açılmış ürünü nemden ve doğrudan güneş ışığından uzak, kuru bir yerde saklayın. Çocukların erişemeyeceği yerde bulundurun ve ürünü ağza götürmeyin.</p><p>Yatak ve oturma yüzeyleri için geniş ebatlı hasta altı bezi arayanlar Puremed Yatak Koruyucu 60x90 cm 30'lu'i Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
@@ -104188,7 +104185,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699546020454_8008ed7200.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546020454-0_640qw.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Redoxon 3'lü Etki 30 Efervesan Tablet</strong>, portakal aromalı, suda eriyen efervesan formda C vitamini, D vitamini ve çinko içeren bir takviye edici gıdadır. Bayer tarafından sunulan ürün, kutuda 2x15 efervesan tablet olacak şekilde toplam 30 tablet içerir ve ilaç değildir.</p><h2>Redoxon 3'lü Etki Özellikleri</h2><ul><li>Bir efervesan tablette 1000 mg C vitamini bulunur.</li><li>Bir efervesan tablette 10 mcg (400 IU) D vitamini bulunur.</li><li>Bir efervesan tablette 10 mg çinko bulunur.</li><li>Portakal aromalıdır.</li><li>Kutuda 2x15 olmak üzere toplam 30 efervesan tablet yer alır.</li><li>Suda eriyen efervesan tablet formundadır.</li><li>11 yaş ve üzeri kullanıcılar için uygundur.</li><li>Tatlandırıcı içerir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 efervesan tableti bir bardak (yaklaşık 200 ml) suda tamamen eriyene kadar bekletip içebilirsiniz. Tablet suya atıldıktan sonra köpürme tamamlanınca tüketilmelidir. Tüp kullanımdan sonra kapağı sıkıca kapatılmalıdır.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük dozu aşmayın. Takviye edici gıdalar dengeli ve çeşitli beslenmenin yerini tutmaz. Hamilelik, emzirme ve düzenli ilaç kullanımı ya da belirli bir sağlık durumu varsa kullanmadan önce hekime danışın. Şeker hastalığı olanlar tatlandırıcı içeriği nedeniyle hekime danışmalıdır. Serin, kuru yerde, nemden ve ışıktan uzak, çocukların ulaşamayacağı yerde saklayın.</p><p>Günlük C vitamini, D vitamini ve çinko takviyesi arayanlar Redoxon 3'lü Etki 30 Efervesan Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
@@ -104214,7 +104211,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-0_qygn7.jpg</Image1>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-0_nvckm.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-1_zkg0j.png</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-2_gf92s.png</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/yi-8699546090396-3_iiwxq.png</Image4>
@@ -104330,7 +104327,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://image03.idefix.com/resize/1200/0/product/1077762/denflor-probiyotik-10-tb-66c57662d14d5.jpg</Image1>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8699956000398_9a6cbd20da.webp</Image1>
 <Description><![CDATA[<section><p><strong>Denflor Probiyotik 10 Kapsül</strong>, probiyotik mikroorganizma olarak Saccharomyces boulardii içeren, kapsül formunda bir takviye edici gıdadır. Bir kutuda 10 kapsül bulunur. Ambalajında "Takviye Edici Gıda" ve "Probiyotik Mikroorganizma İçeren" ifadeleri yer alır.</p><h2>Denflor Probiyotik Özellikleri</h2><ul><li>Her kapsülde 250 mg Saccharomyces boulardii bulunur.</li><li>Saccharomyces boulardii probiyotik olarak kullanılan bir maya türüdür.</li><li>Formülün tek probiyotik bileşenidir.</li><li>Kutu içeriği 10 kapsüldür.</li><li>Net miktar 4,5 g'dır.</li><li>Yetişkinlere yönelik takviye edici gıdadır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Üretici bilgisine göre günde 1 kapsül kullanılır. Ambalajda belirtilen günlük porsiyonu aşmayın. Kullanmadan önce kutu üzerindeki bilgileri okuyun.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar normal beslenmenin yerine geçmez. İlaç değildir. Hamilelik ve emzirme döneminde, ilaç kullanımında, bağışıklığı baskılanmış kişilerde ya da bir sağlık sorununuz varsa kullanmadan önce hekiminize danışın. Serin ve kuru yerde, güneş ışığından uzakta ve çocukların ulaşamayacağı yerde saklayın.</p><p>Kapsül formunda Saccharomyces boulardii içeren bir takviye arayanlar Denflor Probiyotik 10 Kapsül ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
@@ -104410,8 +104407,8 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
-<Image1>https://cdn.kommerz.io/E1A0-2AF3-3871-5800/Catalogue/Products/19773/images/original/648dMfSkhEMdg9Qv82RyE0qu2xwONCNIAQP_ztq3yx6BUxcUXBK9LFNyrgOjVDGgi_cIdx-focFt3cg6T1DHwQ/actual-orta-boy-m-hasta-bezi-30-lu.jpg</Image1>
-<Image2>https://image03.idefix.com/resize/1200/0/product/2686493/actual-hasta-alti-bezi-orta-boy-30-lu-66bf8d7b15855.jpg</Image2>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8697512322885_fa5114b196.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8697512322885_b19e5f30d5.webp</Image2>
 <Description><![CDATA[<section><p><strong>Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu</strong>, yetişkin kullanıcılar için hazırlanmış, orta (medium) beden, belden bantlı bir hasta bezidir. Bir pakette 30 adet bez bulunur. Paketin üzerinde beden "Orta Boy" olarak yazılıdır ve ıslaklık göstergesi ibaresi yer alır.</p><h2>Actual Yetişkin Hasta Bezi Orta Boy Özellikleri</h2><ul><li>Beden: orta boy (M).</li><li>Ambalajda belirtilen bel ölçüsü 85-125 cm'dir.</li><li>Islaklık göstergesi bulunur.</li><li>Unisex olarak sunulur.</li><li>Belden bantlı modeldir.</li><li>Paket içeriği 30 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Bel ölçüsünü kontrol ederek bedenin uygun olduğundan emin olun. Bezi açıp arka kısmını belin altına yerleştirin, ön kısmı bacak arasından yukarı alın ve yan bantlarla belde sabitleyin. Islaklık göstergesini ve cildi düzenli olarak kontrol edip gerektiğinde bezi değiştirin. Her değişimde cildi temizleyip kurulayın.</p><h2>Uyarılar</h2><p>Ürün tek kullanımlıktır; yıkayıp yeniden kullanmayın. Ciltte kızarıklık, tahriş ya da yara oluşursa sağlık personeline danışın. Kullanılmış bezi tuvalete atmayın, kapalı çöpe atın. Plastik ambalajı çocuklardan uzak tutun. Paketi kuru ve serin bir yerde saklayın.</p><p>Orta beden bantlı yetişkin bezi arayanlar Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
