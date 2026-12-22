@@ -39203,7 +39203,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>9</Stock>
+<Stock>3</Stock>
 <Miad>2029-05-01</Miad>
 <Price>84.06</Price>
 <Price2>134.04</Price2>
@@ -53406,15 +53406,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>594.06</Price>
-<Price2>745.42</Price2>
-<Price3>745.42</Price3>
-<Price4>792.05</Price4>
-<Price5>781.16</Price5>
-<Price6>763.05</Price6>
-<Price7>1137.34</Price7>
-<Price8>1064.91</Price8>
-<Price9>763.05</Price9>
+<Price>573.75</Price>
+<Price2>721.29</Price2>
+<Price3>721.29</Price3>
+<Price4>765.25</Price4>
+<Price5>754.46</Price5>
+<Price6>737.22</Price6>
+<Price7>1105.60</Price7>
+<Price8>1034.32</Price8>
+<Price9>737.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -57067,7 +57067,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -58947,7 +58947,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>328.01</Price>
 <Price2>429.30</Price2>
@@ -62001,7 +62001,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>28</Stock>
+<Stock>26</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -65553,7 +65553,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>9</Stock>
 <Miad>2027-06-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -74386,7 +74386,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>218</Stock>
+<Stock>214</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -75380,7 +75380,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>124.23</Price>
 <Price2>172.52</Price2>
@@ -76085,7 +76085,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>48</Stock>
+<Stock>46</Stock>
 <Miad></Miad>
 <Price>774.33</Price>
 <Price2>895.58</Price2>
@@ -77501,7 +77501,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>128</Stock>
+<Stock>127</Stock>
 <Miad></Miad>
 <Price>337.96</Price>
 <Price2>405.09</Price2>
@@ -78338,7 +78338,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>70</Stock>
+<Stock>69</Stock>
 <Miad></Miad>
 <Price>128.92</Price>
 <Price2>177.89</Price2>
@@ -79458,9 +79458,9 @@
 <Tax>10</Tax>
 <Stock>11</Stock>
 <Miad></Miad>
-<Price>106.95</Price>
-<Price2>148.87</Price2>
-<Price3>148.87</Price3>
+<Price>106.87</Price>
+<Price2>148.78</Price2>
+<Price3>148.78</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80015,7 +80015,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>260</Stock>
+<Stock>259</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
@@ -81202,7 +81202,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>280</Stock>
+<Stock>277</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81246,34 +81246,6 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/8680512634966-0_5a3kr.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8680512634966-1_ny6lg.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Nutraxin Collagen Complex 1 2 3 5 10 Collagen Tip Ananas Aromalı Toz 330 gr</strong>, kolajen tip 1, 2, 3, 5 ve 10 içeren, ananas aromalı toz formda takviye edici gıdadır. 330 g ambalajda sunulur; günlük bir ölçek suda çözülerek tüketilir.</p><h2>Nutraxin Collagen Complex Toz Özellikleri</h2><ul><li>Hidrolize kolajen peptidi içeren toz formda takviye edici gıdadır.</li><li>Kolajen tip 1, 2, 3, 5 ve 10 bir arada bulunur.</li><li>Formülünde hyalüronik asit ve elastin yer alır.</li><li>C vitamini, biotin, çinko ve selenyum içeriğiyle zenginleştirilmiştir.</li><li>Su, süt veya meyve suyuyla karıştırılabilir.</li><li>Suda kolayca çözünen toz yapıdadır.</li><li>Tatlandırıcı olarak sukraloz (E 955) ve sorbitol içerir; buğday ekstresi içerir.</li><li>330 g toz ambalaj uzun süreli kullanım sunar.</li><li>Günlük rutine kolayca eklenebilir; sabah veya akşam, öğünlerden bağımsız bir içecekle hazırlanabilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Ürün ambalajındaki öneriye uygun olarak günlük bir ölçek tozu yeterli miktarda suda çözerek tüketin. Topaklanmaması için önce az miktarda sıvıyla karıştırıp ardından tamamlamanız önerilir.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; dengeli ve çeşitli beslenmenin yerine geçmez. Önerilen günlük kullanım miktarını aşmayın. Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın.</p><p>Nutraxin Collagen Complex 1 2 3 5 10 Collagen Tip Ananas Aromalı Toz 330 gr Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV02207]]></Product_code>
-<Barcode>8680512629566</Barcode>
-<Name><![CDATA[Nutraxin Vitamin C 1000 mg 30 Tablet]]></Name>
-<Brand><![CDATA[Nutraxin]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Vitaminler]]></category>
-<subCategory><![CDATA[C Vitamini]]></subCategory>
-<Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-10-01</Miad>
-<Price>202.22</Price>
-<Price2>265.65</Price2>
-<Price3>265.65</Price3>
-<Price4>260.40</Price4>
-<Price5>253.28</Price5>
-<Price6>252.70</Price6>
-<Price7>451.74</Price7>
-<Price8>403.63</Price8>
-<Price9>252.70</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512629566</HepsiburadaSku>
-<SaticiStokKodu>8680512629566</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8680512629566-0_oac8t.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8680512629566-1_0dtea.jpg</Image2>
-<Description><![CDATA[<section><p><strong>Nutraxin Vitamin C 1000 mg 30 Tablet</strong>, tablet ba&#351;&#305;na 1000 mg C vitamini i&#231;eren, yeti&#351;kinler i&#231;in takviye edici g&#305;dad&#305;r. 30 tabletlik kutuda sunulur ve g&#252;nde 1 tablet kullan&#305;m &#246;nerisiyle yakla&#351;&#305;k bir ayl&#305;k kullan&#305;m sa&#287;lar.</p><h2>Nutraxin Vitamin C 1000 mg &#214;zellikleri</h2><ul><li>Her tablette 1000 mg C vitamini (L-askorbik asit) bulunur.</li><li>Y&#252;ksek doz C vitamini i&#231;eren tek bile&#351;enli bir takviyedir.</li><li>30 tabletlik kutu, g&#252;nde 1 tablet ile bir ayl&#305;k kullan&#305;m sunar.</li><li>Tablet formu kolay yutulur ve pratik ta&#351;&#305;n&#305;r.</li><li>&#350;eker, tuz, gluten, soya ve s&#252;t &#252;r&#252;n&#252; i&#231;ermedi&#287;i belirtilir.</li><li>Sentetik renklendirici ve koruyucu i&#231;ermedi&#287;i belirtilir.</li><li>Yeti&#351;kinlere y&#246;nelik, unisex bir takviyedir.</li><li>Nutraxin Vitamin serisinin C vitamini se&#231;ene&#287;idir.</li><li>G&#252;nl&#252;k rutine kolayca eklenebilir; &#246;&#287;&#252;nlerle birlikte t&#252;ketilmesi tercih edilebilir.</li><li>Kutu i&#231;inde 30 adet tablet bulunur ve her tablet tek bir g&#252;nl&#252;k kullan&#305;ma denk gelir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Yeti&#351;kinler i&#231;in g&#252;nde 1 tableti bir bardak su ile t&#252;ketin. Tableti &#231;i&#287;nemeden b&#252;t&#252;n olarak yutman&#305;z, ambalajdaki kullan&#305;m &#246;nerisine uyman&#305;z tavsiye edilir.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dad&#305;r; dengeli ve &#231;e&#351;itli beslenmenin yerine ge&#231;mez. &#214;nerilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>Nutraxin Vitamin C 1000 mg 30 Tablet Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02208]]></Product_code>
@@ -81393,7 +81365,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>121</Stock>
+<Stock>125</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -86411,6 +86383,37 @@
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/parodontax-tam-koruma-ferahlik-dis-macunu-50-ml-57726.jpg</Image1>
 <Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/parodontax-tam-koruma-ferahlik-dis-macunu-50-ml-57727.jpg</Image2>
 <Description><![CDATA[<section><p><strong>Parodontax Tam Koruma Ferahl&#305;k Di&#351; Macunu 50 ml</strong>, sodyum bikarbonat i&#231;eren, flor&#252;rl&#252; g&#252;nl&#252;k bir di&#351; macunudur. Ferahl&#305;k &#231;e&#351;idi olarak 50 ml'lik t&#252;p ve karton kutu i&#231;inde sunulur.</p><h2>Parodontax Tam Koruma Ferahl&#305;k &#214;zellikleri</h2><ul><li>Ambalaj&#305;nda &quot;8 fayda i&#231;in &#246;zel olarak geli&#351;tirilmi&#351; form&#252;l&quot; ve &quot;daha bak&#305;ml&#305; di&#351; eti ve g&#252;&#231;l&#252; di&#351;ler i&#231;in&quot; ifadeleri yer al&#305;r.</li><li>Ambalajda s&#305;ralanan 8 fayda: ferah nefes, g&#252;&#231;l&#252; di&#351; minesi, derin temizlik, beyazlat&#305;c&#305;, do&#287;al di&#351; eti rengi, do&#287;al di&#351; eti formu, plak uzakla&#351;t&#305;rma ve g&#252;&#231;l&#252; di&#351; eti.</li><li>&#304;&#231;indekiler: Sodium Bicarbonate, Aqua, Glycerin, Hydrated Silica, Sodium Lauryl Sulfate, Aroma, Xanthan Gum, Cocamidopropyl Betaine, Sodium Saccharin, Sodium Fluoride, Steviol Glycosides, Limonene, CI 77491.</li><li>Flor&#252;r kayna&#287;&#305; olarak sodyum flor&#252;r i&#231;erir (%0,31 w/w).</li><li>A&#287;&#305;z bak&#305;m&#305;nda g&#252;nl&#252;k kullan&#305;ma uygun flor&#252;rl&#252; bir macundur.</li><li>Tam Koruma serisinin Ferahl&#305;k &#231;e&#351;ididir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Di&#351;ler g&#252;nde 2 kez f&#305;r&#231;alan&#305;r; g&#252;nde 3 kereden fazla kullan&#305;lmamal&#305;d&#305;r. F&#305;r&#231;alama s&#305;ras&#305;nda macunu yutmamaya &#231;al&#305;&#351;&#305;n ve f&#305;r&#231;alaman&#305;n ard&#305;ndan t&#252;k&#252;r&#252;n. Bir di&#351; hekimi veya hekim &#246;nermedik&#231;e 12 ya&#351;&#305;n alt&#305;ndaki &#231;ocuklarda kullan&#305;lmamal&#305;d&#305;r.</p><h2>Uyar&#305;lar</h2><p>Tahri&#351; olu&#351;ursa kullanmay&#305; b&#305;rak&#305;n. A&#287;&#305;zda ya da y&#252;zde &#351;i&#351;lik olu&#351;ursa hemen kullanmay&#305; b&#305;rak&#305;n ve di&#351; doktorunuzla g&#246;r&#252;&#351;&#252;n. &#350;ikayetler devam ederse di&#351; hekimine dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerlerde saklay&#305;n.</p><p>Flor&#252;rl&#252; g&#252;nl&#252;k di&#351; macunu arayanlar Parodontax Tam Koruma Ferahl&#305;k Di&#351; Macunu 50 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02207]]></Product_code>
+<Barcode>8680512629566</Barcode>
+<Name><![CDATA[Nutraxin Vitamin C 1000 mg 30 Tablet]]></Name>
+<Brand><![CDATA[Nutraxin]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[C Vitamini]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2029-10-01</Miad>
+<Price>202.22</Price>
+<Price2>265.65</Price2>
+<Price3>265.65</Price3>
+<Price4>260.40</Price4>
+<Price5>253.28</Price5>
+<Price6>252.70</Price6>
+<Price7>451.74</Price7>
+<Price8>403.63</Price8>
+<Price9>252.70</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8680512629566</HepsiburadaSku>
+<SaticiStokKodu>8680512629566</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-1000-mg-30-tablet-55130.jpg</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-1000-mg-30-tablet-55131.jpg</Image2>
+<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-1000-mg-30-tablet-55367.jpg</Image3>
+<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-1000-mg-30-tablet-55368.jpg</Image4>
+<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/nutraxin-vitamin-c-1000-mg-30-tablet-55465.jpg</Image5>
+<Description><![CDATA[<section><p><strong>Nutraxin Vitamin C 1000 mg 30 Tablet</strong>, tablet ba&#351;&#305;na 1000 mg C vitamini i&#231;eren, yeti&#351;kinler i&#231;in takviye edici g&#305;dad&#305;r. 30 tabletlik kutuda sunulur ve g&#252;nde 1 tablet kullan&#305;m &#246;nerisiyle yakla&#351;&#305;k bir ayl&#305;k kullan&#305;m sa&#287;lar.</p><h2>Nutraxin Vitamin C 1000 mg &#214;zellikleri</h2><ul><li>Her tablette 1000 mg C vitamini (L-askorbik asit) bulunur.</li><li>Y&#252;ksek doz C vitamini i&#231;eren tek bile&#351;enli bir takviyedir.</li><li>30 tabletlik kutu, g&#252;nde 1 tablet ile bir ayl&#305;k kullan&#305;m sunar.</li><li>Tablet formu kolay yutulur ve pratik ta&#351;&#305;n&#305;r.</li><li>&#350;eker, tuz, gluten, soya ve s&#252;t &#252;r&#252;n&#252; i&#231;ermedi&#287;i belirtilir.</li><li>Sentetik renklendirici ve koruyucu i&#231;ermedi&#287;i belirtilir.</li><li>Yeti&#351;kinlere y&#246;nelik, unisex bir takviyedir.</li><li>Nutraxin Vitamin serisinin C vitamini se&#231;ene&#287;idir.</li><li>G&#252;nl&#252;k rutine kolayca eklenebilir; &#246;&#287;&#252;nlerle birlikte t&#252;ketilmesi tercih edilebilir.</li><li>Kutu i&#231;inde 30 adet tablet bulunur ve her tablet tek bir g&#252;nl&#252;k kullan&#305;ma denk gelir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Yeti&#351;kinler i&#231;in g&#252;nde 1 tableti bir bardak su ile t&#252;ketin. Tableti &#231;i&#287;nemeden b&#252;t&#252;n olarak yutman&#305;z, ambalajdaki kullan&#305;m &#246;nerisine uyman&#305;z tavsiye edilir.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dad&#305;r; dengeli ve &#231;e&#351;itli beslenmenin yerine ge&#231;mez. &#214;nerilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>Nutraxin Vitamin C 1000 mg 30 Tablet Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02210]]></Product_code>
