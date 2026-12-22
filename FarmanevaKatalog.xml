@@ -21237,7 +21237,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
 <Price>594.06</Price>
 <Price2>730.67</Price2>
@@ -21365,7 +21365,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>3</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>446.16</Price>
 <Price2>557.64</Price2>
@@ -26846,7 +26846,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Yüz Makyajı (BB & CC)]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>41</Stock>
 <Miad></Miad>
 <Price>560.91</Price>
 <Price2>706.03</Price2>
@@ -32627,7 +32627,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -46693,7 +46693,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>339.06</Price>
 <Price2>432.35</Price2>
@@ -54229,15 +54229,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2029-02-01</Miad>
-<Price>348.41</Price>
-<Price2>453.54</Price2>
-<Price3>453.54</Price3>
-<Price4>467.81</Price4>
-<Price5>458.14</Price5>
-<Price6>450.67</Price6>
-<Price7>753.51</Price7>
-<Price8>694.95</Price8>
-<Price9>450.67</Price9>
+<Price>408.00</Price>
+<Price2>524.34</Price2>
+<Price3>524.34</Price3>
+<Price4>546.46</Price4>
+<Price5>536.50</Price5>
+<Price6>526.45</Price6>
+<Price7>846.62</Price7>
+<Price8>784.70</Price8>
+<Price9>526.45</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099237</HepsiburadaSku>
 <SaticiStokKodu>8681511099237</SaticiStokKodu>
@@ -57067,7 +57067,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -65405,7 +65405,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad>2028-11-01</Miad>
 <Price>524.37</Price>
 <Price2>637.36</Price2>
@@ -69414,7 +69414,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1286.30</Price>
 <Price2>1516.50</Price2>
@@ -70997,7 +70997,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>246.41</Price>
 <Price2>332.34</Price2>
@@ -73329,7 +73329,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -81144,7 +81144,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Göz Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>330.56</Price>
 <Price2>432.33</Price2>
@@ -86198,7 +86198,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>8</Stock>
 <Miad>2029-11-01</Miad>
 <Price>1763.75</Price>
 <Price2>2067.39</Price2>
@@ -86379,6 +86379,32 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680512660453-0_fwjbt.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, 30 tabletlik Bioxcin Women's Hair takviye edici g&#305;da ile 100 ml Bioxcin Kad&#305;nlara &#214;zel Multivitamin &#350;ampuan&#305; bir araya getiren settir. Tablet, kad&#305;nlar&#305;n kullan&#305;m&#305;na &#246;zel olarak geli&#351;tirilmi&#351;tir.</p><h2>Bioxcin Women Hair Set &#214;zellikleri</h2><ul><li>Her tablette 150 mg hidrolize keratin ve 10 mg hidrolize kolajen bulunur.</li><li>Her tablette 10 mg &#231;inko ve 7 mg demir bulunur.</li><li>Her tablette 40 mg C vitamini ve 20 mcg D3 vitamini vard&#305;r.</li><li>Is&#305;rgan k&#246;k, &#252;z&#252;m meyve ve dulavrat otu k&#246;k ekstresi i&#231;erir.</li><li>Tablet zaman sal&#305;n&#305;m teknolojisine sahiptir.</li><li>Tablet &#351;eker, tuz, maya, gl&#252;ten, soya ve s&#252;t &#252;r&#252;nleri i&#231;ermez.</li><li>100 ml &#351;ampuan t&#252;m sa&#231; tipleri i&#231;in uygundur ve BioComplex B11 i&#231;erir.</li><li>&#350;ampuan sa&#231;lar&#305;n dolgun ve parlak g&#246;r&#252;nmesine, nem kazanmas&#305;na yard&#305;mc&#305; olur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Tabletten yeti&#351;kinler g&#252;nde 1 adet kullan&#305;r. &#350;ampuan&#305; &#305;slak sa&#231;lara masaj yaparak uygulay&#305;n, sa&#231; diplerine yo&#287;unla&#351;arak 1&#8211;2 dakika beklettikten sonra bol suyla durulay&#305;n. &#350;ampuan g&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Uyar&#305;lar</h2><p>Tablet ila&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez; tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n. 25&#176;C'nin alt&#305;nda, serin ve kuru yerde saklay&#305;n. &#350;ampuan g&#246;zlerle temas ederse bol su ile durulay&#305;n.</p><p>Sa&#231; bak&#305;m&#305;nda tablet ve &#351;ampuan&#305; birlikte isteyenler Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli setini Farmaneva'da bulabilir.</p></section><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02373]]></Product_code>
+<Barcode>8682530263968</Barcode>
+<Name><![CDATA[Homm Vita Kollajen Hidrolize Kollajen İçeren Takviye Edici Gıda 20 Saşe]]></Name>
+<Brand><![CDATA[Homm Vita]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Kolajen]]></category>
+<Tax>1</Tax>
+<Stock>100</Stock>
+<Miad>2027-08-01</Miad>
+<Price>1250.00</Price>
+<Price2>1900.00</Price2>
+<Price3>1900.00</Price3>
+<Price4>1900.00</Price4>
+<Price5>1900.00</Price5>
+<Price6>1900.00</Price6>
+<Price7>1900.00</Price7>
+<Price8>1900.00</Price8>
+<Price9>1530.14</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8682530263968</HepsiburadaSku>
+<SaticiStokKodu>8682530263968</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8682530263968-0_6te54.jpg</Image1>
+<Description><![CDATA[<section><p><strong>Homm Vita Kollajen Hidrolize Kollajen &#304;&#231;eren Takviye Edici G&#305;da 20 Sa&#351;e</strong>, 20 sa&#351;elik kutuda sunulan, bal&#305;k kolajeni kaynakl&#305; hidrolize kolajen i&#231;eren toz i&#231;ecek formunda bir takviye edici g&#305;dad&#305;r. Her sa&#351;e 7,5 g'd&#305;r; kutuda toplam 150 g &#252;r&#252;n bulunur. Kolajenin yan&#305;nda in&#252;lin, C vitamini ve hyal&#252;ronik asit i&#231;erir.</p><h2>Homm Vita Kollajen &#214;zellikleri</h2><ul><li>Kutuda 20 adet 7,5 g'l&#305;k sa&#351;e bulunur.</li><li>Her sa&#351;ede 5000 mg hidrolize kolajen yer al&#305;r.</li><li>Her sa&#351;ede 1530 mg in&#252;lin bulunur.</li><li>Her sa&#351;ede 80 mg C vitamini ve 10 mg hyal&#252;ronik asit bulunur.</li><li>Her sa&#351;ede 2,16 mg E vitamini, 0,42 mg B2 vitamini, 240 &#181;g A vitamini ve 1,5 &#181;g D3 vitamini bulunur.</li><li>Kolajen bal&#305;k kaynakl&#305;d&#305;r; ambalaj&#305;nda bal&#305;k kolajeni i&#231;erdi&#287;i uyar&#305;s&#305; bulunur.</li></ul><p>Takviye edici g&#305;da onay numaras&#305; 007347-13.03.2020'dir. Da&#287;&#305;t&#305;c&#305; firma Homm Bitkisel &#220;r&#252;nler Pazarlama A.&#350;., men&#351;e &#252;lke T&#252;rkiye'dir.</p><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>G&#252;nde 1 sa&#351;e, 1 bardak (200 ml) suyla t&#252;ketilir.</p><h2>Uyar&#305;lar</h2><p>&#304;la&#231; de&#287;ildir ve dengeli, &#231;e&#351;itli beslenmenin yerini tutmaz. Yeti&#351;kin kullan&#305;m&#305;na y&#246;neliktir; &#231;ocuklarda kullan&#305;m&#305; &#246;nerilmez. Hamilelik ve emzirme d&#246;neminde, d&#252;zenli ila&#231; kullan&#305;yorsan&#305;z ya da bal&#305;k alerjiniz varsa kullanmadan &#246;nce doktorunuza dan&#305;&#351;&#305;n. &#214;nerilen g&#252;nl&#252;k miktar&#305; a&#351;may&#305;n, serin ve kuru yerde, &#231;ocuklar&#305;n ula&#351;amayaca&#287;&#305; &#351;ekilde saklay&#305;n.</p><p>Sa&#351;e formunda hidrolize kolajen takviyesi arayanlar Homm Vita Kollajen Hidrolize Kollajen &#304;&#231;eren Takviye Edici G&#305;da 20 Sa&#351;e &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[CC21-8681291004711]]></Product_code>
