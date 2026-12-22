@@ -6728,7 +6728,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>20</Stock>
 <Miad>2028-01-01</Miad>
 <Price>586.09</Price>
 <Price2>708.57</Price2>
@@ -65020,17 +65020,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2028-03-01</Miad>
-<Price>2073.91</Price>
-<Price2>2425.26</Price2>
-<Price3>2425.26</Price3>
-<Price4>2611.82</Price4>
-<Price5>2597.57</Price5>
-<Price6>2534.64</Price6>
-<Price7>3137.10</Price7>
-<Price8>3024.33</Price8>
-<Price9>2534.64</Price9>
+<Stock>22</Stock>
+<Miad>2027-05-01</Miad>
+<Price>2119.82</Price>
+<Price2>2478.24</Price2>
+<Price3>2478.24</Price3>
+<Price4>2669.50</Price4>
+<Price5>2655.07</Price5>
+<Price6>2590.61</Price6>
+<Price7>3202.96</Price7>
+<Price8>3088.35</Price8>
+<Price9>2590.61</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IW55Y8</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01880</SaticiStokKodu>
@@ -85890,7 +85890,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>187.00</Price>
 <Price2>261.75</Price2>
