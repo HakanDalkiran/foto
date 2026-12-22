@@ -140,6 +140,7 @@ FRMNV00166,Kişisel Bakım > Saç Bakımı > Kuru & Yıpranmış Saçlar İçin 
 FRMNV00167,Kişisel Bakım > Saç Bakımı > Saç Serumu,486,Kişisel Bakım,G-C
 FRMNV00168,Kişisel Bakım > Saç Bakımı > Yağlı Saçlar İçin Şampuan,2441,Kişisel Bakım,G-D
 FRMNV00169,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
+FRMNV00170,Vitamin & Takviye > Bitkisel Ürünler > Şurup,525,Vitamin & Takviye,G-B
 FRMNV00172,Kişisel Bakım > Saç Bakımı > Bit ve Sirke Önleyiciler,486,Kişisel Bakım,G-D
 FRMNV00173,Medikal Ürünler > Cinsel Sağlık Ürünleri,491,Medikal Ürünler,G-B
 FRMNV00174,Kişisel Bakım > Göz Bakımı > Göz Temizleyici,1380,Kişisel Bakım,G-D
@@ -185,6 +186,7 @@ FRMNV00213,Medikal Ürünler > Hasta Bezi,517,Medikal Ürünler,G-A
 FRMNV00214,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 FRMNV00215,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-C
 FRMNV00216,Kişisel Bakım > Ağız & Diş Bakımı > Protez Bakım,5824,Kişisel Bakım,G-B
+FRMNV00217,Kişisel Bakım > Ağız & Diş Bakımı > Protez Bakım,5824,Kişisel Bakım,G-D
 FRMNV00218,Kişisel Bakım > Ağız & Diş Bakımı > Protez Bakım,5824,Kişisel Bakım,G-D
 FRMNV00219,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00220,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
@@ -228,6 +230,7 @@ FRMNV00259,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cil
 FRMNV00260,Cilt Bakımı > Yüz Bakımı > Maske & Peeling,6262,Cilt Bakımı,G-B
 FRMNV00261,Cilt Bakımı > Yüz Bakımı > Tonik,5976,Cilt Bakımı,G-D
 FRMNV00262,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
+FRMNV00263,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-B
 FRMNV00264,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
 FRMNV00265,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
 FRMNV00266,Cilt Bakımı > Yüz Bakımı > Nemlendirici,2592,Cilt Bakımı,G-D
@@ -251,6 +254,7 @@ FRMNV00283,Cilt Bakımı > Yüz Bakımı > Leke Karşıtı Bakım,567,Cilt Bakı
 FRMNV00284,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 FRMNV00285,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV00286,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
+FRMNV00287,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-C
 FRMNV00288,Cilt Bakımı > Yüz Bakımı > Leke Karşıtı Bakım,567,Cilt Bakımı,G-D
 FRMNV00289,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
 FRMNV00290,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
@@ -279,6 +283,7 @@ FRMNV00312,Cilt Bakımı > Yüz Bakımı > Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV00313,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00314,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
 FRMNV00315,Cilt Bakımı > Güneş Bakımı > Vücut İçin Güneş Kremi,2844,Cilt Bakımı,G-B
+FRMNV00316,Cilt Bakımı > Güneş Bakımı > Vücut İçin Güneş Kremi,2844,Cilt Bakımı,G-B
 FRMNV00317,Cilt Bakımı > Yüz Bakımı > Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV00318,Cilt Bakımı > Yüz Bakımı > Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV00319,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
@@ -308,6 +313,7 @@ FRMNV00342,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
 FRMNV00343,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00344,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi > Çocuk Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV00345,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
+FRMNV00346,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi > Çocuk Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-D
 FRMNV00347,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV00348,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
 FRMNV00349,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi > Çocuk Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
@@ -315,6 +321,7 @@ FRMNV00350,Medikal Ürünler > Şeker Ölçüm Cihazları > Şeker Ölçüm Çub
 FRMNV00352,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-D
 FRMNV00353,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-D
 FRMNV00354,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
+FRMNV00355,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00356,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
 FRMNV00358,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00362,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
@@ -329,6 +336,7 @@ FRMNV00371,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel 
 FRMNV00372,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-B
 FRMNV00373,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 FRMNV00374,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
+FRMNV00375,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-A
 FRMNV00376,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 FRMNV00377,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 FRMNV00378,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
@@ -399,6 +407,7 @@ FRMNV00444,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00445,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00449,Kişisel Bakım > Saç Bakımı > Kepek Önleyici Şampuan,2441,Kişisel Bakım,G-C
 FRMNV00450,Medikal Ürünler > Cilt & Yara Problem Ürünleri,508,Medikal Ürünler,G-C
+FRMNV00451,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-B
 FRMNV00452,Anne & Bebek > Anne Bakımı > Çatlak Bakım Ürünleri,2592,Anne & Bebek,G-A
 FRMNV00453,Kişisel Bakım > Kadın Hijyen Ürünleri > Genital Bölge Temizliği,485,Kişisel Bakım,G-C
 FRMNV00454,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
@@ -413,6 +422,7 @@ FRMNV00462,Anne & Bebek > Anne Bakımı > Göğüs Bakımı,561,Anne & Bebek,G-D
 FRMNV00463,Kişisel Bakım > Kadın Hijyen Ürünleri > Genital Bölge Temizliği,485,Kişisel Bakım,G-B
 FRMNV00464,Anne & Bebek > Anne Bakımı > Çatlak Bakım Ürünleri,2592,Anne & Bebek,G-D
 FRMNV00465,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
+FRMNV00466,Kişisel Bakım > Organik & Doğal > Doğal Ürünler,2915,Kişisel Bakım,G-B
 FRMNV00467,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-B
 FRMNV00468,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
 FRMNV00469,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-B
@@ -514,6 +524,7 @@ FRMNV00565,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 FRMNV00566,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 FRMNV00567,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV00568,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-C
+FRMNV00569,Vitamin & Takviye > Göz Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00570,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 FRMNV00571,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
 FRMNV00572,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
@@ -523,6 +534,7 @@ FRMNV00575,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
 FRMNV00576,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV00577,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
 FRMNV00578,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV00580,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-C
 FRMNV00582,Medikal Ürünler > Medikal Krem & Sprey,491,Medikal Ürünler,G-D
 FRMNV00583,Medikal Ürünler > Ateş Ölçer,501,Medikal Ürünler,G-A
 FRMNV00584,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler,G-D
@@ -552,6 +564,7 @@ FRMNV00608,Medikal Ürünler > Tens Cihazı Aksesuarları,8541,Medikal Ürünler
 FRMNV00609,Medikal Ürünler > Oksimetre,5551,Medikal Ürünler,G-C
 FRMNV00610,Medikal Ürünler > Stetoskop,4364,Medikal Ürünler,G-B
 FRMNV00611,Medikal Ürünler > Tens Cihazı Aksesuarları,8541,Medikal Ürünler,G-C
+FRMNV00613,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00614,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-B
 FRMNV00615,Kişisel Bakım > Saç Bakımı > Bit ve Sirke Önleyiciler,486,Kişisel Bakım,G-B
 FRMNV00616,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-B
@@ -902,10 +915,12 @@ FRMNV00972,Vitamin & Takviye > Bitkisel Ürünler > Şurup,525,Vitamin & Takviye
 FRMNV00973,"Vitamin & Takviye > Saç, Cilt ve Tırnak",525,Vitamin & Takviye,G-C
 FRMNV00974,Vitamin & Takviye > Vitaminler > C Vitamini,525,Vitamin & Takviye,G-B
 FRMNV00975,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-C
+FRMNV00976,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 FRMNV00977,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-A
 FRMNV00978,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV00979,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
 FRMNV00981,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
+FRMNV00982,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV00983,Vitamin & Takviye > Kadın Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV00984,Anne & Bebek > Anne Bakımı > Göğüs Bakımı,561,Anne & Bebek,G-D
 FRMNV00985,Anne & Bebek > Beslenme > Bebek Alıştırma Bardağı,6950,Anne & Bebek,G-C
@@ -1113,6 +1128,7 @@ FRMNV01208,Anne & Bebek > Bebek Bakımı > Bebek Kremi,2592,Anne & Bebek,G-D
 FRMNV01209,Anne & Bebek > Bebek Bakımı > Bebek Kremi,2592,Anne & Bebek,G-B
 FRMNV01210,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
 FRMNV01211,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
+FRMNV01212,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
 FRMNV01213,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 FRMNV01214,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-D
 FRMNV01216,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-D
@@ -1290,6 +1306,7 @@ FRMNV01401,Kişisel Bakım > Deodorant & Parfüm > Roll On,484,Kişisel Bakım,G
 FRMNV01402,Kişisel Bakım > Deodorant & Parfüm > Roll On,484,Kişisel Bakım,G-D
 FRMNV01403,Kişisel Bakım > Deodorant & Parfüm > Roll On,484,Kişisel Bakım,G-D
 FRMNV01404,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
+FRMNV01405,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-D
 FRMNV01406,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 FRMNV01407,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
 FRMNV01408,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
@@ -1363,6 +1380,7 @@ FRMNV01481,Kişisel Bakım > Deodorant & Parfüm > Deodorant,484,Kişisel Bakım
 FRMNV01482,Kişisel Bakım > Deodorant & Parfüm > Deodorant,484,Kişisel Bakım,G-B
 FRMNV01483,Kişisel Bakım > Deodorant & Parfüm > Kolonya,479,Kişisel Bakım,G-B
 FRMNV01484,Kişisel Bakım > Deodorant & Parfüm > Kolonya,479,Kişisel Bakım,G-B
+FRMNV01485,Kişisel Bakım > Göz Bakımı > Göz Damlası,2922,Kişisel Bakım,G-B
 FRMNV01487,Kişisel Bakım > Ağız & Diş Bakımı > Diş Fırçası,527,Kişisel Bakım,G-B
 FRMNV01488,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 FRMNV01489,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-D
@@ -1612,6 +1630,7 @@ FRMNV01748,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
 FRMNV01749,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-D
 FRMNV01750,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 FRMNV01751,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-C
+FRMNV01752,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV01753,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-D
 FRMNV01754,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye,G-D
 FRMNV01755,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-A
@@ -1882,6 +1901,7 @@ FRMNV02028,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV02029,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-A
 FRMNV02030,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV02031,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-B
+FRMNV02032,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-B
 FRMNV02033,Vitamin & Takviye > Mineraller,525,Vitamin & Takviye,G-D
 FRMNV02034,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-D
 FRMNV02035,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-D
@@ -1895,6 +1915,7 @@ FRMNV02042,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV02043,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02044,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-A
 FRMNV02045,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
+FRMNV02046,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-B
 FRMNV02047,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
 FRMNV02048,Vitamin & Takviye > Mineraller,525,Vitamin & Takviye,G-D
 FRMNV02049,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-D
@@ -2432,6 +2453,7 @@ FRMNV02343,Medikal Ürünler > Tıbbi Cihaz & İlk Yardım,508,Medikal Ürünler
 CC21-8680702301517,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-B
 FRMNV02347,Kişisel Bakım > Sporcu Ürünleri,2915,Kişisel Bakım,G-C
 FRMNV02348,Vitamin & Takviye > Mineraller > Çinko,525,Vitamin & Takviye,G-D
+FRMNV02349,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-D
 CC21-637740949414,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
 CC21-041388260013,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
 CC21-041388210216,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-D
@@ -2469,6 +2491,7 @@ FRMNV02362,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV02363,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV02364,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,Kişisel Bakım,G-B
 FRMNV02365,"Vitamin & Takviye > Saç, Cilt ve Tırnak",525,Vitamin & Takviye,G-D
+FRMNV02366,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV02367,Vitamin & Takviye > Kadın Sağlığı,525,Vitamin & Takviye,G-C
 CC21-4103040134509,Kişisel Bakım > Duş & Banyo Ürünleri > Duş Jeli,2747,Kişisel Bakım,G-C
 FRMNV02368,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A

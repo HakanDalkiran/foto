@@ -1917,7 +1917,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-01-01</Miad>
+<Miad>2027-10-01</Miad>
 <Price>423.30</Price>
 <Price2>520.74</Price2>
 <Price3>520.74</Price3>
@@ -5954,6 +5954,57 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00170]]></Product_code>
+<Barcode>8683060570083</Barcode>
+<Name><![CDATA[Bisolnatur Bitkisel Şurup 128 gr]]></Name>
+<Brand><![CDATA[Bisolnatur]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Bitkisel Ürünler]]></category>
+<subCategory><![CDATA[Şurup]]></subCategory>
+<Tax>1</Tax>
+<Stock>34</Stock>
+<Miad>2029-02-01</Miad>
+<Price>278.19</Price>
+<Price2>380.00</Price2>
+<Price3>380.00</Price3>
+<Price4>499.00</Price4>
+<Price5>499.00</Price5>
+<Price6>499.00</Price6>
+<Price7>499.00</Price7>
+<Price8>599.00</Price8>
+<Price9>499.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQL4SM</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00170</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/bisolnatur-bitkisel-surup-128-gr-8213.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/bisolnatur-bitkisel-surup-128-gr-8214.webp</Image2>
+<Description><![CDATA[<section>
+<p><strong>Bisolnatur Bitkisel Şurup 128 gr</strong>, mızrak yapraklı sinirotu ve kekik ekstresini bal ile bir araya getiren bitkisel bir şuruptur. Renklendirici, koruyucu ve paraben içermeyen formülüyle çocuklar ve yetişkinler için hazırlanmıştır.</p>
+<h2>Bisolnatur Bitkisel Şurup 128 gr Özellikleri</h2>
+<ul>
+<li>Mızrak yapraklı sinirotu ve kekik ekstresi içerir.</li>
+<li>Bal ile tatlandırılmıştır.</li>
+<li>Renklendirici, koruyucu ve paraben içermez.</li>
+<li>Doğal portakal, limon ve şeftali aromalıdır.</li>
+<li>Çocuk ve yetişkin kullanımına uygundur.</li>
+<li>Şişe 128 gr'dır.</li>
+</ul>
+<h2>Nasıl Kullanılır?</h2>
+<p>1-6 yaş için günde 2 kez 5 ml, 6 yaş üzeri çocuklarda günde 2 kez 10 ml, yetişkinlerde günde 2-3 kez 10 ml alınması önerilir. Kullanmadan önce çalkalayın.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdalar ilaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayın. Hamilelik, emzirme dönemi veya düzenli ilaç kullanımında hekiminize danışın. Çocukların ulaşamayacağı yerde, serin ve kuru ortamda saklayın. Takviye edici gıdalar normal beslenmenin yerine geçmez.</p>
+<h2>Sık Sorulan Sorular</h2>
+<h3>Bisolnatur şurup ne işe yarar?</h3>
+<p>Bisolnatur, mızrak yapraklı sinirotu ve kekik ekstresini bal ile bir araya getiren, çocuk ve yetişkin kullanımına uygun bitkisel bir takviye edici gıdadır.</p>
+<h3>Bisolnatur bitkisel şurubun içeriğinde neler var?</h3>
+<p>Mızrak yapraklı sinirotu ve kekik ekstresi ile bal içerir. Renklendirici, koruyucu ve paraben içermez; doğal portakal, limon ve şeftali aromalıdır.</p>
+<h3>Bisolnatur şurup nasıl kullanılır?</h3>
+<p>1-6 yaş için günde 2 kez 5 ml, 6 yaş üzeri çocuklarda günde 2 kez 10 ml, yetişkinlerde günde 2-3 kez 10 ml alınması önerilir. Kullanmadan önce çalkalayın.</p>
+<p>Bal ve bitki ekstresi içeren bir şurup arayanlar Bisolnatur Bitkisel Şurup'u Farmaneva'da bulabilir.</p>
+</section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00172]]></Product_code>
 <Barcode>8699956000930</Barcode>
 <Name><![CDATA[Bitex Bit Spreyi 100 ml + Şampuan 150 ml Çelik Tarak Hediyeli]]></Name>
@@ -6574,7 +6625,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>74</Stock>
+<Stock>81</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -7154,7 +7205,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>14</Stock>
 <Miad></Miad>
 <Price>779.37</Price>
 <Price2>965.61</Price2>
@@ -7811,6 +7862,33 @@
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/corega-dis-protezi-beyazlatici-temizleyici-4u-1-arada-30-tablet-48586.webp</Image1>
 <Description><![CDATA[<section><p><strong>Corega Diş Protezi Beyazlatıcı Temizleyici 4ü 1 Arada 30 Tablet</strong>, diş protezleri için geliştirilmiş, aktif oksijen hızlandırıcı, leke çıkarıcı, temizleyici ve antibakteriyel ajan içeren 4'ü 1 arada temizleyici tablettir. Protezini her gün hijyenik biçimde temizlemek ve beyaz görünümünü sürdürmek isteyenler için 30 tabletlik pakette sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Aktif oksijen hızlandırıcı, leke çıkarıcı, temizleyici ve antibakteriyel ajan içerir</li><li>Yiyecek ve içecek kaynaklı lekelerin giderilmesine yardımcı olur</li><li>Aşındırıcı içermeyen bir formüle sahiptir</li><li>Bir bardak ılık suda kolayca kullanılır</li><li>Günlük protez temizliği için uygundur</li><li>Pakette 30 tablet bulunur</li></ul><h2>Nasıl Kullanılır?</h2><p>Bir tableti bir bardak ılık suya atın ve diş protezinizi bu çözeltide bekletin; ambalajdaki süreye ya da gece boyu bekletme talimatına uyun. Ardından yumuşak bir fırça ile protezi fırçalayıp akan suyun altında iyice durulayın. Kalan çözeltiyi dökün.</p><h2>Uyarılar</h2><p>Tabletleri yutmayın; yalnızca protez temizliği içindir. Çözeltiyi içmeyin ve ağız çalkalamak için kullanmayın. Protezi ağıza takmadan önce iyice durulayın. Etkin maddelere hassasiyetiniz varsa kullanmayın. Çocukların erişemeyeceği yerde saklayın.</p><p>Corega Diş Protezi Beyazlatıcı Temizleyici 4ü 1 Arada 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00217]]></Product_code>
+<Barcode>5202217004054</Barcode>
+<Name><![CDATA[Corega Gün Boyu Güçlü Tutuş Diş Protez Yapıştırıcı Tat İçermez Krem 40 gr]]></Name>
+<Brand><![CDATA[Corega]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Ağız & Diş Bakımı]]></category>
+<subCategory><![CDATA[Protez Bakım]]></subCategory>
+<Tax>10</Tax>
+<Stock>1</Stock>
+<Miad>2028-11-01</Miad>
+<Price>120.00</Price>
+<Price2>150.00</Price2>
+<Price3>150.00</Price3>
+<Price4>157.00</Price4>
+<Price5>157.00</Price5>
+<Price6>157.00</Price6>
+<Price7>299.00</Price7>
+<Price8>299.00</Price8>
+<Price9>157.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000HCAZL8</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00217</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/corega-gun-boyu-guclu-tutus-dis-protez-yapistirici-8323.webp</Image1>
+<Description><![CDATA[<section><p><strong>Corega Tat İçermez Diş Protezi Yapıştırıcı Krem 40 gr</strong>, diş protezinin diş etine sıkıca tutunmasına yardımcı olan, tat içermeyen bir protez yapıştırıcı kremdir. Protezini gün boyu güvenle ve konforla kullanmak isteyenler için tasarlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Gün boyu süren güçlü tutuş sağlamaya yardımcı olur.</li><li>Yiyecek parçacıklarının protez altına girmesini azaltmaya yardımcı olur.</li><li>Esnek dokusuyla protez ile diş eti arasında yumuşak bir bariyer oluşturur.</li><li>Protezin kaymasını engelleyerek konfor sağlar.</li><li>Tat içermez; yapıştırıcının tadından rahatsız olanlar için uygundur.</li><li>Pratik 40 gr tüp ambalajda sunulur ve günlük kullanıma uygundur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Temiz ve kuru proteze küçük noktalar hâlinde az miktarda krem uygulayın, protezi yerleştirip birkaç saniye bastırın. Günde bir kez kullanım genellikle yeterlidir.</p><h2>Uyarılar</h2><p>Yalnızca harici (ağız) kullanım içindir. Tavsiye edilen miktarı aşmayın. Tahriş hâlinde kullanımı bırakın. Çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><h3>Corega Tat İçermez Krem ne işe yarar?</h3><p>Corega Tat İçermez Diş Protezi Yapıştırıcı Krem 40 gr (barkod 5202217004054), protezin diş etine tutunmasına yardımcı olan yapıştırıcı kremdir.</p><h3>Corega protez yapıştırıcı nasıl kullanılır?</h3><p>Temiz ve kuru proteze küçük noktalar hâlinde az miktarda krem sürülür, protez yerleştirilip birkaç saniye bastırılır.</p><h3>Corega yapıştırıcı ile temizleyici tablet farkı nedir?</h3><p>Yapıştırıcı krem protezi gün içinde yerinde tutar. Temizleyici tablet ise protezin suda temizlenmesi için kullanılır.</p><p>Corega Tat İçermez Diş Protezi Yapıştırıcı Krem 40 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00218]]></Product_code>
@@ -9476,6 +9554,36 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00263]]></Product_code>
+<Barcode>8697796000448</Barcode>
+<Name><![CDATA[Dermoskin Active Serum 15 ml]]></Name>
+<Brand><![CDATA[Dermoskin]]></Brand>
+<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
+<category><![CDATA[Yüz Bakımı]]></category>
+<subCategory><![CDATA[Cilt Serumu]]></subCategory>
+<Tax>20</Tax>
+<Stock>9</Stock>
+<Miad></Miad>
+<Price>140.00</Price>
+<Price2>197.00</Price2>
+<Price3>197.00</Price3>
+<Price4>376.93</Price4>
+<Price5>367.61</Price5>
+<Price6>363.12</Price6>
+<Price7>645.93</Price7>
+<Price8>591.27</Price8>
+<Price9>363.12</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQM8YI</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00263</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/dermoskin-active-serum-15-ml-8445.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8697796000448-1_9hxh8.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8697796000448-2_3bnk6.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/8697796000448-3_isih9.webp</Image4>
+<Description><![CDATA[<section><p><strong>Dermoskin Active Serum 15 ml</strong>, hyalüronik asit, C vitamini türevi ve panthenol içeren, hafif dokulu nemlendirici bir yüz bakım serumudur. Günlük bakım rutinine nemlendirme odaklı pratik bir adım eklemek isteyenler için 15 ml ambalajda sunulur.</p><h2>Özellikler</h2><ul><li>Nemlendirici bir yüz bakım serumudur.</li><li>Hyalüronik asit içerir.</li><li>Sodyum askorbil fosfat (C vitamini türevi) ve panthenol (B5 vitamini) içerir.</li><li>Hafif dokusu sayesinde günlük bakıma kolay eklenir.</li><li>Sabah ve/veya akşam bakım rutininde kullanılabilir.</li><li>Nemlendiriciden önce uygulanan bir bakım adımıdır.</li><li>Yüz bölgesinde günlük kullanıma uygundur; kullanım sırasında göz çevresinden uzak durulmalıdır.</li><li>15 ml ambalajıyla pratik kullanım sunar.</li></ul><h2>İçerik</h2><p>Hyalüronik asit, sodyum askorbil fosfat (C vitamini türevi) ve panthenol (B5 vitamini). Tam içerik listesi için ambalajı inceleyin.</p><h2>Nasıl Kullanılır?</h2><p>Temizlenmiş yüze sabah ve/veya akşam birkaç damla serumu nazikçe yedirin; ardından nemlendirici ile tamamlayın. Düzenli kullanımda daha iyi sonuç alınır.</p><h2>Uyarılar</h2><p>Yalnızca harici kullanım içindir. Gözle temasından kaçının; temas halinde bol suyla durulayın. Tahriş oluşması durumunda kullanımı bırakın. Çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Serum nasıl uygulanır?</strong><br>Temiz yüze birkaç damla yedirilir, ardından nemlendirici kullanılır.</p><p><strong>Günün hangi saatinde kullanılır?</strong><br>Sabah ve/veya akşam bakım rutininde kullanılabilir.</p><p><strong>Ambalaj boyutu nedir?</strong><br>15 ml'dir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00264]]></Product_code>
 <Barcode>8697796000615</Barcode>
 <Name><![CDATA[Dermoskin Anti-Dandruff Shampoo 200 ml - Scalp Lotion 50 ml Hediyeli]]></Name>
@@ -10375,6 +10483,50 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/dermoskin-be-bright-liposomal-collagen-peptit-complex-serum-30-ml-8498.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/dermoskin-be-bright-liposomal-collagen-peptit-complex-serum-30-ml-8499.webp</Image2>
 <Description><![CDATA[<section><p><strong>Dermoskin Be Bright Liposomal Collagen Peptit Complex Serum 30 ml</strong>, lipozomal teknolojiyle hazırlanmış kolajen peptit kompleksi içeren bir yüz bakım serumudur. Cildine dolgunluk ve sıkılık hissi katmak, daha genç bir görünüm arayanlar için 30 ml boyda sunulur. Dermoskin Be Bright serisinin bir parçası olan bu ürün, cilt bakım rutininde temizlemenin ardından, nemlendiriciden önce kullanılabilen bir serum formundadır. Ürün kozmetik amaçlıdır; cilt görünümüne yönelik günlük bakımın bir adımı olarak düşünülmelidir.</p><h2>Özellikler</h2><ul><li>Lipozomal kolajen peptit kompleksi içerir.</li><li>Cilde dolgunluk ve sıkılık hissi kazandırmaya yöneliktir.</li><li>İnce çizgilerin görünümünü azaltmaya yardımcı olmayı amaçlar.</li><li>Hafif dokusuyla cilde hızla emilir.</li><li>Yüz ve boyun bölgesinde kullanılabilir.</li><li>30 ml serum ambalajındadır.</li></ul><h2>İçerik</h2><ul><li>Lipozomal kolajen peptit kompleksi</li></ul><h2>Nasıl Kullanılır?</h2><p>Temizlenmiş yüze sabah ve/veya akşam ince bir tabaka halinde uygulayın; ardından nemlendirici ile tamamlayın. Düzenli kullanımda daha iyi sonuç görülür.</p><h2>Uyarılar</h2><p>Yalnızca harici kullanım içindir. Gözle temasından kaçının; temas halinde bol suyla durulayın. Tahriş oluşması durumunda kullanımı bırakın. Çocukların erişemeyeceği yerde saklayın. Hassas ciltlerde önce küçük bir alanda deneyin.</p><h2>Sık Sorulan Sorular</h2><p><strong>Kolajen peptit serum kimler için uygundur?</strong><br>Cildinde dolgunluk, sıkılık ve daha genç bir görünüm arayanlar için tasarlanmış bir bakım serumudur.</p><p><strong>Yüz dışında kullanılır mı?</strong><br>Yüz ve boyun bölgesinde kullanılabilir.</p><p><strong>Kaç ml?</strong><br>30 ml'dir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00287]]></Product_code>
+<Barcode>8697796003005</Barcode>
+<Name><![CDATA[Dermoskin Be Bright Liposomal Vitamin C Complex Serum 30 ml]]></Name>
+<Brand><![CDATA[Dermoskin]]></Brand>
+<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
+<category><![CDATA[Göz Çevresi Bakımı]]></category>
+<subCategory><![CDATA[Göz Nemlendirici]]></subCategory>
+<Tax>1</Tax>
+<Stock>75</Stock>
+<Miad></Miad>
+<Price>790.00</Price>
+<Price2>960.00</Price2>
+<Price3>960.00</Price3>
+<Price4>999.00</Price4>
+<Price5>999.00</Price5>
+<Price6>999.00</Price6>
+<Price7>1190.00</Price7>
+<Price8>1175.00</Price8>
+<Price9>999.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKUV0</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00287</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/dermoskin-be-bright-liposomal-vitamin-c-complex-serum-30-ml-8500.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/dermoskin-be-bright-liposomal-vitamin-c-complex-serum-30-ml-8501.webp</Image2>
+<Description><![CDATA[<section>
+<p><strong>Dermoskin Be Bright Liposomal Vitamin C Complex Serum 30 ml</strong>, cildi ayd&#305;nlatmaya ve leke g&#246;r&#252;n&#252;m&#252;n&#252; hafifletmeye y&#246;nelik geli&#351;tirilmi&#351; y&#252;ksek konsantrasyonlu bir y&#252;z serumudur. %15 C vitamini, ferulik asit ve hyaluronik asit i&#231;eren form&#252;l&#252;, canl&#305; ve daha e&#351;it bir cilt tonu arayan t&#252;m cilt tiplerine y&#246;neliktir.</p>
+<h2>&#214;ne &#199;&#305;kan &#214;zellikler</h2>
+<ul>
+<li>%15 liposomal C vitamini ile cildi ayd&#305;nlatmaya y&#246;nelik g&#252;&#231;l&#252; antioksidan destek</li>
+<li>Ferulik asit ile C vitamininin etkisini destekleyen antioksidan kombinasyonu</li>
+<li>Hyaluronik asit ile cildin nem dengesini ve dolgun g&#246;r&#252;n&#252;m&#252;n&#252; destekler</li>
+<li>Leke ve koyu ton g&#246;r&#252;n&#252;m&#252;n&#252;n azalmas&#305;na yard&#305;mc&#305;</li>
+<li>Panthenol i&#231;eri&#287;iyle cildi yat&#305;&#351;t&#305;rmaya destek</li>
+<li>Liposomal teknoloji ile aktiflerin cilde iletimini destekler</li>
+<li>Boya, paraben, parafin ve silikon i&#231;ermez</li>
+<li>T&#252;m cilt tiplerinin g&#252;nl&#252;k bak&#305;m&#305;na uygundur</li></ul>
+<h2>Nas&#305;l Kullan&#305;l&#305;r?</h2>
+<p>Ak&#351;am, temizlenmi&#351; cilde 3-4 damla uygulay&#305;n ve parmak u&#231;lar&#305;n&#305;zla nazik&#231;e yayarak emdirin. G&#252;nd&#252;z kullan&#305;mlar&#305;nda &#252;zerine g&#252;ne&#351; koruyucu uygulanmas&#305; &#246;nerilir. Kesin kullan&#305;m i&#231;in ambalaj &#252;zerindeki k&#305;lavuza ba&#351;vurun.</p>
+<h2>Uyar&#305;lar</h2>
+<p>Yaln&#305;zca haricen kullan&#305;l&#305;r; g&#246;z ile temas&#305;ndan ka&#231;&#305;n&#305;n, temas etmesi h&#226;linde bol suyla durulay&#305;n. Tahri&#351; g&#246;r&#252;lmesi durumunda kullan&#305;m&#305; b&#305;rak&#305;n; hassas ciltlerde &#246;nce k&#252;&#231;&#252;k bir alanda test edilmesi &#246;nerilir.</p>
+<p>Farmaneva g&#252;vencesiyle ayd&#305;nl&#305;k bir cilt g&#246;r&#252;n&#252;m&#252; i&#231;in bak&#305;m&#305;n&#305;z&#305; destekler.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00288]]></Product_code>
@@ -11448,6 +11600,53 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00316]]></Product_code>
+<Barcode>8697796000455</Barcode>
+<Name><![CDATA[Dermoskin Sun Protection SPF50 Aile Boyu - After Sun Hediyeli]]></Name>
+<Brand><![CDATA[Dermoskin]]></Brand>
+<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
+<category><![CDATA[Güneş Bakımı]]></category>
+<subCategory><![CDATA[Vücut İçin Güneş Kremi]]></subCategory>
+<Tax>20</Tax>
+<Stock>1</Stock>
+<Miad></Miad>
+<Price>600.00</Price>
+<Price2>840.00</Price2>
+<Price3>840.00</Price3>
+<Price4>1300.00</Price4>
+<Price5>1300.00</Price5>
+<Price6>1300.00</Price6>
+<Price7>1146.62</Price7>
+<Price8>1073.86</Price8>
+<Price9>1300.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GU3RDT</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00316</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/dermoskin-sun-protection-spf50-aile-boyu-after-sun-hediyeli-8587.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/dermoskin-sun-protection-spf50-aile-boyu-after-sun-hediyeli-8588.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/dermoskin-sun-protection-spf50-aile-boyu-after-sun-hediyeli-8589.webp</Image3>
+<Description><![CDATA[<section>
+<p><strong>Dermoskin Sun Protection SPF50 Aile Boyu</strong>, t&#252;m ailenin g&#252;ne&#351;ten korunmas&#305; i&#231;in geli&#351;tirilmi&#351;, geni&#351; spektrumlu UVA-UVB korumas&#305; sunan aile boyu bir g&#252;ne&#351; koruyucudur. Yaz&#305;n bol kullan&#305;m gerektiren g&#252;nler i&#231;in ekonomik aile boyunda sunulur.</p>
+<h2>&#214;ne &#199;&#305;kan &#214;zellikler</h2>
+<ul>
+<li>SPF50 ile y&#252;ksek d&#252;zeyde g&#252;ne&#351; korumas&#305; sa&#287;lar.</li>
+<li>Geni&#351; spektrumlu UVA-UVB korumas&#305;na sahiptir.</li>
+<li>T&#252;m ailenin kullan&#305;m&#305;na uygun aile boyundad&#305;r.</li>
+<li>Cildi nemlendirme deste&#287;iyle birlikte korur.</li>
+<li>Y&#252;z ve v&#252;cutta kullan&#305;labilir.</li>
+<li>Plaj ve a&#231;&#305;k hava aktiviteleri i&#231;in uygundur.</li>
+<li>Bol kullan&#305;m gerektiren g&#252;nler i&#231;in ekonomiktir.</li>
+<li>G&#252;ne&#351; sonras&#305; bak&#305;m&#305;yla birlikte de&#287;erlendirilebilir.</li>
+</ul>
+<h2>Nas&#305;l Kullan&#305;l&#305;r?</h2>
+<p>G&#252;ne&#351;e &#231;&#305;kmadan en az 20 dakika &#246;nce cilde e&#351;it bir tabaka h&#226;linde uygulay&#305;n. Terleme, y&#252;zme veya havluyla kurulanma sonras&#305; yenileyin.</p>
+<h2>Uyar&#305;lar</h2>
+<p>Yaln&#305;zca harici kullan&#305;m i&#231;indir. G&#252;ne&#351;te uzun s&#252;re kalmak sa&#287;l&#305;&#287;a zararl&#305; olabilir; en y&#252;ksek koruma i&#231;in g&#252;ne&#351; kremi tek ba&#351;&#305;na yeterli de&#287;ildir. G&#246;zle temas&#305;ndan ka&#231;&#305;n&#305;n. Bebeklerde ve hassas ciltlerde kullan&#305;m i&#231;in &#252;r&#252;n talimat&#305;n&#305; izleyin. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p>
+<p>T&#252;m aile i&#231;in y&#252;ksek korumal&#305; bir g&#252;ne&#351; &#252;r&#252;n&#252; arayanlar Dermoskin Sun Protection SPF50 Aile Boyu'nu Farmaneva'da bulabilir.</p>
+</section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00317]]></Product_code>
 <Barcode>8697796000127</Barcode>
 <Name><![CDATA[Dermoskin Topicalbiotin N Vitamin Kremi Normal Ciltler 50 ml]]></Name>
@@ -11515,7 +11714,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>62</Stock>
+<Stock>67</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -12469,6 +12668,36 @@
 </section><h3>Takviye İçeriği</h3><p>Balık yağı konsantresi 475,5 mg, toplam omega-3 299,6 mg (EPA 149,8 mg, DHA 99,4 mg), beta glukan 50 mg, A vitamini 500 µg RE, C vitamini 15 mg, D3 vitamini 12,5 µg (500 IU)</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00346]]></Product_code>
+<Barcode>8681794082544</Barcode>
+<Name><![CDATA[Easyfishoil Multi 30 Jel Tablet]]></Name>
+<Brand><![CDATA[Easyfishoil]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
+<subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
+<Tax>1</Tax>
+<Stock>1</Stock>
+<Miad>2028-06-01</Miad>
+<Price>550.00</Price>
+<Price2>699.00</Price2>
+<Price3>699.00</Price3>
+<Price4>760.13</Price4>
+<Price5>751.50</Price5>
+<Price6>737.67</Price6>
+<Price7>1022.45</Price7>
+<Price8>850.00</Price8>
+<Price9>737.67</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKZU6</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00346</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/easyfishoil-multi-30-jel-tablet-8669.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8681794082544-1_hzyaj.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8681794082544-2_kngvx.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/8681794082544-3_m8vo4.webp</Image4>
+<Description><![CDATA[<section><p><strong>EasyFishoil Multi 30 Çiğnenebilir Jel Tablet</strong>, balık yağı kaynaklı omega-3 ile bazı vitaminleri bir arada sunan, çiğnenebilir jel formunda bir takviye edici gıdadır. Çocuklara günlük omega-3 ve vitamin desteği vermek isteyen ebeveynler için 30'lu ambalajda hazırlanmıştır.</p><h2>EasyFishoil Multi 30 Çiğnenebilir Jel Tablet Özellikleri</h2><ul><li>Jel başına yaklaşık 500 mg balık yağı ve yaklaşık 315 mg toplam omega-3 içerir.</li><li>Jel başına yaklaşık 157 mg EPA ve 105 mg DHA bulunur.</li><li>20 mg kolin içerir.</li><li>A, D3, E, B3, B6, B9 (folat), B12 ve B7 (biyotin) vitaminlerini içerir.</li><li>Çiğnenebilir jel formundadır; kolayca tüketilir.</li><li>Çilek, limon ve portakal aromalıdır.</li><li>İlave şeker içermez.</li><li>30 adetlik ambalajda sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>4-10 yaş çocuklar için günde 1 çiğnenebilir jel, tercihen kahvaltı veya akşam yemeğinden önce çiğnenerek alınır. Ambalaj üzerindeki talimatı izleyin ve önerilen günlük miktarı aşmayın. Günde 1 jel kullanımda 30'luk ambalaj yaklaşık 30 gün yeter.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük miktarı aşmayın. Hamilelik, emzirme, bir sağlık sorunu veya ilaç kullanımı durumunda hekime danışın. Çocukların erişemeyeceği, serin ve kuru bir yerde saklayın.</p><p>Çocuğuna omega-3 ve vitamin desteği vermek isteyen ebeveynler EasyFishoil Multi'yi Farmaneva'da bulabilir.</p></section><h3>Takviye İçeriği</h3><p>Balık yağı konsantresi 500,8 mg, toplam omega-3 315,5 mg (EPA 157,8 mg, DHA 105,2 mg), kolin 20 mg, A vitamini 400 µg RE, D3 vitamini 5 µg, C vitamini 15 mg, E vitamini 6 mg, B3 vitamini 3 mg, B6 vitamini 0,8 mg, biotin 30 µg, folik asit 150 µg, B12 vitamini 1,5 µg</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00347]]></Product_code>
 <Barcode>8682792377090</Barcode>
 <Name><![CDATA[Easyfishoil Plus Tutti Frutti Aromalı Balık Yağı 30 Çiğnenebilir Jel]]></Name>
@@ -12765,6 +12994,35 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00355]]></Product_code>
+<Barcode>8683060770070</Barcode>
+<Name><![CDATA[Enterogermina Family 5 ml x 20 Flakon]]></Name>
+<Brand><![CDATA[Enterogermina]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Probiyotik]]></category>
+<Tax>10</Tax>
+<Stock>25</Stock>
+<Miad>2028-01-01</Miad>
+<Price>520.00</Price>
+<Price2>650.00</Price2>
+<Price3>650.00</Price3>
+<Price4>690.00</Price4>
+<Price5>690.00</Price5>
+<Price6>690.00</Price6>
+<Price7>974.15</Price7>
+<Price8>850.00</Price8>
+<Price9>690.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQLIK3</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00355</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8683060770070-0_lmtog.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8685.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8686.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/enterogermina-family-probiyotik-5-ml-20-flakon-8687.webp</Image4>
+<Description><![CDATA[<section><p><strong>Enterogermina Family 5 ml x 20 Flakon</strong>, Bacillus clausii sporları içeren, içmeye hazır 5 ml'lik flakonlarda sunulan probiyotik bir takviye edici gıdadır. Her flakonda 4 milyar (4x10⁹) CFU Bacillus clausii bulunur; ailenin farklı bireylerinin günlük kullanımına yönelik hazırlanmıştır ve 20 flakonluk kutuda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Flakon başına 4 milyar CFU Bacillus clausii sporu içerir</li><li>İçmeye hazır 5 ml sıvı flakon formundadır</li><li>Ailenin farklı bireylerinin kullanımına uygun hazırlanmıştır</li><li>Glutensiz ve laktozsuz formüle sahiptir</li><li>Oda sıcaklığında saklanabilir, buzdolabı gerektirmez</li><li>Tek kullanımlık flakonlar seyahatte kolayca taşınır</li><li>Kutuda 20 flakon bulunur</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle günde 1 flakon (5 ml) kullanılması önerilir. Flakonu kullanmadan önce çalkalayın, kapağını açın ve içeriğini doğrudan için ya da su, süt veya meyve suyu gibi bir içeceğe ekleyin. Çocuklarda kullanım miktarı için ambalaj üzerindeki talimatı izleyin ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açılan flakonu bekletmeden tüketin.</p><p>Probiyotik ürünler arasında seçim yaparken nelere bakılacağını <a href="https://www.farmaneva.com/probiyotik-nasil-secilir">Probiyotik Nasıl Seçilir?</a> yazımızda bulabilirsiniz.</p><h2>Sık Sorulan Sorular</h2><h3>Enterogermina Family bir flakonda ne kadar Bacillus clausii var?</h3><p>Her 5 ml flakonda 4 milyar (4x10⁹) CFU Bacillus clausii sporu bulunur. Kutuda 20 flakon vardır.</p><h3>Enterogermina Family nasıl içilir?</h3><p>Flakon çalkalanır, kapağı açılır; içerik doğrudan içilebilir ya da su, süt veya meyve suyuna eklenebilir. Genellikle günde 1 flakon önerilir.</p><h3>Enterogermina Family buzdolabında mı saklanır?</h3><p>Hayır, oda sıcaklığında saklanabilir. Açılan flakon bekletilmeden tüketilmelidir.</p><p>Enterogermina Family 5 ml x 20 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00356]]></Product_code>
 <Barcode>8683060770124</Barcode>
 <Name><![CDATA[Enterogermina Kids 5 ml 10 Flakon]]></Name>
@@ -12830,7 +13088,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>23</Stock>
 <Miad>2027-08-01</Miad>
 <Price>1019.92</Price>
 <Price2>1209.14</Price2>
@@ -13352,6 +13610,53 @@
 <Image3>https://www.farmaneva.com/uploads/urunler/8691685024447-2_qzrog.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/8691685024447-3_qnm07.webp</Image4>
 <Description><![CDATA[<section><p><strong>Eyüp Sabri Tuncer Doğal Karabaş Otu, Lavanta ve Kekik Özlü Diş Macunu 90 ml</strong>, karabaş otu, lavanta ve kekik özleri içeren, florürsüz ve doğal içerikli bir diş macunudur. Günlük ağız bakımında bitkisel içerikli, florürsüz bir formül arayanlar için 90 ml'lik tüpte sunulur.</p><h2>Eyüp Sabri Tuncer Karabaş Otu Diş Macunu Özellikleri</h2><ul><li>Karabaş otu, lavanta ve kekik özleri içerir.</li><li>Doğal nane yağı ve mentol içerir.</li><li>Hidrate silika içerir.</li><li>Florür, SLS ve SLES içermez.</li><li>Şeker, tuz ve gluten içermez.</li><li>Stevia ile tatlandırılmıştır; ksilitol içerir.</li><li>Günlük kullanıma uygundur.</li><li>90 ml'lik ambalajda sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde iki kez, bezelye büyüklüğünde macunla dişlerinizi nazikçe fırçalayın. Fırçalama sonrası ağzınızı suyla durulayın.</p><h2>Uyarılar</h2><p>Yutmayın; yalnızca ağız bakımı için kullanın. Tahriş oluşması durumunda kullanımı bırakın. İçerikteki bitkisel bileşenlere karşı hassasiyetiniz varsa kullanmadan önce ambalajdaki içerik listesini kontrol edin. Çocukların erişemeyeceği yerde saklayın.</p><p>Eyüp Sabri Tuncer Doğal Karabaş Otu Lavanta ve Kekik Özlü Diş Macunu 90 ml ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00375]]></Product_code>
+<Barcode>8691685019047</Barcode>
+<Name><![CDATA[Eyüp Sabri Tuncer Doğal Karadut Özlü Çocuk Diş Macunu 60 ml]]></Name>
+<Brand><![CDATA[Eyüp Sabri Tuncer]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Ağız & Diş Bakımı]]></category>
+<subCategory><![CDATA[Diş Macunu]]></subCategory>
+<Tax>10</Tax>
+<Stock>2</Stock>
+<Miad>2028-03-01</Miad>
+<Price>80.00</Price>
+<Price2>99.00</Price2>
+<Price3>99.00</Price3>
+<Price4>99.87</Price4>
+<Price5>99.87</Price5>
+<Price6>99.87</Price6>
+<Price7>250.00</Price7>
+<Price8>250.00</Price8>
+<Price9>99.87</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000HCAQOT</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00375</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/eyup-sabri-tuncer-dogal-karadut-ozlu-cocuk-dis-macunu-60-ml-8733.webp</Image1>
+<Description><![CDATA[<section>
+<p><strong>Ey&#252;p Sabri Tuncer Do&#287;al Karadut &#214;zl&#252; &#199;ocuk Di&#351; Macunu 60 ml</strong>, karadut &#246;z&#252;yle &#231;ocuklar&#305;n sevece&#287;i bir tat sunar &#246;ne &#231;&#305;kan, do&#287;al i&#231;erikli ve flor&#252;rs&#252;z bir di&#351; macunudur. &#199;ocuklar&#305;n a&#287;&#305;z bak&#305;m&#305;na nazik bir ba&#351;lang&#305;&#231; yapmak isteyen ebeveynler i&#231;in tasarlanm&#305;&#351;t&#305;r.</p>
+<h2>&#214;ne &#199;&#305;kan &#214;zellikler</h2>
+<ul>
+<li>Karadut &#246;z&#252;yle &#231;ocuklar&#305;n sevece&#287;i bir tat sunar</li>
+<li>&#199;ocuklar&#305;n hassas di&#351;lerine uygun, nazik bir form&#252;le sahiptir.</li>
+
+<li>Hidrate silika ile di&#351;lerin temizlenmesine yard&#305;mc&#305; olur.</li>
+
+<li>SLS, paraben ve flor&#252;r i&#231;ermez.</li>
+<li>Stevia ile tatland&#305;r&#305;lm&#305;&#351; do&#287;al bir form&#252;le sahiptir.</li>
+<li>G&#252;nl&#252;k kullan&#305;ma uygundur.</li>
+<li>60 ml &#231;ocuklara uygun ambalajda sunulur.</li>
+<li>&#304;&#231;eri&#287;iyle g&#252;nl&#252;k ihtiyaca destek olmaya y&#246;neliktir.</li>
+</ul>
+<h2>Nas&#305;l Kullan&#305;l&#305;r?</h2>
+<p>Yeti&#351;kin g&#246;zetiminde, az miktarda macunla &#231;ocu&#287;un di&#351;lerini nazik&#231;e f&#305;r&#231;alay&#305;n. D&#252;zenli kullan&#305;m &#246;nerilir.</p>
+<h2>Uyar&#305;lar</h2>
+<p>Yaln&#305;zca harici (a&#287;&#305;z bak&#305;m&#305;) kullan&#305;m i&#231;indir. F&#305;r&#231;alama sonras&#305; a&#287;z&#305;n&#305;z&#305; durulay&#305;n. Tahri&#351; olu&#351;mas&#305; durumunda kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p>
+<p>&#199;ocu&#287;una do&#287;al, flor&#252;rs&#252;z bir di&#351; macunu arayan ebeveynler Ey&#252;p Sabri Tuncer Karadut &#214;zl&#252; &#199;ocuk Di&#351; Macunu'nu Farmaneva'da bulabilir.</p>
+</section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00376]]></Product_code>
@@ -14020,7 +14325,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>19</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -16196,6 +16501,36 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00451]]></Product_code>
+<Barcode>8689415912812</Barcode>
+<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
+<Brand><![CDATA[Hhs]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Bitkisel Ürünler]]></category>
+<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
+<Tax>1</Tax>
+<Stock>10</Stock>
+<Miad>2029-07-01</Miad>
+<Price>440.00</Price>
+<Price2>899.00</Price2>
+<Price3>899.00</Price3>
+<Price4>1100.00</Price4>
+<Price5>1100.00</Price5>
+<Price6>1100.00</Price6>
+<Price7>1100.00</Price7>
+<Price8>1100.00</Price8>
+<Price9>1100.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8689415912812</HepsiburadaSku>
+<SaticiStokKodu>8689415912812</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
+<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
 <Barcode>8699540024557</Barcode>
 <Name><![CDATA[Hidroten Çatlak Önlemeye Yardımcı Jel 100 ml]]></Name>
@@ -16772,6 +17107,59 @@
 <Description><![CDATA[<section><p><strong>Incia Kids Dudak Besleyici Limonlu Bitkisel Nemlendirici Dudak Bakım Kremi 6 gr</strong>, bitkisel içeriklerle hazırlanmış, limon kokulu 6 gr'lık bir çocuk dudak bakım kremidir. Çocuğunun kuruyan dudakları için nazik ve nemlendirici bir günlük bakım arayan ebeveynler için tasarlanmıştır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Çocuklar için hazırlanmış dudak bakım kremidir</li><li>Limon kokuludur</li><li>Bitkisel içeriklerle hazırlanmıştır</li><li>Dudaklara kolayca sürülür, hafif bir kullanım sunar</li><li>Soğuk ve rüzgârlı havalarda günlük bakıma eklenebilir</li><li>6 gr ambalajı okul çantasında ve cepte taşımaya uygundur</li></ul><h2>Nasıl Kullanılır?</h2><p>Çocuğun temiz ve kuru dudaklarına ince bir tabaka hâlinde uygulayın. Gün içinde, özellikle dışarı çıkmadan önce ve yatmadan önce ihtiyaç duyuldukça tekrarlayın. Küçük çocuklarda uygulamayı bir yetişkin yapmalıdır.</p><h2>Uyarılar</h2><p>Yalnızca dudaklarda haricen kullanım içindir; yutulmamalıdır. Göz ile temasından kaçının. Dudaklarda kızarıklık, kaşıntı ya da tahriş oluşursa kullanımı bırakın. Ayrıntılı içerik listesi için ambalajı inceleyin. Kullanım sonrası kapağını kapatın; doğrudan güneş ve yüksek sıcaklıktan uzak, çocukların kendi başına ulaşamayacağı yerde saklayın.</p><p>Incia Kids Dudak Besleyici Limonlu Bitkisel Nemlendirici Dudak Bakım Kremi 6 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00466]]></Product_code>
+<Barcode>8681511091200</Barcode>
+<Name><![CDATA[Incia Sos Stick Anlık Yatıştırıcı Organik Yalancı İğde Hızlı Koruma Bitkisel 6 gr]]></Name>
+<Brand><![CDATA[Incia]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Organik & Doğal]]></category>
+<subCategory><![CDATA[Doğal Ürünler]]></subCategory>
+<Tax>20</Tax>
+<Stock>2</Stock>
+<Miad>2029-01-01</Miad>
+<Price>150.00</Price>
+<Price2>219.89</Price2>
+<Price3>219.89</Price3>
+<Price4>243.00</Price4>
+<Price5>243.00</Price5>
+<Price6>243.00</Price6>
+<Price7>443.49</Price7>
+<Price8>382.05</Price8>
+<Price9>243.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8681511091200</HepsiburadaSku>
+<SaticiStokKodu>8681511091200</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/incia-sos-stick-anlik-yatistirici-organik-yalanci-igde-hizli-koruma-bitkisel-6-gr-8872.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/incia-sos-stick-anlik-yatistirici-organik-yalanci-igde-hizli-koruma-bitkisel-6-gr-8873.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/incia-sos-stick-anlik-yatistirici-organik-yalanci-igde-hizli-koruma-bitkisel-6-gr-8874.webp</Image3>
+<Description><![CDATA[<p><strong>Incia Sos Stick Anlık Yatıştırıcı Organik Yalancı İğde 6 g</strong>, organik yalancı iğde, calendula ve sarı kantaron gibi bitkisel yağlarla hazırlanmış, hassas bölgeleri anında yatıştırmaya yönelik %100 doğal bir bakım stiğidir. Dudak, el, dirsek ve yüz gibi bölgelerde yeni doğandan itibaren tüm aile için kullanılabilir biçimde sunulur.</p>
+
+<h2>Öne Çıkan Özellikler</h2>
+
+<ul>
+	<li>Organik yalancı iğde yağı içeren bir formüle sahiptir.</li>
+	<li>Calendula, sarı kantaron ve misk adaçayı gibi bitkisel yağlar içerir.</li>
+	<li>Hassas bölgeleri anında yatıştırmaya yöneliktir.</li>
+	<li>Dudak, el, dirsek ve yüzde kullanılabilir.</li>
+	<li>ETKO Cosmos Natural sertifikalı, %100 doğaldır.</li>
+	<li>Paraben, silikon, alkol ve sentetik koku içermez.</li>
+	<li>Yeni doğandan itibaren tüm aile için uygundur.</li>
+	<li>Pratik stick formuyla yanında taşınabilir.</li>
+	<li>Bakım rutinini tamamlayan bir adım olarak kullanılabilir.</li>
+</ul>
+
+<h2>Nasıl Kullanılır?</h2>
+
+<p>İhtiyaç duyulan bölgeye stiği doğrudan nazikçe sürün. Gün içinde gerektiğinde tekrarlayabilirsiniz.</p>
+
+<h2>Uyarılar</h2>
+
+<p>Yalnızca harici kullanım içindir. Gözle temasından kaçının; temas hâlinde bol suyla durulayın. Tahriş oluşması durumunda kullanımı bırakın. Çocukların erişemeyeceği yerde saklayın.</p>
+
+<p>Hassas bölgeler için doğal bir yatıştırıcı arayanlar Incia Sos Stick'i Farmaneva'da bulabilir.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00467]]></Product_code>
 <Barcode>8681511090883</Barcode>
 <Name><![CDATA[Incia Çocuklar İçin Zeytinyağlı Köpük Sabunu 200 ml]]></Name>
@@ -16780,7 +17168,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2029-08-01</Miad>
 <Price>254.06</Price>
 <Price2>341.43</Price2>
@@ -20754,6 +21142,38 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00569]]></Product_code>
+<Barcode>8699514190103</Barcode>
+<Name><![CDATA[Lookvit Neo 30 Kapsül]]></Name>
+<Brand><![CDATA[Lookvit]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Göz Sağlığı]]></category>
+<Tax>1</Tax>
+<Stock>92</Stock>
+<Miad>2028-09-01</Miad>
+<Price>890.00</Price>
+<Price2>1022.00</Price2>
+<Price3>1022.00</Price3>
+<Price4>1200.00</Price4>
+<Price5>1200.00</Price5>
+<Price6>1200.00</Price6>
+<Price7>1399.00</Price7>
+<Price8>1390.00</Price8>
+<Price9>1200.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GU3WX6</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00569</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699514190103-0_yub1e.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8699514190103-1_xrgro.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8699514190103-2_18tkf.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/lookvit-neo-30-kapsul-9122.webp</Image4>
+<Image5>https://www.farmaneva.com/uploads/urunler/lookvit-neo-30-kapsul-9123.webp</Image5>
+<Description><![CDATA[<section><p><strong>Lookvit Neo 30 Kapsül</strong>, lutein, zeaksantin ve astaksantini balık yağı kaynaklı DHA ve EPA, safran ekstresi ve resveratrol ile bir araya getiren, kapsül formunda bir takviye edici gıdadır. C vitamini, E vitamini ve çinko da içeren formülü 30 kapsüllük kutuda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Lutein, zeaksantin ve astaksantin içerir</li><li>Balık yağı kaynaklı DHA ve EPA içerir</li><li>Safran ekstresi ve resveratrol içerir</li><li>C vitamini, E vitamini ve çinko içerir</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza veya hekiminize danışın.</p>
+<p>İçerik ve kullanım bilgilerini <a href="https://www.farmaneva.com/lookvit-neo-ne-ise-yarar">Lookvit Neo rehberimizde</a> derledik.</p>
+<h2>Uyarılar</h2><p>Balık içerir; balık alerjisi olanlar kullanmamalıdır. Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Lookvit Neo 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00570]]></Product_code>
 <Barcode>8680133002663</Barcode>
 <Name><![CDATA[Magnimore All Day 30 Tablet]]></Name>
@@ -20933,7 +21353,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>143</Stock>
+<Stock>140</Stock>
 <Miad>2030-03-01</Miad>
 <Price>1117.33</Price>
 <Price2>1321.53</Price2>
@@ -21009,6 +21429,54 @@
 <Image3>https://www.farmaneva.com/uploads/urunler/magnimore-powder-magnezyum-kompleks-60-servis-9145.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/magnimore-powder-magnezyum-kompleks-60-servis-9146.webp</Image4>
 <Description><![CDATA[<section><p><strong>Magnimore Powder Magnezyum Kompleks 60 Servis</strong>, farklı magnezyum formlarını bir arada sunan, suda çözülerek tüketilen toz (powder) formunda bir magnezyum kompleksi takviyesidir. Magnezyumu içecek olarak almak isteyen yetişkinler için 60 servislik ambalajda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Farklı magnezyum formlarını bir arada sunan kompleks yapıdadır.</li><li>Suda çözülen toz (powder) formdadır.</li><li>İçecek olarak kolay tüketilir.</li><li>60 servislik ambalajda sunulur.</li></ul><h2>İçerik</h2><ul><li>Farklı magnezyum formlarından oluşan magnezyum kompleksi</li></ul><h2>Nasıl Kullanılır?</h2><p>Bir servis ölçeği bir bardak suda çözülerek tüketilir. Ambalaj üzerindeki kullanım talimatına uyun; önerilen günlük miktarı aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük kullanım miktarını aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorunu varsa, sürekli ilaç kullanılıyorsa ve böbrek rahatsızlığı durumunda hekime danışmadan kullanmayın. Çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Toz magnezyum nasıl hazırlanır?</strong><br>Bir servis ölçeği bir bardak suda çözülür ve içecek olarak tüketilir.</p><p><strong>Kaç servislik ambalaj?</strong><br>Ürün 60 servislik ambalajda sunulur.</p><p><strong>Toz form neden tercih edilir?</strong><br>Toz form suda çözülerek içecek olarak alınır; kapsül yutmak istemeyenler için bir seçenektir.</p><p>Magnimore Powder Magnezyum Kompleks 60 Servis ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00580]]></Product_code>
+<Barcode>8680434220018</Barcode>
+<Name><![CDATA[Matriks Passif Mood 30 Kapsül]]></Name>
+<Brand><![CDATA[Matriks]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
+<Tax>1</Tax>
+<Stock>6</Stock>
+<Miad>2029-01-01</Miad>
+<Price>155.00</Price>
+<Price2>180.00</Price2>
+<Price3>180.00</Price3>
+<Price4>187.99</Price4>
+<Price5>187.99</Price5>
+<Price6>187.99</Price6>
+<Price7>350.00</Price7>
+<Price8>350.00</Price8>
+<Price9>250.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQK1ZO</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00580</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/matriks-passif-mood-30-kapsul-81462.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/matriks-passif-mood-30-kapsul-9150.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/matriks-passif-mood-30-kapsul-9151.webp</Image3>
+<Description><![CDATA[<section>
+<p><strong>Matriks Passif Mood 30 Kapsül</strong>, passiflora ve valerian (kediotu) ekstraktı içeren takviye edici bir gıdadır.</p>
+<h2>Öne Çıkan Özellikler</h2>
+<ul>
+<li>30 kapsüllük kullanıma uygun ambalaj</li>
+<li>Kapsül başına 300 mg passiflora ekstraktı içerir</li>
+<li>Kapsül başına 170 mg valerian (kediotu) ekstraktı içerir</li>
+<li>Bitkisel kaynaklı kapsül yapısı</li>
+<li>Domuz kaynaklı katkı içermez</li>
+<li>Aspartam içermez</li>
+<li>Koruyucu madde içermez</li>
+<li>Günde tek kapsül ile pratik kullanım</li>
+<li>Yetişkinler için formüle edilmiştir</li>
+</ul>
+<h2>Nasıl Kullanılır?</h2>
+<p>Önerilen kullanım günde 1 kapsüldür ve genellikle akşam yemeğinden sonra ya da uykudan birkaç saat önce alınır. Önerilen günlük dozu aşmayın; kesin kullanım için ambalaj kılavuzuna başvurun.</p>
+<p>İçerik ve kullanım bilgilerini <a href="https://www.farmaneva.com/passif-mood-ne-icin-kullanilir">Passif Mood rehberimizde</a> derledik.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal beslenmenin yerini tutmaz, çocukların erişemeyeceği yerde saklayın. Hamilelik, emzirme ve süregelen rahatsızlık durumlarında hekiminize danışın.</p>
+<p>Farmaneva güvencesiyle orijinal ürün olarak sunulur.</p>
+</section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00582]]></Product_code>
@@ -22017,6 +22485,36 @@
 <p><strong>Cihaz şarjlı mı?</strong><br>Evet, şarj edilebilir bataryası sayesinde kablosuz kullanılabilir.</p>
 <p><strong>Hangi modları var?</strong><br>TENS, EMS ve masaj modlarına sahiptir; ayrıca çok sayıda program ve yoğunluk seviyesi sunar.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00613]]></Product_code>
+<Barcode>8680760510098</Barcode>
+<Name><![CDATA[Minoxil Forte Deri Spreyi %5 60 ml]]></Name>
+<Brand><![CDATA[Minoxil]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Saç Bakımı]]></category>
+<subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
+<Tax>10</Tax>
+<Stock>4</Stock>
+<Miad>2029-04-01</Miad>
+<Price>605.00</Price>
+<Price2>850.00</Price2>
+<Price3>850.00</Price3>
+<Price4>1900.00</Price4>
+<Price5>1900.00</Price5>
+<Price6>1900.00</Price6>
+<Price7>1103.28</Price7>
+<Price8>1103.28</Price8>
+<Price9>1900.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8680760510098</HepsiburadaSku>
+<SaticiStokKodu>8680760510098</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/minoxil-forte-deri-spreyi-5-60-ml-78751.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8680760510098-1_1r0f0.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8680760510098-2_q04bq.webp</Image3>
+<Description><![CDATA[<section><p><strong>Minoxil Forte Deri Spreyi %5 60 ml</strong>, her mililitresinde 50 mg minoksidil bulunan, doğrudan saç derisine uygulanan %5'lik topikal bir çözeltidir. Sprey başlığı ile kuru saç derisine uygulanır; düzenli kullanım gerektirir ve kullanım öncesinde kutu içindeki kullanma talimatının okunması gerekir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>%5 oranında minoksidil (50 mg/ml) içeren topikal deri spreyi çözeltisidir</li><li>Her 60 ml şişede yaklaşık 3 g minoksidil bulunur</li><li>Sprey başlığı sayesinde saç derisine kolay uygulanır</li><li>Kuru saç ve saç derisine uygulanacak biçimde tasarlanmıştır</li><li>Yalnızca haricen, saç derisine uygulanmak üzere hazırlanmıştır</li><li>Pratik 60 ml şişe hacmiyle sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle kuru saç ve saç derisine sabah ve akşam olmak üzere günde iki kez uygulanır. Uygulamadan sonra ellerinizi yıkayın ve ürünün saç derisinde kurumasını bekleyin. Kesin doz, uygulama miktarı ve kullanım süresi için ürünün kullanma talimatını okuyun ve hekiminizin ya da eczacınızın önerilerine uyun. Ayrıntılı uygulama için <a href="/minoxil-sprey-nasil-kullanilir-doz-uygulama-adimlari-ve-sik-yapilan-hatalar">Minoxil sprey nasıl kullanılır</a> rehberimize bakabilirsiniz.</p><h2>Uyarılar</h2><p>Yalnızca haricen, saç derisine uygulanır; göz, ağız ve mukoza ile temasından kaçının, temas hâlinde bol suyla durulayın. 18 yaş altında, hamilelik ve emzirme döneminde kullanılmaz; minoksidile hassasiyeti olanlar kullanmamalıdır. Kalp-damar rahatsızlığı olanlar ya da saç derisi tahriş olmuş kişiler kullanmadan önce hekime danışmalıdır. Kullanmadan önce ürün prospektüsünü okuyun. Çocukların ulaşamayacağı yerde saklayın.</p><p>Minoxil Forte Deri Spreyi %5 60 ml ürününü Farmaneva'da bulabilirsiniz.</p><p>%2 ile Forte %5 arasındaki farkı merak ediyorsanız: <a href="/minoxil-2-mi-minoxil-forte-5-mi-fark-ve-dogru-secim">Minoxil %2 mi Forte %5 mi?</a></p></section>]]></Description>
+<Keywords><![CDATA[minoksidil,minoksil,minoxil %5,minoxil forte %5,minoxil forte %5 deri spreyi,minoxil forte 5,minoxil forte 5 deri spreyi,minoxil forte 5 fiyat,minoxsil]]></Keywords>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00614]]></Product_code>
@@ -25586,7 +26084,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>84.14</Price>
 <Price2>139.53</Price2>
@@ -25832,7 +26330,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-11-01</Miad>
 <Price>92.56</Price>
 <Price2>149.53</Price2>
@@ -27392,7 +27890,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>61</Stock>
+<Stock>60</Stock>
 <Miad></Miad>
 <Price>113.90</Price>
 <Price2>174.89</Price2>
@@ -32857,7 +33355,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-02-01</Miad>
 <Price>178.41</Price>
 <Price2>238.18</Price2>
@@ -32975,7 +33473,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>26</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33103,7 +33601,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-04-01</Miad>
 <Price>560.04</Price>
 <Price2>678.52</Price2>
@@ -34332,7 +34830,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2028-04-01</Miad>
 <Price>344.16</Price>
 <Price2>429.43</Price2>
@@ -34700,7 +35198,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Şurup]]></subCategory>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad>2028-04-01</Miad>
 <Price>152.91</Price>
 <Price2>208.76</Price2>
@@ -35083,7 +35581,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-01-01</Miad>
 <Price>847.37</Price>
 <Price2>1010.05</Price2>
@@ -35214,6 +35712,36 @@
 <p>Yalnızca haricen kullanılır; göz ile temasından kaçının, temas hâlinde bol suyla durulayın. Ciltte kızarıklık, tahriş veya hassasiyet gözlenirse kullanımı bırakın; hassas ciltlerde önce küçük bir alanda denenmesi önerilir.</p>
 <p>Farmaneva güvencesiyle cilt temizliği rutininize yönelik çözümü evinize taşır.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00976]]></Product_code>
+<Barcode>8683060150018</Barcode>
+<Name><![CDATA[Pharmaton 50 Plus 30 Kapsül]]></Name>
+<Brand><![CDATA[Pharmaton]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>41</Stock>
+<Miad>2028-11-01</Miad>
+<Price>440.00</Price>
+<Price2>548.00</Price2>
+<Price3>548.00</Price3>
+<Price4>599.00</Price4>
+<Price5>599.00</Price5>
+<Price6>599.00</Price6>
+<Price7>790.00</Price7>
+<Price8>740.00</Price8>
+<Price9>599.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKUA9</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00976</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10039.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10040.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10041.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10042.webp</Image4>
+<Description><![CDATA[<section><p><strong>Pharmaton 50 Plus 30 Kapsül</strong>, 50 yaş ve üzeri yetişkinler için hazırlanmış; omega-3 yağ asitleri, vitaminler ve mineralleri bir arada sunan bir takviye edici gıdadır. 30 kapsüllük ambalajıyla bir aylık günlük kullanıma uygundur.</p><h2>Pharmaton 50 Plus 30 Kapsül Özellikleri</h2><ul><li>30 kapsüllük ambalajda sunulur.</li><li>Her kapsülde 250 mg omega-3 yağ asidi bulunur (62,5 mg EPA ve 40 mg DHA).</li><li>C, D ve E vitaminleri ile B grubu vitaminleri içerir.</li><li>Folik asit içerir.</li><li>Çinko, demir, bakır ve selenyum minerallerini içerir.</li><li>50 yaş ve üzeri yetişkinlerin günlük kullanımına uygundur.</li><li>Günde tek kapsül kullanım kolaylığı sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 kapsül, tercihen sabah kahvaltıyla birlikte bir bardak su ile alınır. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Sürekli ilaç kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Serin ve kuru yerde, güneş ışığından uzakta, çocukların erişemeyeceği yerde saklayın.</p><p>Günlük multivitamin, mineral ve omega-3 desteği arayan yetişkinler Pharmaton 50 Plus 30 Kapsül ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00977]]></Product_code>
@@ -35352,6 +35880,57 @@
 <h2>Uyar&#305;lar</h2>
 <p>Takviye edici g&#305;dad&#305;r, ila&#231; de&#287;ildir; hastal&#305;klar&#305;n tedavisi veya &#246;nlenmesi amac&#305;yla kullan&#305;lmaz. Tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n, dengeli ve &#231;e&#351;itli beslenmenin yerini tutmaz; hamilelik, emzirme veya d&#252;zenli ila&#231; kullan&#305;m&#305;nda hekiminize dan&#305;&#351;&#305;n.</p>
 <p>Farmaneva g&#252;vencesiyle g&#252;nl&#252;k canl&#305;l&#305;k deste&#287;ini evinize ta&#351;&#305;r.</p>
+</section><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00982]]></Product_code>
+<Barcode>8683060010251</Barcode>
+<Name><![CDATA[Pharmaton Vitality Avantajlı 2li Paket 30+30 Kapsül]]></Name>
+<Brand><![CDATA[Pharmaton]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>90</Stock>
+<Miad>2029-01-01</Miad>
+<Price>560.00</Price>
+<Price2>711.00</Price2>
+<Price3>711.00</Price3>
+<Price4>700.00</Price4>
+<Price5>700.00</Price5>
+<Price6>700.00</Price6>
+<Price7>860.00</Price7>
+<Price8>899.00</Price8>
+<Price9>700.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKOA7</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00982</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8683060010251-0_9tf8f.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8683060010251-1_nx32p.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8683060010251-2_ttx13.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/8683060010251-3_4s0kx.webp</Image4>
+<Image5>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-avantajli-2-li-paket-30-30-kapsul-10063.webp</Image5>
+<Image6>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-avantajli-2-li-paket-30-30-kapsul-10064.webp</Image6>
+<Description><![CDATA[<section>
+<p><strong>Pharmaton Vitality Avantajl&#305; 2'li Paket 30+30 Kaps&#252;l</strong>, standardize Ginseng G115 &#246;z&#252;t&#252; ile 12 vitamin ve 6 mineral i&#231;eren takviye edici g&#305;dan&#305;n iki kutuluk avantajl&#305; paketidir. G&#252;nl&#252;k temel besin deste&#287;ini kesintisiz s&#252;rd&#252;rmek isteyen yeti&#351;kinlere y&#246;neliktir.</p>
+<h2>&#214;ne &#199;&#305;kan &#214;zellikler</h2>
+<ul>
+<li>Tekil &#252;r&#252;nde standardize Ginseng G115 &#246;z&#252;t&#252; bulunur</li>
+<li>Her kutuda 12 vitamin ve 6 mineral bir arada</li>
+<li>C, A, D vitaminleri ile B grubu vitaminlerini i&#231;erir</li>
+<li>Demir, magnezyum, &#231;inko, bak&#305;r, manganez ve selenyum mineralleri</li>
+<li>A, C, D, &#231;inko ve selenyum ba&#287;&#305;&#351;&#305;kl&#305;k sisteminin normal fonksiyonuna katk&#305;da bulunur</li>
+<li>B vitaminleri, demir ve magnezyum normal enerji metabolizmas&#305;na katk&#305; sa&#287;lar</li>
+<li>G&#252;nde 1 kaps&#252;l ile pratik kullan&#305;m</li>
+<li>&#350;eker i&#231;ermeyen form&#252;l</li>
+<li>2'li avantajl&#305; paket (30+30 kaps&#252;l) ile toplam 60 g&#252;nl&#252;k kullan&#305;m</li>
+</ul>
+<h2>Nas&#305;l Kullan&#305;l&#305;r?</h2>
+<p>Yeti&#351;kinlerde genellikle g&#252;nde 1 kaps&#252;l, tercihen sabah kahvalt&#305;da suyla birlikte al&#305;nmas&#305; &#246;nerilir. Kesin doz ve kullan&#305;m s&#252;resi i&#231;in &#252;r&#252;n ambalaj&#305;ndaki y&#246;nergeleri ve kullan&#305;m k&#305;lavuzunu dikkate al&#305;n.</p>
+<h2>Uyar&#305;lar</h2>
+<p>Takviye edici g&#305;dad&#305;r, ila&#231; de&#287;ildir; hastal&#305;klar&#305;n tedavisi veya &#246;nlenmesi amac&#305;yla kullan&#305;lmaz. Tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n, dengeli ve &#231;e&#351;itli beslenmenin yerini tutmaz; hamilelik, emzirme veya d&#252;zenli ila&#231; kullan&#305;m&#305;nda hekiminize dan&#305;&#351;&#305;n.</p>
+<p>Farmaneva g&#252;vencesiyle g&#252;nl&#252;k canl&#305;l&#305;k deste&#287;ini avantajl&#305; paketle evinize ta&#351;&#305;r.</p>
 </section><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
@@ -37727,7 +38306,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>61</Stock>
+<Stock>60</Stock>
 <Miad></Miad>
 <Price>135.15</Price>
 <Price2>200.14</Price2>
@@ -38860,7 +39439,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad>2029-04-01</Miad>
 <Price>297.50</Price>
 <Price2>383.73</Price2>
@@ -39039,7 +39618,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>195</Stock>
+<Stock>185</Stock>
 <Miad>2029-04-01</Miad>
 <Price>55.08</Price>
 <Price2>100.13</Price2>
@@ -39093,7 +39672,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>26</Stock>
+<Stock>19</Stock>
 <Miad>2029-02-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
@@ -40734,7 +41313,7 @@
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
 <Stock>1</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2029-08-01</Miad>
 <Price>169.06</Price>
 <Price2>240.43</Price2>
 <Price3>240.43</Price3>
@@ -43550,6 +44129,32 @@
 </section><h3>Takviye İçeriği</h3><p>Kalsiyum 80 mg, C vitamini 60 mg, magnezyum 30 mg, niasin 18 mg, E vitamini 10 mg, pantotenik asit 6 mg, B6 vitamini 2 mg, B1 vitamini 1,4 mg, folik asit 200 µg, biyotin 150 µg, B12 vitamini 1 µg, koenzim Q10 10 mg</p><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01212]]></Product_code>
+<Barcode>8699546093939</Barcode>
+<Name><![CDATA[Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet]]></Name>
+<Brand><![CDATA[Supradyn]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Koenzim Q10]]></category>
+<Tax>1</Tax>
+<Stock>16</Stock>
+<Miad>2028-05-01</Miad>
+<Price>466.56</Price>
+<Price2>515.00</Price2>
+<Price3>515.00</Price3>
+<Price4>592.49</Price4>
+<Price5>584.37</Price5>
+<Price6>574.98</Price6>
+<Price7>831.00</Price7>
+<Price8>783.19</Price8>
+<Price9>574.98</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699546093939</HepsiburadaSku>
+<SaticiStokKodu>8699546093939</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/supradyn-daily-koenzim-q10-60-film-kapli-tablet-10470.webp</Image1>
+<Description><![CDATA[<section><p><strong>Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet</strong>, koenzim Q10 ile vitamin ve mineralleri bir arada içeren bir takviye edici gıdadır. Günlük vitamin ve mineral alımını tek tabletle tamamlamak isteyen yetişkinler için hazırlanmıştır. 60 film kaplı tabletlik ambalajıyla yaklaşık iki aylık düzenli kullanıma uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>60 film kaplı tabletlik ambalajda sunulur</li><li>Koenzim Q10 içerir</li><li>Vitamin ve mineralleri bir arada sunar</li><li>Film kaplı tablet yutmayı kolaylaştırır</li><li>Günde tek tablet ile kullanım kolaylığı sağlar</li><li>Günde 1 tablet kullanımda yaklaşık 60 gün yeter</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 film kaplı tablet, tercihen kahvaltıyla birlikte bir bardak su ile alınır. Tableti çiğnemeden yutun. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye İçeriği</h3><p>C vitamini 80 mg, magnezyum 80 mg, kalsiyum 120 mg, E vitamini 12 mg, niasin 16 mg, demir 14 mg, çinko 10 mg, pantotenik asit 6 mg, B2 vitamini 1,4 mg, B1 vitamini 1,1 mg, mangan 2 mg, bakır 1000 µg, A vitamini 800 µg, iyot 150 µg, B12 vitamini 2,5 µg, folik asit 200 µg, D vitamini 5 µg, selenyum 50 µg, molibden 50 µg, biyotin 50 µg, K vitamini 25 µg, koenzim Q10 4,5 mg</p><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01213]]></Product_code>
 <Barcode>8699546020560</Barcode>
 <Name><![CDATA[Supradyn Daily Multivitamin Efervesan 30 Tablet]]></Name>
@@ -43639,7 +44244,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2027-07-01</Miad>
 <Price>320.00</Price>
 <Price2>401.55</Price2>
@@ -46693,7 +47298,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>339.06</Price>
 <Price2>432.35</Price2>
@@ -47842,17 +48447,17 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>314.41</Price>
-<Price2>413.14</Price2>
-<Price3>413.14</Price3>
-<Price4>422.93</Price4>
-<Price5>413.44</Price5>
-<Price6>407.44</Price6>
-<Price7>700.38</Price7>
-<Price8>643.75</Price8>
-<Price9>407.44</Price9>
+<Price>382.50</Price>
+<Price2>494.04</Price2>
+<Price3>494.04</Price3>
+<Price4>512.80</Price4>
+<Price5>502.97</Price5>
+<Price6>494.02</Price6>
+<Price7>806.78</Price7>
+<Price8>746.30</Price8>
+<Price9>494.02</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3337875597371</HepsiburadaSku>
 <SaticiStokKodu>3337875597371</SaticiStokKodu>
@@ -47987,7 +48592,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>10</Tax>
-<Stock>63</Stock>
+<Stock>60</Stock>
 <Miad>2028-09-01</Miad>
 <Price>1274.07</Price>
 <Price2>1526.19</Price2>
@@ -48875,7 +49480,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>34</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>155.47</Price>
 <Price2>224.28</Price2>
@@ -48924,7 +49529,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>163.97</Price>
 <Price2>234.38</Price2>
@@ -48951,7 +49556,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>28</Stock>
 <Miad></Miad>
 <Price>162.35</Price>
 <Price2>232.46</Price2>
@@ -49126,7 +49731,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>18</Stock>
 <Miad></Miad>
 <Price>165.66</Price>
 <Price2>236.39</Price2>
@@ -49646,6 +50251,33 @@
 <p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Kabuklu deniz ürünlerine alerjisi olanlar kullanmamalıdır. Kan sulandırıcı kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Çocukların erişemeyeceği yerde saklayın.</p>
 <p>Krill yağını ubikinol ve PQQ ile birlikte arayanlar Krilom QH Plus'ı Farmaneva'da bulabilir.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01405]]></Product_code>
+<Barcode>8680133000508</Barcode>
+<Name><![CDATA[Krilom Ultra Krill Oil 30 Yumuşak Kapsül]]></Name>
+<Brand><![CDATA[Krilom]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Omega 3 / Balık Yağı]]></category>
+<Tax>1</Tax>
+<Stock>8</Stock>
+<Miad>2029-01-01</Miad>
+<Price>383.35</Price>
+<Price2>498.00</Price2>
+<Price3>498.00</Price3>
+<Price4>561.52</Price4>
+<Price5>553.49</Price5>
+<Price6>544.93</Price6>
+<Price7>795.63</Price7>
+<Price8>748.82</Price8>
+<Price9>544.93</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000H0G97H</HepsiburadaSku>
+<SaticiStokKodu>8680133000508</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/krilom-ultra-krill-oil-30-yumusak-kapsul-11130.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/krilom-ultra-krill-oil-30-yumusak-kapsul-11131.webp</Image2>
+<Description><![CDATA[<section><p><strong>Krilom Ultra Krill Oil 30 Yumuşak Kapsül</strong>, krill yağı içeren, 30 yumuşak kapsül formunda sunulan bir takviye edici gıdadır. Formülde fosfolipid yapıda omega-3, kolin ve astaksantin bulunur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Her kapsülde 500 mg krill yağı bulunur.</li><li>Fosfolipid, omega-3 (EPA ve DHA), kolin ve astaksantin içerir.</li><li>Ambalajda 30 yumuşak kapsül bulunur.</li><li>Önerilen günlük kullanım miktarı aşılmamalıdır.</li><li>Serin ve kuru yerde, çocukların erişemeyeceği yerde saklanmalıdır.</li></ul><h2>İçerik</h2><p>Bir kapsülde: krill yağı 500 mg, fosfolipid 280 mg, omega-3 135 mg (EPA 75 mg, DHA 35 mg), kolin 35 mg, astaksantin 42,5 µg.</p><h2>Nasıl Kullanılır?</h2><p>Günde 2 yumuşak kapsül, tok karnına alınması önerilir. Önerilen günlük miktarı aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya düzenli ilaç kullanıyorsanız hekiminize danışın. Kabuklu deniz ürünlerine alerjisi olanlar kullanmamalıdır. Çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Günde kaç kapsül kullanılır?</strong><br>Günde 2 yumuşak kapsül, tok karnına önerilir.</p><p><strong>Her kapsülde ne kadar krill yağı var?</strong><br>Her kapsülde 500 mg krill yağı bulunur.</p><p><strong>Takviye edici gıda ilaç mıdır?</strong><br></p><p>Krilom Ultra Krill Oil 30 Yumuşak Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01406]]></Product_code>
@@ -52172,6 +52804,35 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01485]]></Product_code>
+<Barcode>4030571008071</Barcode>
+<Name><![CDATA[Recugel Göz Jeli 10 gr]]></Name>
+<Brand><![CDATA[Bausch Lomb]]></Brand>
+<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
+<category><![CDATA[Göz Bakımı]]></category>
+<subCategory><![CDATA[Göz Damlası]]></subCategory>
+<Tax>10</Tax>
+<Stock>8</Stock>
+<Miad>2027-12-01</Miad>
+<Price>153.00</Price>
+<Price2>268.00</Price2>
+<Price3>268.00</Price3>
+<Price4>273.61</Price4>
+<Price5>265.63</Price5>
+<Price6>264.62</Price6>
+<Price7>405.00</Price7>
+<Price8>436.92</Price8>
+<Price9>264.62</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000H0G7GV</HepsiburadaSku>
+<SaticiStokKodu>4030571008071</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/recugel-goz-jeli-10-gr-12781.webp</Image1>
+<Description><![CDATA[<section><p><strong>Recugel Göz Jeli 10 gr</strong>, dekspantenol (provitamin B5) ve karbomer içeren, 10 gramlık tüpte sunulan yoğun kıvamlı bir göz jelidir. Göz yüzeyine uygulanır; viskoz yapısı sayesinde göz yüzeyinde uzun süre kalır ve gece kullanımına da uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Dekspantenol (provitamin B5) içerir</li><li>Karbomer bazlı jel formundadır</li><li>Göz yüzeyini nemlendirmeye yardımcı olur</li><li>Yoğun kıvamı sayesinde göz yüzeyinde daha uzun süre kalır</li><li>Gece kullanımına uygundur</li><li>10 gramlık tüp ambalajda sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Ellerinizi yıkayın. Alt göz kapağınızı hafifçe aşağı çekerek ambalajda belirtilen miktarda jeli göz içine uygulayın ve gözünüzü birkaç kez kırpın. Tüpün ucunu göze ya da başka bir yüzeye değdirmeyin; kullanımdan sonra kapağını kapatın.</p>
+<p>Uygulama sıklığı ve saklama koşullarını <a href="https://www.farmaneva.com/recugel-kullanim-bilgisi">Recugel kullanım bilgisi</a> yazımızda bulabilirsiniz.</p>
+<h2>Uyarılar</h2><p>Kişiye özeldir; başkasıyla paylaşılmamalıdır. Kontakt lens kullanıyorsanız uygulamadan önce lensleri çıkarın. Uygulamadan sonra kısa süreli görme bulanıklığı olabilir; geçene kadar araç kullanmayın. Gözde kızarıklık, batma ya da görmede değişiklik sürerse kullanımı bırakıp hekiminize danışın. Açıldıktan sonra ambalajda belirtilen süre içinde bitirin. Çocukların erişemeyeceği yerde saklayın.</p><p>Recugel Göz Jeli 10 gr ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01487]]></Product_code>
 <Barcode>4607152730333-4</Barcode>
 <Name><![CDATA[Rocs Baby 0-3 Yaş Diş Fırçası]]></Name>
@@ -53713,7 +54374,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>101</Stock>
+<Stock>100</Stock>
 <Miad>2028-08-01</Miad>
 <Price>433.50</Price>
 <Price2>554.64</Price2>
@@ -54307,7 +54968,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Organik & Doğal]]></category>
 <Tax>20</Tax>
-<Stock>33</Stock>
+<Stock>34</Stock>
 <Miad>2029-10-01</Miad>
 <Price>175.01</Price>
 <Price2>247.50</Price2>
@@ -57067,7 +57728,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>20</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -57466,7 +58127,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>16</Stock>
+<Stock>20</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -60586,6 +61247,35 @@
 <Image3>https://www.farmaneva.com/uploads/urunler/850081345329-2_q8jqn.webp</Image3>
 <Image4>https://www.farmaneva.com/uploads/urunler/850081345329-3_micm0.webp</Image4>
 <Description><![CDATA[<section><p><strong>Ocean L-Teanin 200 mg 30 Kapsül</strong>, her kapsülünde 200 mg L-teanin bulunan bir takviye edici gıdadır. Günlük beslenmesine bu amino asidi eklemek isteyen yetişkinler için hazırlanmıştır. 30 kapsüllük ambalajıyla günde 1 kapsül kullanımda bir aylık kullanıma uygundur.</p><h2>Ocean L-Teanin 200 mg Özellikleri</h2><ul><li>30 kapsüllük ambalajda sunulur.</li><li>Her kapsülde 200 mg L-teanin bulunur.</li><li>L-teanin, yeşil çay yapraklarında doğal olarak bulunan bir amino asittir.</li><li>Vcaps bitkisel kapsül teknolojisi kullanılmıştır; kapsül kabuğu hidroksipropil metil selülozdur.</li><li>Yardımcı maddeler patates nişastası, maltodekstrin ve yağ asitlerinin magnezyum tuzlarıdır.</li><li>Günde 1 kapsül kullanımla bir ay yeter.</li><li>Tek bileşenli, sade bir formüldür.</li><li>Üretici Orzax'tır; menşei Türkiye'dir.</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler için önerilen günlük miktar, yemeklerle birlikte günde 1 kapsüldür. Ambalaj üzerindeki talimata uyun; farklı bir kullanım için hekiminize veya eczacınıza danışın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayın. Normal beslenmenin yerini tutmaz. Hastalığınız varsa veya ilaç kullanıyorsanız hekime danışın. Çocukların erişemeyeceği yerde, 25 °C'nin altında, serin ve kuru ortamda saklayın.</p><p>L-teanin içeren bir takviye arayanlar Ocean L-Teanin 200 mg 30 Kapsül'ü Farmaneva'da bulabilir.</p></section><h3>Takviye İçeriği</h3><p>L-Teanin 200 mg</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV01752]]></Product_code>
+<Barcode>8697595873786</Barcode>
+<Name><![CDATA[Ocean Microfer 60 Kapsül]]></Name>
+<Brand><![CDATA[Ocean]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Demir]]></subCategory>
+<Tax>1</Tax>
+<Stock>6</Stock>
+<Miad>2029-04-01</Miad>
+<Price>670.00</Price>
+<Price2>750.00</Price2>
+<Price3>750.00</Price3>
+<Price4>876.54</Price4>
+<Price5>867.56</Price5>
+<Price6>850.64</Price6>
+<Price7>1050.00</Price7>
+<Price8>1050.00</Price8>
+<Price9>850.64</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000IRC1QH</HepsiburadaSku>
+<SaticiStokKodu>FRMNV01752</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/ocean-microfer-60-kapsul-11977.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8697595873786-1_v33ae.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8697595873786-2_jemtb.webp</Image3>
+<Description><![CDATA[<section><p><strong>Ocean Microfer 60 Kapsül</strong>, kapsül başına 17 mg demir ve 80 mg C vitamini içeren bir takviye edici gıdadır. 60 kapsüllük ambalajda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Her kapsülde 17 mg demir (demir pirofosfat) bulunur.</li><li>Her kapsülde 80 mg C vitamini bulunur.</li><li>60 kapsüllük ambalajda sunulur.</li><li>Önerilen günlük kullanım miktarı aşılmamalıdır.</li><li>Serin ve kuru yerde, çocukların erişemeyeceği yerde saklanmalıdır.</li></ul><h2>İçerik</h2><p>Kapsül başına: demir 17 mg, C vitamini 80 mg. Demir kaynağı demir pirofosfattır. Tam içerik için ambalaja bakın.</p><h2>Nasıl Kullanılır?</h2><p>Önerilen günlük miktar, 11 yaş ve üzeri için 1 kapsüldür. Önerilen günlük dozu aşmayın; kesin kullanım için ambalajdaki talimatı izleyin.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük dozu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışın. Serin ve kuru yerde, çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Kapsülde ne kadar demir var?</strong><br>Her kapsülde 17 mg demir ve 80 mg C vitamini bulunur.</p><p><strong>Günde kaç kapsül alınır?</strong><br>11 yaş ve üzeri için önerilen miktar günde 1 kapsüldür.</p><p><strong>Kutuda kaç kapsül var?</strong><br>60 kapsül bulunur.</p><p>Ocean Microfer 60 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV01753]]></Product_code>
@@ -65612,7 +66302,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>46</Stock>
+<Stock>47</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -66807,7 +67497,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>55</Stock>
+<Stock>57</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -69520,6 +70210,55 @@
 <Description><![CDATA[<section><p><strong>Suda Vitamin B12 Dil Alt&#305; Sprey 10 ml</strong>, metilkobalamin formunda vitamin B12 i&#231;eren, dil alt&#305;na p&#252;sk&#252;rt&#252;lerek kullan&#305;lan sprey formunda takviye edici g&#305;dad&#305;r. Tablet veya kaps&#252;l yutmak yerine pratik bir sprey formu tercih eden yeti&#351;kinler i&#231;in haz&#305;rlanm&#305;&#351;t&#305;r.</p><h2>Suda Vitamin B12 Dil Alt&#305; Sprey &#214;zellikleri</h2><ul><li>Her 1 p&#252;sk&#252;rtmede (1 puf, 0,14 ml) 1000 &#181;g vitamin B12 bulunur.</li><li>Vitamin B12, metilkobalamin formunda kullan&#305;lm&#305;&#351;t&#305;r.</li><li>Ham madde olarak patentli Mecobal Active metilkobalamin yer al&#305;r.</li><li>Dil alt&#305;na uygulanan sprey formundad&#305;r; tablet veya kaps&#252;l yutmay&#305; gerektirmez.</li><li>Ambalaj &#252;zerindeki bilgiye g&#246;re tatland&#305;r&#305;c&#305; ve renklendirici i&#231;ermez.</li><li>G&#252;nl&#252;k doz 1 puftur; &#351;i&#351;ede yakla&#351;&#305;k 66 puf bulunur.</li><li>Kutuda 10 ml sprey &#351;i&#351;e bulunur.</li><li>T&#252;rk G&#305;da Kodeksi Takviye Edici G&#305;dalar Tebli&#287;i'ne uygun olarak &#252;retilmi&#351;tir; takviye edici g&#305;da onay numaras&#305; 012067-03.12.2021'dir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>4-10 ya&#351; grubu ve &#252;zeri ile yeti&#351;kinlerin g&#252;nde 1 puf dil alt&#305;na p&#252;sk&#252;rtmesi ve 45 saniye bekledikten sonra yutarak t&#252;ketmesi tavsiye edilir. Bir &#351;i&#351;e g&#252;nde 1 puf kullan&#305;mda yakla&#351;&#305;k 66 g&#252;n yeterlidir.</p><h2>Uyar&#305;lar</h2><p>Tavsiye edilen g&#252;nl&#252;k porsiyon miktar&#305; 1 puftur; bu miktar&#305; a&#351;may&#305;n. Hamilelik ve emzirme d&#246;neminde, d&#252;zenli ila&#231; kullan&#305;m&#305; olan durumlarda doktorunuza dan&#305;&#351;&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde, serin ve kuru ortamda saklay&#305;n; do&#287;rudan g&#252;ne&#351; &#305;&#351;&#305;&#287;&#305;na maruz b&#305;rakmay&#305;n. Tavsiye edilen t&#252;ketim tarihi ve parti numaras&#305; ambalaj &#252;zerindedir. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez; ila&#231; de&#287;ildir.</p><p>Suda Vitamin B12 Dil Alt&#305; Sprey 10 ml'yi Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye &#304;&#231;eri&#287;i</h3><p>Vitamin B12 (metilkobalamin) 1000 &#181;g</p><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV02032]]></Product_code>
+<Barcode>8681571357896</Barcode>
+<Name><![CDATA[Suda Vitamin Berberine Plus 30 Kapsül]]></Name>
+<Brand><![CDATA[Suda Vitamin]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Bitkisel Ürünler]]></category>
+<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
+<Tax>1</Tax>
+<Stock>10</Stock>
+<Miad>2029-08-01</Miad>
+<Price>255.00</Price>
+<Price2>410.00</Price2>
+<Price3>410.00</Price3>
+<Price4>463.28</Price4>
+<Price5>455.55</Price5>
+<Price6>449.59</Price6>
+<Price7>683.44</Price7>
+<Price8>639.78</Price8>
+<Price9>449.59</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000OOZP69</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02032</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8681571357896-0_2omez.webp</Image1>
+<Description><![CDATA[<p><strong>Suda Vitamin Berberine Plus 30 Kaps&uuml;l</strong>, karamuk (Berberis vulgaris) ekstresini alfa lipoik asit ve krom pikolinat ile bir araya getiren bitkisel kaps&uuml;l formunda takviye edici gıdadır. G&uuml;nde tek kaps&uuml;l ile kullanılan pratik bir form&uuml;l arayan yetişkinler i&ccedil;in hazırlanmıştır.</p>
+
+<h2>Suda Vitamin Berberine Plus &Ouml;zellikleri</h2>
+
+<ul>
+	<li>Bir kaps&uuml;lde 500 mg karamuk ekstresi (berberine extract) bulunur.</li>
+	<li>Kaps&uuml;l başına 25 mg alfa lipoik asit i&ccedil;erir.</li>
+	<li>Her kaps&uuml;lde krom pikolinat formunda 100 &micro;g krom yer alır.</li>
+	<li>Bitkisel bazlı (hidroksipropil metil sel&uuml;loz) Vcaps kaps&uuml;l kullanılmıştır.</li>
+	<li>G&uuml;nde 1 kaps&uuml;l kullanım i&ccedil;in hazırlanmış tek doz form&uuml;ld&uuml;r.</li>
+	<li>Kutuda 30 bitkisel kaps&uuml;l bulunur; net miktar 25,5 g&#39;dır.</li>
+	<li>T&uuml;rk Gıda Kodeksi Takviye Edici Gıdalar Tebliği&#39;ne uygun olarak &uuml;retilmiştir; takviye edici gıda onay numarası 014309-12.08.2022&#39;dir.</li>
+</ul>
+
+<h2>Nasıl Kullanılır?</h2>
+
+<p>Yetişkinlerin g&uuml;nde 1 bitkisel kaps&uuml;l t&uuml;ketmesi tavsiye edilir. Kaps&uuml;l bir bardak su ile yutularak alınabilir. Bir kutu 30 g&uuml;nl&uuml;k kullanım i&ccedil;in yeterlidir.</p>
+
+<h2>Uyarılar</h2>
+
+<p>Tavsiye edilen g&uuml;nl&uuml;k porsiyon miktarını aşmayın. Hamilelik ve emzirme d&ouml;neminde, d&uuml;zenli ila&ccedil; kullanımı olan durumlarda doktorunuza danışın. S&uuml;t, soya, yumurta, kereviz, gluten i&ccedil;eren tahıllar ve hardal işleyen tesislerde &uuml;retilmiştir; iz miktarda bulaşma olabilir. &Ccedil;ocukların ulaşamayacağı yerde, oda sıcaklığında, serin ve kuru ortamda saklayın; doğrudan g&uuml;neş ışığına maruz bırakmayın. Takviye edici gıdalar normal beslenmenin yerine ge&ccedil;mez; ila&ccedil; değildir.</p>
+
+<p>Suda Vitamin Berberine Plus 30 Kaps&uuml;l&#39;&uuml; Farmaneva&#39;da bulabilirsiniz.</p><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV02033]]></Product_code>
 <Barcode>8681571352044</Barcode>
 <Name><![CDATA[Suda Vitamin Calcium Magnesium Zinc Plus Vitamin D3/K2 100 Tablet]]></Name>
@@ -69882,6 +70621,33 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/8683655089600-1_ndmv5.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/8683655089600-2_7r87g.webp</Image3>
 <Description><![CDATA[<section><p><strong>Voonka Collagen Bonafix 50 ml x 30 Shot</strong>, 10.000 mg hidrolize Tip I ve III kolajen ile 40 mg doğası değiştirilmemiş Tip II kolajeni; metilsülfonilmetan, kondroitin sülfat, glikozamin sülfat, hyaluronik asit, akgünlük ekstresi ve vitamin-mineral ile bir araya getiren, karışık meyve aromalı içilebilir takviye edici gıdadır. </p><h2>Öne Çıkan Özellikler</h2><ul><li>Bir şişede 10 g hidrolize kolajen bulunur.</li><li>Her şişe 300 mg C vitamini ve 300 mg metilsülfonilmetan (MSM) içerir.</li><li>200 mg kondroitin sülfat ve 200 mg glikozamin sülfat içerir.</li><li>120 mg hyaluronik asit ve 40 mg doğası değiştirilmemiş Tip II kolajen yer alır.</li><li>50 mg akgünlük ekstresi (Boswellia serrata, reçine ekstresi) içerir.</li><li>5 mg çinko, 50 µg K2 vitamini ve 25 µg D3 vitamini içerir.</li><li>Karışık meyve aromalı, içilmeye hazır 50 ml'lik şişelerdir.</li><li>Kutuda 30 adet 50 ml şişe bulunur; günde 1 şişe ile 30 günlük kullanım sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 şişe tüketilmesi tavsiye edilir.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük miktar aşılmamalıdır. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. Serin ve kuru yerde saklayın, çocukların ulaşamayacağı yerde muhafaza edin.</p><p>Voonka Collagen Bonafix 50 ml x 30 Shot ürününü Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye İçeriği</h3><p>Hidrolize kolajen 10 g, C vitamini 300 mg, MSM 300 mg, Kondroitin sülfat 200 mg, Glukozamin sülfat 200 mg, Hyaluronik asit 120 mg, Akgünlük (Boswellia serrata) ekstresi 50 mg, Doğası değiştirilmemiş Tip II kolajen 40 mg, Çinko 5 mg, K2 vitamini 50 µg, D3 vitamini 25 µg</p><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02046]]></Product_code>
+<Barcode>8683655089983</Barcode>
+<Name><![CDATA[Voonka Collagen Multi 90 Tablet]]></Name>
+<Brand><![CDATA[Voonka]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Kolajen]]></category>
+<Tax>1</Tax>
+<Stock>1</Stock>
+<Miad>2029-09-01</Miad>
+<Price>270.00</Price>
+<Price2>415.00</Price2>
+<Price3>415.00</Price3>
+<Price4>323.99</Price4>
+<Price5>323.99</Price5>
+<Price6>323.99</Price6>
+<Price7>499.00</Price7>
+<Price8>499.00</Price8>
+<Price9>323.99</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8683655089983</HepsiburadaSku>
+<SaticiStokKodu>8683655089983</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8683655089983-0_hbqdz.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8683655089983-1_7nh7g.webp</Image2>
+<Description><![CDATA[<section><p><strong>Voonka Collagen Multi 90 Tablet</strong>, hidrolize kolajen, hyaluronik asit ve elastini vitamin ve minerallerle bir araya getiren tablet formunda bir takviye edici gıdadır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Hidrolize kolajen Tip I, II ve III içerir.</li><li>Hyaluronik asit ve hidrolize elastin içerir.</li><li>Resveratrol içerir.</li><li>C vitamini, biotin, çinko, bakır ve selenyum içerir.</li><li>Kutuda 90 tablet bulunur.</li><li>Voonka markasıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve zamanı için ambalaj üzerindeki öneriye uyun. Tableti bir bardak su ile yutun. Ürünü her gün benzer saatlerde kullanmak takibi kolaylaştırır; unutulan dozu telafi etmek için miktarı artırmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük dozu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Çocukların erişemeyeceği yerde, oda sıcaklığında, serin ve kuru ortamda saklayın.</p><p>Ayrıntılı bileşen miktarları ve günlük porsiyon bilgisi ambalaj etiketinde yer alır. Voonka Collagen Multi 90 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02047]]></Product_code>
@@ -71657,7 +72423,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2029-04-01</Miad>
 <Price>144.41</Price>
 <Price2>211.14</Price2>
@@ -71769,7 +72535,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Form & Diyet]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2029-07-01</Miad>
 <Price>637.41</Price>
 <Price2>767.79</Price2>
@@ -72263,7 +73029,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>201</Stock>
+<Stock>199</Stock>
 <Miad>2029-04-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -72563,8 +73329,8 @@
 <Price8>925.38</Price8>
 <Price9>645.23</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8690723090246</HepsiburadaSku>
-<SaticiStokKodu>8690723090246</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VAOLCI</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02137</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8690723090246-0_55cil.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8690723090246-1_nkuy4.jpg</Image2>
@@ -73330,7 +74096,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad>2029-06-01</Miad>
 <Price>144.41</Price>
 <Price2>211.14</Price2>
@@ -73441,7 +74207,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2030-10-01</Miad>
 <Price>488.66</Price>
 <Price2>620.19</Price2>
@@ -73861,9 +74627,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>128.53</Price>
-<Price2>169.68</Price2>
-<Price3>169.68</Price3>
+<Price>128.52</Price>
+<Price2>169.67</Price2>
+<Price3>169.67</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74107,7 +74873,7 @@
 <Product>
 <Product_code><![CDATA[CC21-8680702300121]]></Product_code>
 <Barcode>8680702300121</Barcode>
-<Name><![CDATA[Apexis Kids Vitamin Ahududu ve Çilek Aromalı 20 Efervesan Tablet]]></Name>
+<Name><![CDATA[Apexis Kids Vitamin Ahududu ve Çilek Aromalı 20+2 Efervesan Tablet]]></Name>
 <Brand><![CDATA[Apexis]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
@@ -74278,7 +75044,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>338</Stock>
+<Stock>335</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -74386,7 +75152,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>214</Stock>
+<Stock>179</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -74440,7 +75206,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>121</Stock>
+<Stock>119</Stock>
 <Miad></Miad>
 <Price>263.38</Price>
 <Price2>331.63</Price2>
@@ -74782,9 +75548,9 @@
 <Tax>1</Tax>
 <Stock>73</Stock>
 <Miad></Miad>
-<Price>636.14</Price>
-<Price2>740.25</Price2>
-<Price3>740.25</Price3>
+<Price>636.16</Price>
+<Price2>740.27</Price2>
+<Price3>740.27</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74866,9 +75632,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>218.68</Price>
-<Price2>280.52</Price2>
-<Price3>280.52</Price3>
+<Price>217.69</Price>
+<Price2>279.39</Price2>
+<Price3>279.39</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76057,7 +76823,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>281</Stock>
+<Stock>279</Stock>
 <Miad></Miad>
 <Price>635.17</Price>
 <Price2>739.16</Price2>
@@ -76085,7 +76851,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>46</Stock>
+<Stock>22</Stock>
 <Miad></Miad>
 <Price>774.33</Price>
 <Price2>895.58</Price2>
@@ -76251,7 +77017,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>20</Tax>
-<Stock>498</Stock>
+<Stock>495</Stock>
 <Miad></Miad>
 <Price>516.88</Price>
 <Price2>621.50</Price2>
@@ -76304,7 +77070,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>20</Tax>
-<Stock>202</Stock>
+<Stock>200</Stock>
 <Miad></Miad>
 <Price>293.23</Price>
 <Price2>365.77</Price2>
@@ -76330,7 +77096,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>20</Tax>
-<Stock>196</Stock>
+<Stock>195</Stock>
 <Miad></Miad>
 <Price>292.19</Price>
 <Price2>364.58</Price2>
@@ -77080,7 +77846,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>331</Stock>
+<Stock>307</Stock>
 <Miad></Miad>
 <Price>261.62</Price>
 <Price2>319.28</Price2>
@@ -77390,7 +78156,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>189</Stock>
+<Stock>187</Stock>
 <Miad></Miad>
 <Price>352.87</Price>
 <Price2>421.85</Price2>
@@ -77837,7 +78603,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>37</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>2275.27</Price>
 <Price2>2582.66</Price2>
@@ -78112,7 +78878,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>81</Stock>
+<Stock>78</Stock>
 <Miad></Miad>
 <Price>283.95</Price>
 <Price2>355.16</Price2>
@@ -78338,7 +79104,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>69</Stock>
+<Stock>68</Stock>
 <Miad></Miad>
 <Price>128.92</Price>
 <Price2>177.89</Price2>
@@ -79456,11 +80222,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>11</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
-<Price>106.87</Price>
-<Price2>148.78</Price2>
-<Price3>148.78</Price3>
+<Price>106.80</Price>
+<Price2>148.70</Price2>
+<Price3>148.70</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80015,7 +80781,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>259</Stock>
+<Stock>253</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
@@ -80495,7 +81261,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>129</Stock>
+<Stock>117</Stock>
 <Miad></Miad>
 <Price>400.58</Price>
 <Price2>475.47</Price2>
@@ -80691,9 +81457,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>19.32</Price>
-<Price2>49.58</Price2>
-<Price3>49.58</Price3>
+<Price>19.30</Price>
+<Price2>49.55</Price2>
+<Price3>49.55</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81202,7 +81968,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>277</Stock>
+<Stock>276</Stock>
 <Miad></Miad>
 <Price>234.02</Price>
 <Price2>288.26</Price2>
@@ -81487,8 +82253,8 @@
 <Price8>147.27</Price8>
 <Price9>55.07</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8690605031404</HepsiburadaSku>
-<SaticiStokKodu>8690605031404</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VB7DV2</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02217</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8690605031404-0_xmp8f.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Dalin Hassas Ciltler &#304;&#231;in Bebek Sabunu 100 gr</strong> Dalin'in bebeklerin hassas cildi i&#231;in haz&#305;rlad&#305;&#287;&#305;, g&#252;nl&#252;k banyoda kullan&#305;lan 100 gr kal&#305;p sabunudur.</p><h2>&#220;r&#252;n &#214;zellikleri</h2><ul><li>Hassas ciltler i&#231;in geli&#351;tirilmi&#351; bebek sabunudur.</li><li>Alkol ve paraben i&#231;ermez.</li><li>Yumu&#351;akl&#305;k y&#246;n&#252;nden klinik olarak test edilmi&#351;tir.</li><li>Hipoalerjenik form&#252;l olarak tan&#305;t&#305;l&#305;r.</li><li>Kolay durulanan, k&#246;p&#252;ren sabun yap&#305;s&#305;.</li><li>Kendine &#246;zg&#252; hafif kokuludur.</li><li>G&#252;nl&#252;k banyoda g&#252;venle kullan&#305;labilir.</li><li>100 gr kal&#305;p sabun ambalaj&#305;ndad&#305;r.</li></ul><h2>Neden Farmaneva?</h2><p>Farmaneva'da &#252;r&#252;nler orijinal ve &#252;retici ambalaj&#305;nda sunulur. &#220;r&#252;n bilgileri, i&#231;erik ve kullan&#305;m ayr&#305;nt&#305;lar&#305; ambalaj &#252;zerindeki bilgilerle birlikte de&#287;erlendirilmelidir. Sipari&#351;iniz &#246;zenle paketlenir ve h&#305;zl&#305; &#351;ekilde kargoya verilir; &#252;r&#252;nle ilgili sorular&#305;n&#305;z i&#231;in m&#252;&#351;teri hizmetlerimize ula&#351;abilirsiniz.</p><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Bebe&#287;inizin &#305;slak cildine uygulayarak k&#246;p&#252;rt&#252;n ve iyice durulay&#305;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca harici kullan&#305;m i&#231;indir. G&#246;zle temas&#305;nda bol suyla durulay&#305;n. Bebekleri banyoda yaln&#305;z b&#305;rakmay&#305;n. &#304;&#231;erikteki maddelerden birine hassasiyet olmas&#305; halinde kullanmay&#305;n. Serin ve kuru yerde saklay&#305;n.</p><p>Dalin Hassas Ciltler &#304;&#231;in Bebek Sabunu 100 gr Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
@@ -82030,8 +82796,8 @@
 <Price8>360.83</Price8>
 <Price9>180.46</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8691685020722</HepsiburadaSku>
-<SaticiStokKodu>8691685020722</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VATGWO</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02240</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8691685020722-0_3f9kj.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8691685020722-1_y1v5i.jpg</Image2>
@@ -82058,8 +82824,8 @@
 <Price8>560.68</Price8>
 <Price9>337.30</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8691685017579</HepsiburadaSku>
-<SaticiStokKodu>8691685017579</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VB341E</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02241</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8691685017579-0_lzkge.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8691685017579-1_ggeoq.jpg</Image2>
@@ -82074,7 +82840,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>139.40</Price>
 <Price2>205.19</Price2>
@@ -82086,8 +82852,8 @@
 <Price8>366.08</Price8>
 <Price9>184.89</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8691685006368</HepsiburadaSku>
-<SaticiStokKodu>8691685006368</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VB43M9</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02242</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8691685006368-0_arb3b.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8691685006368-1_uku0u.jpg</Image2>
@@ -82851,8 +83617,8 @@
 <Price8>1868.16</Price8>
 <Price9>1485.51</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>6959989100628</HepsiburadaSku>
-<SaticiStokKodu>6959989100628</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VAPI6C</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02270</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/6959989100628-0_qua8s.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/6959989100628-1_q5bce.jpg</Image2>
@@ -85137,6 +85903,33 @@
 <Description><![CDATA[<section><p><strong>VeNatura Çinko Asetat 30 Pastil</strong>, çinko asetat içeren, çilek aromalı pastil formunda bir takviye edici gıdadır. Kutuda 30 pastil bulunur; her pastil 15 mg çinko sağlar.</p><h2>VeNatura Çinko Asetat 30 Pastil Özellikleri</h2><ul><li>30 pastillik kutu</li><li>1 pastilde 15 mg çinko bulunur</li><li>15 mg çinko, beslenme referans değerinin %150'sidir</li><li>Çinko kaynağı çinko asetat dihidrattır</li><li>Çilek ve mentol aroması içerir</li><li>Tatlandırıcı olarak sorbitol, mannitol ve stevia kullanılır</li><li>Pastil formu sayesinde susuz tüketilebilir</li><li>11 yaş ve üzeri bireyler içindir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 pastil alınması önerilir. Pastili ağızda yavaşça eriterek tüketebilirsiniz.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük miktarı aşmayınız. Takviye edici gıdalar normal beslenmenin yerine geçemez. Aşırı tüketimi laksatif etki gösterebilir. Hamilelik ve emzirme döneminde ya da hastalık ve ilaç kullanımı durumunda doktorunuza danışınız. İlaç değildir. Çocukların ulaşamayacağı yerde, 25 °C altında saklayınız. Kullanmadan önce ambalaj üzerindeki açıklamaları okuyunuz, son tüketim tarihini kontrol ediniz ve ürünü orijinal ambalajında muhafaza ediniz.</p><h2>Sık Sorulan Sorular</h2><h3>VeNatura Çinko Asetat bir pastilde kaç mg çinko var?</h3><p>Her pastilde 15 mg çinko bulunur; bu, beslenme referans değerinin %150'sidir. Kutuda 30 pastil vardır.</p><h3>VeNatura Çinko Asetat pastil nasıl kullanılır?</h3><p>Günde 1 pastil önerilir. Pastil suya gerek olmadan ağızda yavaşça eritilir; günlük miktar aşılmamalıdır.</p><h3>VeNatura Çinko Asetat kimler için uygundur?</h3><p>11 yaş ve üzeri bireyler içindir. Hamilelik, emzirme ya da ilaç kullanımı durumunda önce doktora danışılmalıdır.</p><p>Beslenmesine pastil formunda çinko eklemek isteyenler ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV02349]]></Product_code>
+<Barcode>8684736020000</Barcode>
+<Name><![CDATA[HHS A Plus L-Karnitin Lepidyum İçeren 30 Kapsül]]></Name>
+<Brand><![CDATA[Hhs]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Bitkisel Ürünler]]></category>
+<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
+<Tax>1</Tax>
+<Stock>44</Stock>
+<Miad>2029-07-01</Miad>
+<Price>650.00</Price>
+<Price2>827.00</Price2>
+<Price3>827.00</Price3>
+<Price4>825.00</Price4>
+<Price5>825.00</Price5>
+<Price6>825.00</Price6>
+<Price7>1094.18</Price7>
+<Price8>1038.96</Price8>
+<Price9>829.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8684736020000</HepsiburadaSku>
+<SaticiStokKodu>8684736020000</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-plus-l-karnitin-lepidyum-iceren-30-kapsul-57731.jpg</Image1>
+<Description><![CDATA[<section><p><strong>HHS A Plus L-Karnitin Lepidyum &#304;&#231;eren 30 Kaps&#252;l</strong>, L-karnitin ve lepidyum ekstresini C vitamini, likopen ve bitkisel bile&#351;enlerle bir araya getiren kaps&#252;l formunda bir takviye edici g&#305;dad&#305;r. Cam &#351;i&#351;ede 30 kaps&#252;l olarak sunulur.</p><h2>HHS A Plus L-Karnitin Lepidyum &#304;&#231;eren 30 Kaps&#252;l &#214;zellikleri</h2><ul><li>30 kaps&#252;l, takviye edici g&#305;da</li><li>1 kaps&#252;lde 54,4 mg L-karnitin ve 31,1 mg lepidyum ekstresi</li><li>1 kaps&#252;lde 149,5 mg garsinya ekstresi ve 13 mg C vitamini</li><li>34 mg meyan k&#246;k&#252;, 29,3 mg zencefil, 26,6 mg ye&#351;il &#231;ay</li><li>21,7 mg likopen ve 20,4 mg bu&#287;day &#231;imi</li><li>Kaps&#252;l yap&#305;s&#305;nda hidroksipropil metil sel&#252;loz (E464)</li><li>G&#252;nde 1 kaps&#252;l kullan&#305;m</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Kahvalt&#305;dan yar&#305;m saat &#246;nce ya da 1 saat sonra g&#252;nde 1 kaps&#252;l&#252;n bol su ile al&#305;nmas&#305; &#246;nerilir.</p><h2>Uyar&#305;lar</h2><p>Tavsiye edilen g&#252;nl&#252;k kullan&#305;m miktar&#305;n&#305; a&#351;may&#305;n&#305;z. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;emez. Hamilelik ve emzirme d&#246;neminde kullan&#305;lmamal&#305;d&#305;r. Hastal&#305;k ya da ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n&#305;z. &#304;la&#231; de&#287;ildir. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde, oda s&#305;cakl&#305;&#287;&#305;nda saklay&#305;n&#305;z.</p><p>L-karnitin ve lepidyum i&#231;eren kaps&#252;l arayanlar &#252;r&#252;n&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[CC21-637740949414]]></Product_code>
 <Barcode>637740949414</Barcode>
 <Name><![CDATA[Blistex Agave Rescue Dudak Koruyucu 3,7 gr]]></Name>
@@ -85654,8 +86447,8 @@
 <Price8>1969.54</Price8>
 <Price9>1612.32</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680133003677</HepsiburadaSku>
-<SaticiStokKodu>8680133003677</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VAP01F</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02354</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680133003677-0_8a2m6.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8680133003677-1_h18kj.jpg</Image2>
@@ -85727,7 +86520,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>596.39</Price>
 <Price2>712.41</Price2>
@@ -86101,8 +86894,8 @@
 <Price8>979.92</Price8>
 <Price9>747.01</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8697595871430</HepsiburadaSku>
-<SaticiStokKodu>8697595871430</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VB77YP</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02363</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8697595871430-0_i1ohp.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8697595871430-1_d9ydq.jpg</Image2>
@@ -86129,8 +86922,8 @@
 <Price8>453.01</Price8>
 <Price9>258.29</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512656678</HepsiburadaSku>
-<SaticiStokKodu>8680512656678</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VARM9C</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02364</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680512656678-0_z26cv.webp</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/8680512656678-1_kb7w6.webp</Image2>
@@ -86157,11 +86950,41 @@
 <Price8>459.32</Price8>
 <Price9>301.39</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512660446</HepsiburadaSku>
-<SaticiStokKodu>8680512660446</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VAQRR6</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02365</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680512660446-0_ly32n.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, erkeklere &#246;zel &#231;ok bile&#351;enli tablet formundaki takviye edici g&#305;da ile seyahat boyu &#351;ampuan&#305; bir arada sunan settir. Kutuda 30 tablet bulunur; hediye olarak 100 ml erkeklere &#246;zel multivitamin &#351;ampuan verilir.</p><h2>Bioxcin Men Hair Set &#214;zellikleri</h2><ul><li>Sette 30 tablet ve 100 ml seyahat boy &#351;ampuan bulunur.</li><li>Ambalaj&#305;nda 21 vitamin, mineral ve bitkisel kompleks ibaresi yer al&#305;r.</li><li>Tablet ba&#351;&#305;na 150 mg hidrolize keratin ve 50 mg L-arjinin i&#231;erir.</li><li>Is&#305;rgan k&#246;k&#252; ve c&#252;ce palmiye ekstresi ile L-sistein, L-karnitin i&#231;erir.</li><li>Tablet ba&#351;&#305;na 2500 mcg biotin ve 10 mg &#231;inko i&#231;erir.</li><li>Yeti&#351;kinler i&#231;in takviye edici g&#305;dad&#305;r.</li><li>Hediye &#351;ampuan erkeklere &#246;zel multivitamin &#351;ampuand&#305;r.</li><li>Seyahat boyu &#351;ampuan &#231;antada kolayca ta&#351;&#305;n&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Yeti&#351;kinler i&#231;in &#246;nerilen kullan&#305;m g&#252;nde 1 tablettir; yemekle birlikte veya yemekten sonra, &#231;i&#287;nenmeden bol suyla al&#305;n&#305;r. &#350;ampuan&#305; ambalaj&#305;ndaki talimata g&#246;re kullan&#305;n ve g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. Hamilelik, emzirme, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Serin ve kuru yerde, &#231;ocuklar&#305;n eri&#351;emeyece&#287;i &#351;ekilde saklay&#305;n. &#350;ampuan&#305;n g&#246;zle temas&#305;nda bol suyla durulay&#305;n.</p><p>Erkeklere &#246;zel tablet ve &#351;ampuan&#305; tek sette arayanlar Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli'&#305; Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02366]]></Product_code>
+<Barcode>8683060590029</Barcode>
+<Name><![CDATA[Enterogermina Minies Comfort Probiyotik Damla 8 ml]]></Name>
+<Brand><![CDATA[Enterogermina]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Probiyotik]]></category>
+<Tax>1</Tax>
+<Stock>19</Stock>
+<Miad>2028-02-01</Miad>
+<Price>330.00</Price>
+<Price2>400.00</Price2>
+<Price3>400.00</Price3>
+<Price4>413.99</Price4>
+<Price5>413.99</Price5>
+<Price6>413.99</Price6>
+<Price7>635.07</Price7>
+<Price8>592.78</Price8>
+<Price9>413.99</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000VEPN5Y</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02366</SaticiStokKodu>
+<Origin><![CDATA[TR]]></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/enterogermina-minies-comfort-probiyotik-damla-8-ml-57691.jpg</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/enterogermina-minies-comfort-probiyotik-damla-8-ml-57692.jpg</Image2>
+<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/enterogermina-minies-comfort-probiyotik-damla-8-ml-57693.jpg</Image3>
+<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/enterogermina-minies-comfort-probiyotik-damla-8-ml-57696.jpg</Image4>
+<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/enterogermina-minies-comfort-probiyotik-damla-8-ml-57697.jpg</Image5>
+<Description><![CDATA[<section><p><strong>Enterogermina Minies Comfort Probiyotik Damla 8 ml</strong>, Bifidobacterium animalis subsp. lactis (BB-12) i&#231;eren, 8 ml'lik &#351;i&#351;ede sunulan s&#305;v&#305; formda bir probiyotik takviye edici g&#305;dad&#305;r. G&#252;nl&#252;k porsiyon olan 6 damlada 1 milyar kob (1x10&#8313;) BB-12 bulunur. 3-10 ya&#351; grubu &#231;ocuklar i&#231;in haz&#305;rlanm&#305;&#351;t&#305;r.</p><h2>Enterogermina Minies Comfort &#214;zellikleri</h2><ul><li>6 damlada 1x10&#8313; kob Bifidobacterium animalis subsp. lactis (BB-12) bulunur.</li><li>&#220;r&#252;n 8 ml'lik damlal&#305;kl&#305; &#351;i&#351;ede gelir.</li><li>Gluten ve laktoz i&#231;ermez.</li><li>Di&#287;er bile&#351;enleri y&#252;ksek oleik asitli ay&#231;i&#231;ek ya&#287;&#305;, sukroz, maltodekstrin, alfa-tokoferol ve sodyum askorbatt&#305;r.</li><li>&#304;talya'da &#252;retilir.</li><li>Ambalaj&#305;nda takviye edici g&#305;da oldu&#287;u belirtilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>3-10 ya&#351; &#231;ocuklar i&#231;in g&#252;nde 1 kez 6 damla &#246;nerilir. Tercihen yemeklerden &#246;nce al&#305;n&#305;r; s&#252;t veya yemekle birlikte de al&#305;nabilir. Kullanmadan &#246;nce &#351;i&#351;e iyice &#231;alkalan&#305;r. A&#287;z&#305; s&#305;k&#305;ca kapal&#305;, serin ve g&#252;ne&#351; g&#246;rmeyen bir yerde, 30&#176;C'nin alt&#305;nda saklan&#305;r; a&#231;&#305;ld&#305;ktan sonra 4 hafta i&#231;inde t&#252;ketilir.</p><h2>Uyar&#305;lar</h2><p>&#304;la&#231; de&#287;ildir ve normal beslenmenin yerini tutmaz. &#214;nerilen g&#252;nl&#252;k miktar&#305; a&#351;may&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde saklay&#305;n. Hastal&#305;&#287;&#305; olan ya da ila&#231; kullanan &#231;ocuklarda kullanmadan &#246;nce doktora dan&#305;&#351;&#305;n.</p><p>&#199;ocuklar i&#231;in damla formunda probiyotik arayanlar Enterogermina Minies Comfort Probiyotik Damla 8 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02367]]></Product_code>
@@ -86183,8 +87006,8 @@
 <Price8>2591.87</Price8>
 <Price9>2156.49</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680645530296</HepsiburadaSku>
-<SaticiStokKodu>8680645530296</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VAOWSM</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02367</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680645530296-0_zoy13.jpg</Image1>
 <Description><![CDATA[<section><p><strong>NBT Life Gynopol 60 Saşe</strong>, inositol, aktif B vitaminleri, D3 vitamini, çinko ve prebiyotik içeren, toz saşe formunda bir takviye edici gıdadır. Suda çözülerek içilen 60 saşelik kutuda sunulur ve 11 yaş ve üzeri kullanıcılar için hazırlanmıştır.</p><h2>NBT Life Gynopol Özellikleri</h2><ul><li>Kutuda 60 adet saşe bulunur.</li><li>Saşe başına 2000 mg inositol (1935 mg miyo-inositol, 65 mg D-kiro-inositol) içerir.</li><li>Prebiyotik olarak 500 mg inülin ve 500 mg FOS içerir.</li><li>Saşe başına 7,5 mg çinko ve 500 IU D3 vitamini içerir.</li><li>Aktif B6 (piridoksal 5'-fosfat), B12 (metilkobalamin) ve metilfolat (B9) içerir.</li><li>Takviye edici gıdadır, ilaç değildir.</li><li>11 yaş ve üzeri için uygundur.</li><li>Toz saşe formunda, suda çözülerek tüketilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Saşe içeriği suda çözülerek içilir. Açılan saşe bekletilmeden tüketilmelidir. Günlük saşe sayısını ve su miktarını ambalajdaki öneriye göre belirleyin; günlük porsiyonu aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdalar normal beslenmenin yerine geçmez. 18 yaş altındaki bireyler ile hamile kadınlar ürünü yalnızca doktor ya da diyetisyen gözetiminde kullanmalıdır. Emzirme, hastalık veya ilaç kullanımı durumunda doktorunuza danışın. İçeriğindeki maddelerden birine alerjiniz varsa kullanmayın. Serin ve kuru yerde, çocukların erişemeyeceği şekilde saklayın.</p><p>İnositol ve vitamin içeren saşe takviyesi arayanlar NBT Life Gynopol 60 Saşe'i Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
@@ -86350,8 +87173,8 @@
 <Price8>462.88</Price8>
 <Price9>304.50</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8680512660453</HepsiburadaSku>
-<SaticiStokKodu>8680512660453</SaticiStokKodu>
+<HepsiburadaSku>HBCV0000VEPZVM</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02372</SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioxcin-women-hair-set-30-tablet-100-ml-sampuan-hediyeli-57719.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, 30 tabletlik Bioxcin Women's Hair takviye edici g&#305;da ile 100 ml Bioxcin Kad&#305;nlara &#214;zel Multivitamin &#350;ampuan&#305; bir araya getiren settir. Tablet, kad&#305;nlar&#305;n kullan&#305;m&#305;na &#246;zel olarak geli&#351;tirilmi&#351;tir.</p><h2>Bioxcin Women Hair Set &#214;zellikleri</h2><ul><li>Her tablette 150 mg hidrolize keratin ve 10 mg hidrolize kolajen bulunur.</li><li>Her tablette 10 mg &#231;inko ve 7 mg demir bulunur.</li><li>Her tablette 40 mg C vitamini ve 20 mcg D3 vitamini vard&#305;r.</li><li>Is&#305;rgan k&#246;k, &#252;z&#252;m meyve ve dulavrat otu k&#246;k ekstresi i&#231;erir.</li><li>Tablet zaman sal&#305;n&#305;m teknolojisine sahiptir.</li><li>Tablet &#351;eker, tuz, maya, gl&#252;ten, soya ve s&#252;t &#252;r&#252;nleri i&#231;ermez.</li><li>100 ml &#351;ampuan t&#252;m sa&#231; tipleri i&#231;in uygundur ve BioComplex B11 i&#231;erir.</li><li>&#350;ampuan sa&#231;lar&#305;n dolgun ve parlak g&#246;r&#252;nmesine, nem kazanmas&#305;na yard&#305;mc&#305; olur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Tabletten yeti&#351;kinler g&#252;nde 1 adet kullan&#305;r. &#350;ampuan&#305; &#305;slak sa&#231;lara masaj yaparak uygulay&#305;n, sa&#231; diplerine yo&#287;unla&#351;arak 1&#8211;2 dakika beklettikten sonra bol suyla durulay&#305;n. &#350;ampuan g&#252;nl&#252;k kullan&#305;ma uygundur.</p><h2>Uyar&#305;lar</h2><p>Tablet ila&#231; de&#287;ildir; hastal&#305;klar&#305;n &#246;nlenmesi veya tedavi edilmesi amac&#305;yla kullan&#305;lmaz. Hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez; tavsiye edilen g&#252;nl&#252;k porsiyonu a&#351;may&#305;n. 25&#176;C'nin alt&#305;nda, serin ve kuru yerde saklay&#305;n. &#350;ampuan g&#246;zlerle temas ederse bol su ile durulay&#305;n.</p><p>Sa&#231; bak&#305;m&#305;nda tablet ve &#351;ampuan&#305; birlikte isteyenler Bioxcin Women Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli setini Farmaneva'da bulabilir.</p></section><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
