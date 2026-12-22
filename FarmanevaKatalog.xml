@@ -5332,7 +5332,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>322.91</Price>
 <Price2>423.24</Price2>
@@ -5468,7 +5468,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>594.06</Price>
 <Price2>745.42</Price2>
@@ -7125,7 +7125,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>779.37</Price>
 <Price2>965.61</Price2>
@@ -8539,7 +8539,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>24</Stock>
 <Miad></Miad>
 <Price>109.56</Price>
 <Price2>169.73</Price2>
@@ -10328,7 +10328,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>594.15</Price>
 <Price2>745.53</Price2>
@@ -12762,35 +12762,6 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-10-flakon-8689.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-10-flakon-8690.webp</Image3>
 <Description><![CDATA[<section> <p><strong>Enterogermina Kids 5 ml 10 Flakon</strong>, her 5 ml'lik flakonunda 2 milyar Bacillus clausii sporu bulunan, çocuklar için hazırlanmış içilebilir bir takviye edici gıdadır. Kutuda 10 adet tek kullanımlık flakon yer alır ve günlük rutine kolayca eklenir.</p> <h2>Enterogermina Kids Özellikleri</h2> <ul> <li>Kutuda 5 ml'lik 10 adet içilebilir flakon bulunur.</li> <li>Her flakon 2 milyar Bacillus clausii sporu içerir.</li> <li>Çocuklar için hazırlanmış formda sunulur.</li> <li>Kullanmadan önce flakon çalkalanır, içeriği doğrudan içilir.</li> <li>Tek kullanımlık flakonlar hijyenik kullanım sağlar.</li> <li>Buzdolabında saklanması gerekmez.</li> <li>Yanında ölçek veya kaşık gerektirmez.</li> <li>Seyahatte ve okulda taşınması kolaydır.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Flakon kullanmadan önce çalkalanır ve içeriği doğrudan içilir. Günlük kullanım miktarı için ambalaj üzerindeki talimata ve hekim önerisine uyulmalıdır.</p> <h2>Uyarılar</h2> <p>Takviye edici gıdadır; normal beslenmenin yerini tutmaz, ilaç değildir ve hastalıkların önlenmesi veya tedavisi amacıyla kullanılamaz. Önerilen günlük dozu aşmayın. Hamilelik, emzirme, hastalık veya ilaç kullanımı durumunda hekime danışın. Çocukların ulaşamayacağı yerde saklayın.</p> <p>Enterogermina Kids 5 ml 10 Flakon ürününü Farmaneva'da bulabilirsiniz.</p> </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00357]]></Product_code>
-<Barcode>8683060770131</Barcode>
-<Name><![CDATA[Enterogermina Kids 5 ml 20 Flakon]]></Name>
-<Brand><![CDATA[Enterogermina]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Probiyotik]]></category>
-<Tax>10</Tax>
-<Stock>70</Stock>
-<Miad>2028-05-01</Miad>
-<Price>460.00</Price>
-<Price2>530.00</Price2>
-<Price3>530.00</Price3>
-<Price4>684.52</Price4>
-<Price5>675.16</Price5>
-<Price6>662.05</Price6>
-<Price7>969.56</Price7>
-<Price8>725.00</Price8>
-<Price9>662.05</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQLH1J</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00357</SaticiStokKodu>
-<Origin><![CDATA[TR]]></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8683060770131-0_kabdv.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8692.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8693.webp</Image3>
-<Image4>https://www.farmaneva.com/uploads/urunler/enterogermina-kids-5-ml-20-flakon-8694.webp</Image4>
-<Description><![CDATA[<section><p><strong>Enterogermina Kids 5 ml 20 Flakon</strong>, Bacillus clausii sporları içeren, çocuklar için hazırlanmış 5 ml'lik içilebilir flakonlardan oluşan bir takviye edici gıdadır. 20 flakonluk ambalajı düzenli ve daha uzun süreli kullanım için uygundur; tek kullanımlık flakonlar okula ya da seyahate kolayca taşınır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Bacillus clausii sporları içerir</li><li>Çocuklar için hazırlanmış formda sunulur</li><li>Her kutuda 5 ml'lik 20 içilebilir flakon bulunur</li><li>Flakon içeriği doğrudan ya da bir içecekle karıştırılarak alınabilir</li><li>Tek kullanımlık flakonlar hijyenik kullanım sağlar</li><li>Oda sıcaklığında saklanabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Flakonun üst kısmı kırılarak açılır; içerik doğrudan ağza boşaltılır ya da bir miktar su, süt veya meyve suyuna karıştırılarak içirilir. Günlük kullanım miktarı için ambalaj üzerindeki talimata ve hekim önerisine uyun. Açılan flakonu bekletmeden tüketin.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Probiyotik ürünler arasında seçim yaparken nelere bakılacağını <a href="https://www.farmaneva.com/probiyotik-nasil-secilir">Probiyotik Nasıl Seçilir?</a> yazımızda bulabilirsiniz.</p><p>Enterogermina Kids 5 ml 20 Flakon ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00358]]></Product_code>
@@ -21902,7 +21873,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Oksimetre]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>781.91</Price>
 <Price2>950.43</Price2>
@@ -34332,7 +34303,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-04-01</Miad>
 <Price>344.16</Price>
 <Price2>429.43</Price2>
@@ -39428,16 +39399,16 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
 <Stock>77</Stock>
-<Miad>2028-10-01</Miad>
-<Price>89.25</Price>
-<Price2>140.11</Price2>
-<Price3>140.11</Price3>
-<Price4>121.82</Price4>
-<Price5>114.36</Price5>
-<Price6>117.82</Price6>
-<Price7>310.00</Price7>
-<Price8>266.32</Price8>
-<Price9>117.82</Price9>
+<Miad>2030-07-01</Miad>
+<Price>108.72</Price>
+<Price2>162.88</Price2>
+<Price3>162.88</Price3>
+<Price4>146.85</Price4>
+<Price5>139.31</Price5>
+<Price6>142.03</Price6>
+<Price7>339.06</Price7>
+<Price8>294.45</Price8>
+<Price9>142.03</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKTAV</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01087</SaticiStokKodu>
@@ -49378,7 +49349,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-09-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -52874,7 +52845,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>64</Stock>
 <Miad></Miad>
 <Price>127.42</Price>
 <Price2>190.96</Price2>
@@ -53376,15 +53347,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53685,15 +53656,15 @@
 <Tax>20</Tax>
 <Stock>138</Stock>
 <Miad>2028-08-01</Miad>
-<Price>433.50</Price>
-<Price2>554.64</Price2>
-<Price3>554.64</Price3>
-<Price4>580.12</Price4>
-<Price5>570.03</Price5>
-<Price6>558.88</Price6>
-<Price7>886.46</Price7>
-<Price8>823.10</Price8>
-<Price9>558.88</Price9>
+<Price>531.00</Price>
+<Price2>670.49</Price2>
+<Price3>670.49</Price3>
+<Price4>708.82</Price4>
+<Price5>698.24</Price5>
+<Price6>682.86</Price6>
+<Price7>1038.81</Price7>
+<Price8>969.94</Price8>
+<Price9>682.86</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EBAG</HepsiburadaSku>
 <SaticiStokKodu>850069595845</SaticiStokKodu>
@@ -53715,15 +53686,15 @@
 <Tax>20</Tax>
 <Stock>28</Stock>
 <Miad>2028-04-01</Miad>
-<Price>382.50</Price>
-<Price2>494.04</Price2>
-<Price3>494.04</Price3>
-<Price4>512.80</Price4>
-<Price5>502.97</Price5>
-<Price6>494.02</Price6>
-<Price7>806.78</Price7>
-<Price8>746.30</Price8>
-<Price9>494.02</Price9>
+<Price>424.79</Price>
+<Price2>544.29</Price2>
+<Price3>544.29</Price3>
+<Price4>568.62</Price4>
+<Price5>558.58</Price5>
+<Price6>547.80</Price6>
+<Price7>872.85</Price7>
+<Price8>809.98</Price8>
+<Price9>547.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCBMT0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01534</SaticiStokKodu>
@@ -57436,7 +57407,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -57639,7 +57610,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>356.91</Price>
 <Price2>463.64</Price2>
@@ -65582,8 +65553,8 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>51</Stock>
-<Miad>2029-03-01</Miad>
+<Stock>47</Stock>
+<Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
 <Price3>323.36</Price3>
@@ -74248,7 +74219,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>339</Stock>
+<Stock>338</Stock>
 <Miad></Miad>
 <Price>583.95</Price>
 <Price2>681.59</Price2>
@@ -75463,11 +75434,11 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Parfüm]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>94</Stock>
 <Miad></Miad>
-<Price>292.20</Price>
-<Price2>364.59</Price2>
-<Price3>364.59</Price3>
+<Price>292.13</Price>
+<Price2>364.51</Price2>
+<Price3>364.51</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76327,7 +76298,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>218.86</Price>
 <Price2>280.73</Price2>
@@ -77388,7 +77359,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>52</Stock>
+<Stock>50</Stock>
 <Miad></Miad>
 <Price>342.93</Price>
 <Price2>410.67</Price2>
@@ -78169,11 +78140,11 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
-<Price>2683.80</Price>
-<Price2>3068.80</Price2>
-<Price3>3068.80</Price3>
+<Price>2118.21</Price>
+<Price2>2427.91</Price2>
+<Price3>2427.91</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78653,20 +78624,20 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>144.41</Price>
-<Price2>211.14</Price2>
-<Price3>211.14</Price3>
-<Price4>198.53</Price4>
-<Price5>189.89</Price5>
-<Price6>191.26</Price6>
-<Price7>434.76</Price7>
-<Price8>373.63</Price8>
-<Price9>191.26</Price9>
+<Price>95.00</Price>
+<Price2>139.10</Price2>
+<Price3>139.10</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
 <CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8697432090277</HepsiburadaSku>
-<SaticiStokKodu>8697432090277</SaticiStokKodu>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
 <Origin><![CDATA[TR]]></Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8697432090277-0_g4fzr.jpg</Image1>
 <Description><![CDATA[<section> <p><strong>Bioxcin Genesis Şampuan Kuru & Normal Saçlar 300 ml</strong>, saç dökülmesine karşı geliştirilmiş bitkisel içerikli bir şampuandır. Genesis teknolojisi ve BioComplex B11 formülü ile saç köklerine nüfuz ederek kuru ve normal saç tiplerinin ihtiyaç duyduğu bakımı sağlar.</p> <h2>Bioxcin Genesis Şampuan Özellikleri</h2> <ul> <li>Kuru ve normal saçlar için özel olarak formüle edilmiştir.</li> <li>BioComplex B11 içerir: Alman papatyası, ısırgan otu, civan perçemi, atkuyruğu ve keçiboynuzu özleri.</li>  <li>Saç köklerini besleyerek saç tellerinin güçlenmesine yardımcı olur.</li> <li>Saça dolgunluk ve parlaklık kazandırır.</li> <li>300 ml'lik pratik şişede sunulur.</li> <li>Günlük saç bakım rutinine kolayca eklenir.</li>  </ul> <h2>Nasıl Kullanılır?</h2> <p>Islak saça uygulanır, hafif masaj hareketleriyle yayılır ve 1-2 dakika beklendikten sonra bol suyla durulanır. Günlük kullanıma uygundur.</p> <h2>Uyarılar</h2> <p>Yalnızca dış kullanım içindir. Gözlerle temasından kaçınınız, temas halinde bol su ile durulayınız. Saçlı deride tahriş veya alerjik reaksiyon görülmesi halinde kullanımı bırakıp hekiminize danışınız. Çocukların erişemeyeceği yerde saklayınız. Saç dökülmesine karşı bitkisel bakım arayanlar Bioxcin Genesis Şampuan'ı Farmaneva'da bulabilir.</p> </section>]]></Description>
@@ -79428,9 +79399,9 @@
 <Tax>10</Tax>
 <Stock>11</Stock>
 <Miad></Miad>
-<Price>106.68</Price>
-<Price2>148.57</Price2>
-<Price3>148.57</Price3>
+<Price>106.48</Price>
+<Price2>148.34</Price2>
+<Price3>148.34</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79765,9 +79736,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>156.54</Price>
-<Price2>209.47</Price2>
-<Price3>209.47</Price3>
+<Price>156.53</Price>
+<Price2>209.46</Price2>
+<Price3>209.46</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -86169,7 +86140,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2029-11-01</Miad>
 <Price>1763.75</Price>
 <Price2>2067.39</Price2>
@@ -86250,9 +86221,9 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Yıpranmış Saçlar İçin Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>144.41</Price>
+<Price>144.40</Price>
 <Price2>211.14</Price2>
 <Price3>211.14</Price3>
 <Price4>198.53</Price4>
@@ -86260,7 +86231,7 @@
 <Price6>191.26</Price6>
 <Price7>434.76</Price7>
 <Price8>373.63</Price8>
-<Price9>191.26</Price9>
+<Price9>191.25</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8680512633778</HepsiburadaSku>
 <SaticiStokKodu>8680512633778</SaticiStokKodu>
@@ -86281,9 +86252,9 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2030-03-01</Miad>
-<Price>157.16</Price>
+<Price>157.15</Price>
 <Price2>213.66</Price2>
 <Price3>213.66</Price3>
 <Price4>203.79</Price4>
@@ -86291,7 +86262,7 @@
 <Price6>197.76</Price6>
 <Price7>387.10</Price7>
 <Price8>340.80</Price8>
-<Price9>197.76</Price9>
+<Price9>197.75</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680510132</HepsiburadaSku>
 <SaticiStokKodu>8699680510132</SaticiStokKodu>
@@ -86309,7 +86280,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-11-01</Miad>
 <Price>144.41</Price>
 <Price2>198.95</Price2>
