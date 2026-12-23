@@ -63,6 +63,7 @@ FRMNV00076,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cil
 FRMNV00077,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 FRMNV00078,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-B
 FRMNV00079,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-C
+FRMNV00080,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV00081,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 FRMNV00082,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 FRMNV00083,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
@@ -1128,6 +1129,7 @@ FRMNV01221,Vitamin & Takviye > Enerji & Yorgunluk,525,Vitamin & Takviye,G-A
 FRMNV01222,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01223,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
 FRMNV01224,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV01225,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01226,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
 FRMNV01227,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV01228,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-A
@@ -1425,7 +1427,7 @@ FRMNV01539,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt 
 FRMNV01540,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV01541,Cilt Bakımı > Yüz Bakımı > Yağlı & Akneli Ciltler İçin Nemlendirici,2592,Cilt Bakımı,G-A
 FRMNV01542,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-A
-FRMNV01543,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
+FRMNV01543,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-B
 FRMNV01544,Anne & Bebek > Bebek Bakımı > Bebek Pişik Kremi,2949,Anne & Bebek,G-B
 FRMNV01545,Cilt Bakımı > Güneş Bakımı > Renkli Güneş Kremi,2844,Cilt Bakımı,G-D
 FRMNV01546,Cilt Bakımı > Güneş Bakımı > Vücut İçin Güneş Kremi,2844,Cilt Bakımı,G-A
