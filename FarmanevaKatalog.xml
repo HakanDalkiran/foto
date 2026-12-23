@@ -4871,17 +4871,17 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad></Miad>
-<Price>1348.95</Price>
-<Price2>1642.39</Price2>
-<Price3>1642.39</Price3>
-<Price4>1788.48</Price4>
-<Price5>1773.81</Price5>
-<Price6>1722.98</Price6>
-<Price7>2316.85</Price7>
-<Price8>2201.79</Price8>
-<Price9>1722.98</Price9>
+<Stock>1</Stock>
+<Miad>2029-03-01</Miad>
+<Price>1167.90</Price>
+<Price2>1427.27</Price2>
+<Price3>1427.27</Price3>
+<Price4>1549.50</Price4>
+<Price5>1535.74</Price5>
+<Price6>1492.75</Price6>
+<Price7>2033.96</Price7>
+<Price8>1929.13</Price8>
+<Price9>1492.75</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3701129810033</HepsiburadaSku>
 <SaticiStokKodu>3701129810033</SaticiStokKodu>
@@ -6603,7 +6603,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>73</Stock>
+<Stock>71</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -14499,7 +14499,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>72.17</Price>
 <Price2>125.31</Price2>
@@ -20713,7 +20713,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>5</Stock>
 <Miad>2027-09-01</Miad>
 <Price>1130.41</Price>
 <Price2>1336.63</Price2>
@@ -54406,7 +54406,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>31</Stock>
+<Stock>29</Stock>
 <Miad>2029-10-01</Miad>
 <Price>240.55</Price>
 <Price2>325.38</Price2>
@@ -69984,33 +69984,6 @@
 <Description><![CDATA[<section><p><strong>Voonka Collagen Bonafix 50 ml x 30 Shot</strong>, 10.000 mg hidrolize Tip I ve III kolajen ile 40 mg doğası değiştirilmemiş Tip II kolajeni; metilsülfonilmetan, kondroitin sülfat, glikozamin sülfat, hyaluronik asit, akgünlük ekstresi ve vitamin-mineral ile bir araya getiren, karışık meyve aromalı içilebilir takviye edici gıdadır. </p><h2>Öne Çıkan Özellikler</h2><ul><li>Bir şişede 10 g hidrolize kolajen bulunur.</li><li>Her şişe 300 mg C vitamini ve 300 mg metilsülfonilmetan (MSM) içerir.</li><li>200 mg kondroitin sülfat ve 200 mg glikozamin sülfat içerir.</li><li>120 mg hyaluronik asit ve 40 mg doğası değiştirilmemiş Tip II kolajen yer alır.</li><li>50 mg akgünlük ekstresi (Boswellia serrata, reçine ekstresi) içerir.</li><li>5 mg çinko, 50 µg K2 vitamini ve 25 µg D3 vitamini içerir.</li><li>Karışık meyve aromalı, içilmeye hazır 50 ml'lik şişelerdir.</li><li>Kutuda 30 adet 50 ml şişe bulunur; günde 1 şişe ile 30 günlük kullanım sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 şişe tüketilmesi tavsiye edilir.</p><h2>Uyarılar</h2><p>Tavsiye edilen günlük miktar aşılmamalıdır. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. Serin ve kuru yerde saklayın, çocukların ulaşamayacağı yerde muhafaza edin.</p><p>Voonka Collagen Bonafix 50 ml x 30 Shot ürününü Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye İçeriği</h3><p>Hidrolize kolajen 10 g, C vitamini 300 mg, MSM 300 mg, Kondroitin sülfat 200 mg, Glukozamin sülfat 200 mg, Hyaluronik asit 120 mg, Akgünlük (Boswellia serrata) ekstresi 50 mg, Doğası değiştirilmemiş Tip II kolajen 40 mg, Çinko 5 mg, K2 vitamini 50 µg, D3 vitamini 25 µg</p><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV02046]]></Product_code>
-<Barcode>8683655089983</Barcode>
-<Name><![CDATA[Voonka Collagen Multi 90 Tablet]]></Name>
-<Brand><![CDATA[Voonka]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Kolajen]]></category>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2029-09-01</Miad>
-<Price>347.96</Price>
-<Price2>433.81</Price2>
-<Price3>433.81</Price3>
-<Price4>443.49</Price4>
-<Price5>435.82</Price5>
-<Price6>430.38</Price6>
-<Price7>660.84</Price7>
-<Price8>617.82</Price8>
-<Price9>430.38</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8683655089983</HepsiburadaSku>
-<SaticiStokKodu>8683655089983</SaticiStokKodu>
-<Origin>TR</Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8683655089983-0_hbqdz.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8683655089983-1_7nh7g.webp</Image2>
-<Description><![CDATA[<section><p><strong>Voonka Collagen Multi 90 Tablet</strong>, hidrolize kolajen, hyaluronik asit ve elastini vitamin ve minerallerle bir araya getiren tablet formunda bir takviye edici gıdadır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Hidrolize kolajen Tip I, II ve III içerir.</li><li>Hyaluronik asit ve hidrolize elastin içerir.</li><li>Resveratrol içerir.</li><li>C vitamini, biotin, çinko, bakır ve selenyum içerir.</li><li>Kutuda 90 tablet bulunur.</li><li>Voonka markasıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve zamanı için ambalaj üzerindeki öneriye uyun. Tableti bir bardak su ile yutun. Ürünü her gün benzer saatlerde kullanmak takibi kolaylaştırır; unutulan dozu telafi etmek için miktarı artırmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük dozu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya ilaç kullanıyorsanız kullanmadan önce hekiminize danışın. Çocukların erişemeyeceği yerde, oda sıcaklığında, serin ve kuru ortamda saklayın.</p><p>Ayrıntılı bileşen miktarları ve günlük porsiyon bilgisi ambalaj etiketinde yer alır. Voonka Collagen Multi 90 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV02047]]></Product_code>
 <Barcode>8684674069307</Barcode>
 <Name><![CDATA[Voonka Magnapro Night Magnezyum Kompleks 30 Kapsül]]></Name>
@@ -83376,7 +83349,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>54.31</Price>
 <Price2>104.09</Price2>
@@ -96555,8 +96528,8 @@
 <Barcode>YI-8690530052482</Barcode>
 <Name><![CDATA[Detan Hamam Böceği Yemi 30 Adet]]></Name>
 <Brand><![CDATA[Detan]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>1</Stock>
 <Miad>2027-09-01</Miad>
@@ -96581,8 +96554,8 @@
 <Barcode>YI-8690530054967</Barcode>
 <Name><![CDATA[Detan Maxi Böcek Spreyi 250 ml 30 Adet]]></Name>
 <Brand><![CDATA[Detan]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>1</Stock>
 <Miad>2029-02-01</Miad>
@@ -98038,8 +98011,8 @@
 <Barcode>YI-8694357341828</Barcode>
 <Name><![CDATA[Bion Hamamböceği ve Karınca Yemi 6’lı 30 Adet]]></Name>
 <Brand><![CDATA[Bion]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2027-06-01</Miad>
@@ -103696,8 +103669,8 @@
 <Barcode>YI-8682887961760</Barcode>
 <Name><![CDATA[Biçer Hamamböceği ve Karınca Spreyi 500 ml - Mavi 30 Adet]]></Name>
 <Brand><![CDATA[Biçer]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad>2028-06-01</Miad>
@@ -104075,8 +104048,8 @@
 <Barcode>YI-8690496000039</Barcode>
 <Name><![CDATA[Brofar Sinek Böcek Öldürücü Sprey 450 ml 30 Adet]]></Name>
 <Brand><![CDATA[Brofar]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2028-09-01</Miad>
@@ -104104,8 +104077,8 @@
 <Barcode>YI-8690496028019</Barcode>
 <Name><![CDATA[Brofar Fare Pastası 100 gr 100 Adet]]></Name>
 <Brand><![CDATA[Brofar]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad>2028-01-01</Miad>
@@ -104133,8 +104106,8 @@
 <Barcode>YI-8690496050553</Barcode>
 <Name><![CDATA[Brofar Pellet Fare Zehiri 80 gr 100 Adet]]></Name>
 <Brand><![CDATA[Brofar]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>1</Stock>
 <Miad>2028-08-01</Miad>
@@ -104159,8 +104132,8 @@
 <Barcode>YI-8690496050683</Barcode>
 <Name><![CDATA[Brofar Sinek Yapışkanı Tüp 4 Adet - 100 Paket]]></Name>
 <Brand><![CDATA[Brofar]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad>2029-11-01</Miad>
@@ -104185,8 +104158,8 @@
 <Barcode>YI-8690496999913</Barcode>
 <Name><![CDATA[Asyem Mikro-Sav Böcek Spreyi 450 ml 30 Adet]]></Name>
 <Brand><![CDATA[Asyem]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2028-04-01</Miad>
@@ -104214,8 +104187,8 @@
 <Barcode>YI-8690496999944</Barcode>
 <Name><![CDATA[Brofar Hamamböceği ve Karınca Yemi 6’lı 30 Adet]]></Name>
 <Brand><![CDATA[Brofar]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>16</Stock>
 <Miad>2027-12-01</Miad>
@@ -104650,8 +104623,8 @@
 <Barcode>YI-8698995520683</Barcode>
 <Name><![CDATA[Farmin D-Pasta Fare Zehiri 100 Adet]]></Name>
 <Brand><![CDATA[Farmin]]></Brand>
-<mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
-<category><![CDATA[Organik & Doğal]]></category>
+<mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
+<category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad>2028-06-01</Miad>
