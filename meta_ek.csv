@@ -553,7 +553,7 @@ FRMNV00608,Medikal Ürünler > Tens Cihazı Aksesuarları,8541,Medikal Ürünler
 FRMNV00609,Medikal Ürünler > Oksimetre,5551,Medikal Ürünler,G-C
 FRMNV00610,Medikal Ürünler > Stetoskop,4364,Medikal Ürünler,G-B
 FRMNV00611,Medikal Ürünler > Tens Cihazı Aksesuarları,8541,Medikal Ürünler,G-C
-FRMNV00613,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-A
+FRMNV00613,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00614,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-B
 FRMNV00615,Kişisel Bakım > Saç Bakımı > Bit ve Sirke Önleyiciler,486,Kişisel Bakım,G-B
 FRMNV00616,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-B
@@ -2487,6 +2487,8 @@ FRMNV02377,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
 FRMNV02378,Vitamin & Takviye > Erkek Sağlığı,525,Vitamin & Takviye,G-A
 FRMNV02379,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02380,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-A
+FRMNV02381,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-B
+FRMNV02382,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02203,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02207,Vitamin & Takviye > Vitaminler > C Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02210,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
@@ -2512,8 +2514,6 @@ CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 CC21-8681291340536,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
-FRMNV02381,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-B
-FRMNV02382,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-D
 CC21-8680176001432,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 YI100-071603150003,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
 YI100-071603163195,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
