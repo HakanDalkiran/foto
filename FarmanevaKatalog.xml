@@ -32856,9 +32856,9 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-02-01</Miad>
-<Price>178.40</Price>
+<Stock>2</Stock>
+<Miad>2027-07-01</Miad>
+<Price>178.41</Price>
 <Price2>238.18</Price2>
 <Price3>238.18</Price3>
 <Price4>230.48</Price4>
@@ -32866,7 +32866,7 @@
 <Price6>223.67</Price6>
 <Price7>417.58</Price7>
 <Price8>370.43</Price8>
-<Price9>223.66</Price9>
+<Price9>223.67</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000781O7T</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00909</SaticiStokKodu>
@@ -47658,7 +47658,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2027-10-01</Miad>
 <Price>654.47</Price>
 <Price2>787.47</Price2>
