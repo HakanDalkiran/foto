@@ -47303,17 +47303,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>14</Stock>
 <Miad>2028-03-01</Miad>
-<Price>76.42</Price>
-<Price2>125.10</Price2>
-<Price3>125.10</Price3>
-<Price4>105.32</Price4>
-<Price5>97.92</Price5>
-<Price6>101.87</Price6>
-<Price7>290.85</Price7>
-<Price8>190.55</Price8>
-<Price9>101.87</Price9>
+<Price>101.92</Price>
+<Price2>154.93</Price2>
+<Price3>154.93</Price3>
+<Price4>138.11</Price4>
+<Price5>130.59</Price5>
+<Price6>133.57</Price6>
+<Price7>328.91</Price7>
+<Price8>284.62</Price8>
+<Price9>133.57</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0E0GG</HepsiburadaSku>
 <SaticiStokKodu>8690998215986</SaticiStokKodu>
@@ -57627,17 +57627,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>10</Stock>
 <Miad>2027-12-01</Miad>
-<Price>76.42</Price>
-<Price2>125.10</Price2>
-<Price3>125.10</Price3>
-<Price4>105.32</Price4>
-<Price5>97.92</Price5>
-<Price6>101.87</Price6>
-<Price7>290.85</Price7>
-<Price8>190.55</Price8>
-<Price9>101.87</Price9>
+<Price>93.07</Price>
+<Price2>144.58</Price2>
+<Price3>144.58</Price3>
+<Price4>126.73</Price4>
+<Price5>119.25</Price5>
+<Price6>122.57</Price6>
+<Price7>315.70</Price7>
+<Price8>271.84</Price8>
+<Price9>122.57</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9I6W</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01666</SaticiStokKodu>
@@ -61987,7 +61987,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>27</Stock>
+<Stock>26</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
