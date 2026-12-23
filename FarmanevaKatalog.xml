@@ -6603,7 +6603,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>71</Stock>
+<Stock>67</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -9904,7 +9904,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Pişik Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>126.56</Price>
 <Price2>189.93</Price2>
@@ -21804,7 +21804,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>497</Stock>
+<Stock>496</Stock>
 <Miad></Miad>
 <Price>35.61</Price>
 <Price2>77.36</Price2>
@@ -57591,7 +57591,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-05-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -68760,7 +68760,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>14</Stock>
 <Miad>2029-04-01</Miad>
 <Price>972.40</Price>
 <Price2>1154.31</Price2>
@@ -69994,13 +69994,13 @@
 <Stock>0</Stock>
 <Miad>2029-09-01</Miad>
 <Price>270.00</Price>
-<Price2>433.81</Price2>
-<Price3>433.81</Price3>
-<Price4>443.49</Price4>
-<Price5>435.82</Price5>
-<Price6>430.38</Price6>
-<Price7>660.84</Price7>
-<Price8>617.82</Price8>
+<Price2>343.86</Price2>
+<Price3>343.86</Price3>
+<Price4>345.55</Price4>
+<Price5>338.17</Price5>
+<Price6>335.34</Price6>
+<Price7>548.99</Price7>
+<Price8>498.14</Price8>
 <Price9>335.34</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8683655089983</HepsiburadaSku>
@@ -86916,7 +86916,35 @@
 <Origin>FR</Origin>
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioderma-photoderm-xdefense-ultra-fluid-spf50-gunes-koruyucu-40-ml-58064.jpg</Image1>
 <Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bioderma-photoderm-xdefense-ultra-fluid-spf50-gunes-koruyucu-40-ml-58065.jpg</Image2>
-<Description><![CDATA[<section><p><strong>Bioderma Photoderm XDefense Ultra-Fluid SPF50+ 40 ml</strong>, hassas ciltler dahil tüm cilt tiplerine uygun, su bazlı ve akışkan dokulu bir yüz güneş koruyucusudur. UVA/UVB ışınlarına ve çevresel kirliliğe karşı çok yüksek koruma sağlar. Bu ürün renksiz (Invisible) seçenektir.</p><h2>Bioderma Photoderm XDefense Özellikleri</h2><ul><li>SPF50+ çok yüksek koruma sunar.</li><li>Su bazlı, akışkan dokuludur.</li><li>Beyaz iz ve yağlı bir his bırakmaz.</li><li>Makyaj bazı olarak kullanılabilir.</li><li>Göz çevresi kullanımı için uygundur.</li><li>Sivilce yapmayan formüle sahiptir.</li><li>Dermatolojik olarak test edilmiştir.</li><li>Yetişkinler ve gençler için uygundur.</li><li>Parfüm içerir.</li><li>40 ml şişede sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Kullanmadan önce iyice çalkalayın.</li><li>Güneşe çıkmadan önce yüzünüze ve boynunuza uygulayın.</li><li>2 saatte bir ve özellikle yüzme, terleme ve havluyla kurulama sonrası tekrar uygulayın.</li></ul><h2>İçindekiler</h2><p>Aqua/Water/Eau, C12-15 Alkyl Benzoate, Silica, Glycerin, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Butyl Methoxydibenzoylmethane, Ethylhexyl Methoxycrylene, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Diisopropyl Sebacate, Lauroyl Lysine, Propanediol, Dicaprylyl Carbonate, 1,2-Hexanediol, Polysorbate 60, Cetyl Phosphate, Arginine, Bentonite, Hydroxyacetophenone, Fragrance (Parfum), Citric Acid, Ectoin, Mannitol, Methoxyphenylimino Dimethylcyclohexenyl Ethyl Glycinate, Sodium Phytate, Xanthan Gum, Xylitol, Rhamnose, O-Cymen-5-Ol, Biosaccharide Gum-4, Trimethoxybenzyl Acetylsinapate, Sodium Hyaluronate, Tocopherol. Güncel içerik için ambalajdaki listeyi esas alın.</p><h2>Uyarılar</h2><ul><li>Gözlere doğrudan temas ettirmeyin.</li><li>Kumaş ile temas etmemesi önerilir.</li></ul><p>Renksiz ve akışkan dokulu bir yüz güneş koruyucusu arayanlar Bioderma Photoderm XDefense Ultra-Fluid SPF50+ 40 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+<Description><![CDATA[<section><p><strong>Bioderma Photoderm XDefense Ultra-Fluid SPF50+ 40 ml</strong>, hassas ciltler dahil t&#252;m cilt tiplerine uygun, su bazl&#305; ve ak&#305;&#351;kan dokulu bir y&#252;z g&#252;ne&#351; koruyucusudur. UVA/UVB &#305;&#351;&#305;nlar&#305;na ve &#231;evresel kirlili&#287;e kar&#351;&#305; &#231;ok y&#252;ksek koruma sa&#287;lar. Bu &#252;r&#252;n renksiz (Invisible) se&#231;enektir.</p><h2>Bioderma Photoderm XDefense &#214;zellikleri</h2><ul><li>SPF50+ &#231;ok y&#252;ksek koruma sunar.</li><li>Su bazl&#305;, ak&#305;&#351;kan dokuludur.</li><li>Beyaz iz ve ya&#287;l&#305; bir his b&#305;rakmaz.</li><li>Makyaj baz&#305; olarak kullan&#305;labilir.</li><li>G&#246;z &#231;evresi kullan&#305;m&#305; i&#231;in uygundur.</li><li>Sivilce yapmayan form&#252;le sahiptir.</li><li>Dermatolojik olarak test edilmi&#351;tir.</li><li>Yeti&#351;kinler ve gen&#231;ler i&#231;in uygundur.</li><li>Parf&#252;m i&#231;erir.</li><li>40 ml &#351;i&#351;ede sunulur.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><ul><li>Kullanmadan &#246;nce iyice &#231;alkalay&#305;n.</li><li>G&#252;ne&#351;e &#231;&#305;kmadan &#246;nce y&#252;z&#252;n&#252;ze ve boynunuza uygulay&#305;n.</li><li>2 saatte bir ve &#246;zellikle y&#252;zme, terleme ve havluyla kurulama sonras&#305; tekrar uygulay&#305;n.</li></ul><h2>&#304;&#231;indekiler</h2><p>Aqua/Water/Eau, C12-15 Alkyl Benzoate, Silica, Glycerin, Bis-Ethylhexyloxyphenol Methoxyphenyl Triazine, Butyl Methoxydibenzoylmethane, Ethylhexyl Methoxycrylene, Diethylamino Hydroxybenzoyl Hexyl Benzoate, Diisopropyl Sebacate, Lauroyl Lysine, Propanediol, Dicaprylyl Carbonate, 1,2-Hexanediol, Polysorbate 60, Cetyl Phosphate, Arginine, Bentonite, Hydroxyacetophenone, Fragrance (Parfum), Citric Acid, Ectoin, Mannitol, Methoxyphenylimino Dimethylcyclohexenyl Ethyl Glycinate, Sodium Phytate, Xanthan Gum, Xylitol, Rhamnose, O-Cymen-5-Ol, Biosaccharide Gum-4, Trimethoxybenzyl Acetylsinapate, Sodium Hyaluronate, Tocopherol. G&#252;ncel i&#231;erik i&#231;in ambalajdaki listeyi esas al&#305;n.</p><h2>Uyar&#305;lar</h2><ul><li>G&#246;zlere do&#287;rudan temas ettirmeyin.</li><li>Kuma&#351; ile temas etmemesi &#246;nerilir.</li></ul><p>Renksiz ve ak&#305;&#351;kan dokulu bir y&#252;z g&#252;ne&#351; koruyucusu arayanlar Bioderma Photoderm XDefense Ultra-Fluid SPF50+ 40 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[CC21-8681161100291]]></Product_code>
+<Barcode>8681161100291</Barcode>
+<Name><![CDATA[Hünnap Keçi Sütlü Bebe Bisküvisi 400 gr]]></Name>
+<Brand><![CDATA[Hünnap]]></Brand>
+<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
+<category><![CDATA[Beslenme]]></category>
+<subCategory><![CDATA[Bebek Maması]]></subCategory>
+<Tax>1</Tax>
+<Stock>52</Stock>
+<Miad></Miad>
+<Price>86.78</Price>
+<Price2>122.76</Price2>
+<Price3>122.76</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/hunnap-keci-sutlu-bebe-biskuvisi-400-gr-58066.webp</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/hunnap-keci-sutlu-bebe-biskuvisi-400-gr-58067.jpg</Image2>
+<Description><![CDATA[<section><p><strong>H&#252;nnap Ke&#231;i S&#252;tl&#252; Bebe Bisk&#252;visi 400 gr</strong>, ke&#231;i s&#252;t&#252; ve tam bu&#287;day unu ile haz&#305;rlanan, 6. aydan itibaren ek beslenme d&#246;neminde kullan&#305;lan 400 g bebek bisk&#252;visidir.</p><h2>&#220;r&#252;n &#214;zellikleri</h2><ul><li>Net 400 g ambalajdad&#305;r.</li><li>6 ay ve &#252;zeri bebekler i&#231;in sunulur.</li><li>Tam bu&#287;day unu oran&#305; %49 olarak belirtilir.</li><li>%12 ke&#231;i s&#252;t&#252; i&#231;erir.</li><li>Hurma pekmezi ve ke&#231;iboynuzu unu bulunur.</li><li>Eklenmi&#351; vitamin ve mineraller i&#231;erir.</li><li>Ambalaj&#305;nda koruyucu ve renklendirici i&#231;ermez ifadesi yer al&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>5-6 adet bisk&#252;viyi &#305;l&#305;k s&#252;t veya meyve suyunda bekletip yumu&#351;at&#305;n, ka&#351;&#305;kla ezerek verin. Bebe&#287;inizi beslenme s&#305;ras&#305;nda yaln&#305;z b&#305;rakmay&#305;n ve haz&#305;rlanan kar&#305;&#351;&#305;m&#305; bekletmeden t&#252;ketin.</p><h2>&#304;&#231;erik ve Uyar&#305;lar</h2><p>Tam bu&#287;day unu, &#351;eker, bitkisel ya&#287;lar, ke&#231;i s&#252;t&#252;, m&#305;s&#305;r ni&#351;astas&#305;, hurma pekmezi, yumurta, ke&#231;iboynuzu unu, mineraller, kabart&#305;c&#305;lar ve vitaminler i&#231;erir. Alerjenler: gluten, yumurta, s&#252;t. Ek g&#305;daya ba&#351;lamadan &#246;nce &#231;ocuk doktorunuza dan&#305;&#351;&#305;n. Serin ve kuru yerde saklay&#305;n. A&#231;t&#305;ktan sonra paketi a&#287;z&#305; kapal&#305; &#351;ekilde tutun ve ambalajda belirtilen s&#252;re i&#231;inde t&#252;ketin. Sat&#305;n ald&#305;&#287;&#305;n&#305;z &#252;r&#252;n&#252;n ambalaj&#305;n&#305; ve son t&#252;ketim tarihini kontrol edin; ambalaj&#305; a&#231;&#305;lm&#305;&#351; veya zarar g&#246;rm&#252;&#351; &#252;r&#252;n&#252; kullanmay&#305;n. G&#252;ncel i&#231;erik ve kullan&#305;m bilgisi i&#231;in kutu &#252;zerindeki a&#231;&#305;klamalar&#305; esas al&#305;n.</p><p>Ek g&#305;da d&#246;neminde ke&#231;i s&#252;tl&#252; bisk&#252;vi arayanlar H&#252;nnap Bebe Bisk&#252;visini Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02203]]></Product_code>
@@ -87561,34 +87589,6 @@
 <Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_794b1591ee.jpg</Image2>
 <Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_2d8064c9bc.jpg</Image3>
 <Description><![CDATA[<section> <p><strong>BioRLX Anti Cellulite Gel 250 ml</strong>, aloe vera, biberiye ve cadı fındığı (witch hazel) özleriyle formüle edilmiş, kalça, basen ve uyluk gibi bölgelerde masaj yoluyla uygulanan bir vücut jelidir. Cildinin görünümünü desteklemek amacıyla düzenli masaj rutini uygulamak isteyenler için tasarlanmıştır.</p> <h2>BioRLX Anti Cellulite Gel Özellikleri</h2> <ul> <li>Aloe vera özü içeren nemlendirici bir jel dokusuna sahiptir.</li> <li>Biberiye ve cadı fındığı ekstreleriyle desteklenmiştir.</li> <li>Yağlı olmayan, hızlı emilen bir formüldedir.</li> <li>250 ml'lik pompalı şişe ambalajında sunulur.</li> <li>Kalça, basen ve uyluk bölgelerinde masaj için uygundur.</li> <li>Günlük bakım rutinine kolayca eklenir.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Yeterli miktarda jel temiz cilde uygulanır ve dairesel hareketlerle cilt tamamen emene kadar masaj yapılır. Günde 1-2 kez düzenli kullanım önerilir. Açık yara ve mukoza ile temasından kaçınılmalıdır.</p> <h2>Uyarılar</h2> <p>Yalnızca harici kullanım içindir, göz ile temasından kaçınılmalıdır. Tahriş veya alerjik reaksiyon görülmesi halinde kullanıma son verilmeli ve gerekirse hekime danışılmalıdır. Hamilelik döneminde kullanmadan önce hekime danışılması önerilir. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır. Düzenli masaj rutini arayanlar BioRLX Anti Cellulite Gel'i Farmaneva'da bulabilir.</p> </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[CC21-8681161100291]]></Product_code>
-<Barcode>8681161100291</Barcode>
-<Name><![CDATA[Hünnap Keçi Sütlü Bebe Bisküvisi 400 gr]]></Name>
-<Brand><![CDATA[Hünnap]]></Brand>
-<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
-<category><![CDATA[Beslenme]]></category>
-<subCategory><![CDATA[Bebek Maması]]></subCategory>
-<Tax>1</Tax>
-<Stock>52</Stock>
-<Miad></Miad>
-<Price>86.78</Price>
-<Price2>122.76</Price2>
-<Price3>122.76</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681161100291_77ef3485ba.webp</Image1>
-<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681161100291_f5d179f301.jpg</Image2>
-<Description><![CDATA[<section><p><strong>Hünnap Keçi Sütlü Bebe Bisküvisi 400 gr</strong>, keçi sütü ve tam buğday unu ile hazırlanan, 6. aydan itibaren ek beslenme döneminde kullanılan 400 g bebek bisküvisidir.</p><h2>Ürün Özellikleri</h2><ul><li>Net 400 g ambalajdadır.</li><li>6 ay ve üzeri bebekler için sunulur.</li><li>Tam buğday unu oranı %49 olarak belirtilir.</li><li>%12 keçi sütü içerir.</li><li>Hurma pekmezi ve keçiboynuzu unu bulunur.</li><li>Eklenmiş vitamin ve mineraller içerir.</li><li>Ambalajında koruyucu ve renklendirici içermez ifadesi yer alır.</li></ul><h2>Nasıl Kullanılır?</h2><p>5-6 adet bisküviyi ılık süt veya meyve suyunda bekletip yumuşatın, kaşıkla ezerek verin. Bebeğinizi beslenme sırasında yalnız bırakmayın ve hazırlanan karışımı bekletmeden tüketin.</p><h2>İçerik ve Uyarılar</h2><p>Tam buğday unu, şeker, bitkisel yağlar, keçi sütü, mısır nişastası, hurma pekmezi, yumurta, keçiboynuzu unu, mineraller, kabartıcılar ve vitaminler içerir. Alerjenler: gluten, yumurta, süt. Ek gıdaya başlamadan önce çocuk doktorunuza danışın. Serin ve kuru yerde saklayın. Açtıktan sonra paketi ağzı kapalı şekilde tutun ve ambalajda belirtilen süre içinde tüketin. Satın aldığınız ürünün ambalajını ve son tüketim tarihini kontrol edin; ambalajı açılmış veya zarar görmüş ürünü kullanmayın. Güncel içerik ve kullanım bilgisi için kutu üzerindeki açıklamaları esas alın.</p><p>Ek gıda döneminde keçi sütlü bisküvi arayanlar Hünnap Bebe Bisküvisini Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[CC21-4006000246864]]></Product_code>
