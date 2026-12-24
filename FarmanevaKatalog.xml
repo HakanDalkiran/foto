@@ -27759,7 +27759,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>198.81</Price>
 <Price2>261.72</Price2>
@@ -38973,7 +38973,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-10-01</Miad>
 <Price>497.16</Price>
 <Price2>617.31</Price2>
@@ -65414,7 +65414,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2027-01-01</Miad>
 <Price>782.82</Price>
 <Price2>935.57</Price2>
@@ -67331,17 +67331,17 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>86</Stock>
 <Miad>2029-03-01</Miad>
-<Price>354.36</Price>
-<Price2>450.25</Price2>
-<Price3>450.25</Price3>
-<Price4>462.66</Price4>
-<Price5>454.05</Price5>
-<Price6>447.48</Price6>
-<Price7>712.00</Price7>
-<Price8>661.82</Price8>
-<Price9>447.48</Price9>
+<Price>458.91</Price>
+<Price2>572.56</Price2>
+<Price3>572.56</Price3>
+<Price4>597.08</Price4>
+<Price5>588.01</Price5>
+<Price6>577.48</Price6>
+<Price7>868.05</Price7>
+<Price8>812.90</Price8>
+<Price9>577.48</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>5206892100278</HepsiburadaSku>
 <SaticiStokKodu>5206892100278</SaticiStokKodu>
@@ -67618,17 +67618,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>80</Stock>
 <Miad>2029-03-01</Miad>
-<Price>321.72</Price>
-<Price2>412.07</Price2>
-<Price3>412.07</Price3>
-<Price4>420.70</Price4>
-<Price5>412.23</Price5>
-<Price6>406.89</Price6>
-<Price7>663.29</Price7>
-<Price8>614.65</Price8>
-<Price9>406.89</Price9>
+<Price>361.16</Price>
+<Price2>458.21</Price2>
+<Price3>458.21</Price3>
+<Price4>471.41</Price4>
+<Price5>462.76</Price5>
+<Price6>455.93</Price6>
+<Price7>722.15</Price7>
+<Price8>671.65</Price8>
+<Price9>455.93</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680010052</HepsiburadaSku>
 <SaticiStokKodu>8699680010052</SaticiStokKodu>
@@ -67730,17 +67730,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>11</Stock>
 <Miad>2028-03-01</Miad>
-<Price>1147.41</Price>
-<Price2>1356.24</Price2>
-<Price3>1356.24</Price3>
-<Price4>1447.85</Price4>
-<Price5>1437.13</Price5>
-<Price6>1405.06</Price6>
-<Price7>1807.83</Price7>
-<Price8>1732.50</Price8>
-<Price9>1405.06</Price9>
+<Price>1266.41</Price>
+<Price2>1493.55</Price2>
+<Price3>1493.55</Price3>
+<Price4>1597.35</Price4>
+<Price5>1586.18</Price5>
+<Price6>1550.15</Price6>
+<Price7>1978.56</Price7>
+<Price8>1898.43</Price8>
+<Price9>1550.15</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680092201</HepsiburadaSku>
 <SaticiStokKodu>8699680092201</SaticiStokKodu>
@@ -104769,34 +104769,6 @@
 <Description><![CDATA[<section><p><strong>Nimo Taşınabilir Mesh Nebulizatör</strong>, USB ile şarj edilebilen, titanyum alaşımlı mesh teknolojisine sahip taşınabilir bir nebulizatör cihazıdır. Bebekler, çocuklar ve yetişkinler için uygundur; kompakt ve hafif yapısıyla ev dışında da kullanılabilir.</p><h2>Nimo Mesh Nebulizatör Özellikleri</h2><ul><li>Titanyum alaşımlı mesh teknolojisine sahiptir.</li><li>Şarj edilebilir Li-titanat bataryalıdır; USB ile şarj edilir.</li><li>Doz oranı 0,5 ml/dakika, partikül boyutu (MMAD) 2,5 µm'dir.</li><li>İlaç kabı kapasitesi 10 ml'dir; nominal tedavi süresi 10 dakikadır.</li><li>10 dakika kullanım sonrası otomatik kapanır.</li><li>Kutu içeriği: cihaz, USB kablo, çocuk maskesi, yetişkin maskesi, ağızlık, kullanım kılavuzu ve garanti belgesi.</li></ul><h2>Nasıl Kullanılır?</h2><p>İlaç kabına hekimin önerdiği solüsyonu koyun, uygun maske veya ağızlığı takın. Cihazı dik tutarak çalıştırın ve normal nefes alın. Kullanım sonrası ilaç kabını ve maskeyi talimata uygun şekilde temizleyip kurutun.</p><h2>Uyarılar</h2><p>İlaç kullanımı ve süresi konusunda hekiminize danışın. Cihazı suya batırmayın. Mesh bölgesine sivri cisimle dokunmayın. Aksesuarları kişiye özel kullanın. Ayrıntılı kullanım için kullanım kılavuzunu okuyun.</p><p>Nimo Taşınabilir Mesh Nebulizatör ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[YI30-8698973762326]]></Product_code>
-<Barcode>YI-8698973762326</Barcode>
-<Name><![CDATA[Nimo 3 Katlı Siyah Cerrahi Maske Telli 50’li 30 Adet]]></Name>
-<Brand><![CDATA[Nimo]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Solunum Destek Ürünleri]]></category>
-<subCategory><![CDATA[Maske]]></subCategory>
-<Tax>10</Tax>
-<Stock>1</Stock>
-<Miad></Miad>
-<Price>4292.46</Price>
-<Price2>5436.82</Price2>
-<Price3>5436.82</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8698973762326-0_me6tp.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/yi-8698973762326-1_ubex0.webp</Image2>
-<Description><![CDATA[<section><p><strong>Nimo 3 Katlı Siyah Cerrahi Maske Telli 50'li</strong>, üç katlı yapıda, meltblown filtre tabakalı, burun telli ve tek kullanımlık siyah cerrahi maskedir. Bir kutuda 50 adet bulunur.</p><h2>Ürün Özellikleri</h2><ul><li>Üç katlıdır.</li><li>Meltblown filtre tabakası vardır.</li><li>Nonwoven kumaştan üretilmiştir.</li><li>Burun teli sayesinde yüze göre şekil alır.</li><li>Tam ultrasonik dikişsiz üretimdir.</li><li>EN 14683 standardına göre Tip IIR sınıfındadır.</li><li>Siyah renktedir.</li><li>Kutu içeriği 50 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Eller temizlendikten sonra maske kulak lastiklerinden tutulur. Burun teli üste gelecek şekilde yüze yerleştirilir, lastikler kulaklara geçirilir. Tel burun kemerine göre bastırılır ve katlar açılarak maske çeneyi kapatacak biçimde ayarlanır. Çıkarırken yalnızca lastiklerden tutulur ve maske çöpe atılır. Maske takılıyken ağız ve burnun tamamen kapalı olduğundan emin olunmalıdır.</p><h2>Uyarılar</h2><ul><li>Tek kullanımlıktır.</li><li>Nemlenen veya zarar gören maskeyi yenisiyle değiştiriniz.</li><li>Maskenin dış yüzeyine dokunmamaya özen gösteriniz.</li><li>Kuru ve temiz bir yerde, güneş ışığından uzakta saklayınız.</li><li>Çocukların ulaşamayacağı yerde muhafaza ediniz.</li></ul><p>Nimo 3 Katlı Siyah Cerrahi Maske Telli 50'li ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[YI5-8698973762784]]></Product_code>
 <Barcode>YI-8698973762784</Barcode>
 <Name><![CDATA[Nimo Elektrikli Burun Aspiratörü Bebekler İçin (H-031) 5 Adet]]></Name>
@@ -105290,6 +105262,34 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8699721534011-0_jdz3l.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8699721534011-1_jtivw.webp</Image2>
 <Description><![CDATA[<section><p><strong>Cansın Plast Desenli Göz Pedi 5,7 x 7,3 cm 50'li</strong>, çocuklarda göz tembelliği ve şaşılıkta hekimin önerdiği kapama uygulamasında sağlıklı gözü kapatmak için tasarlanmış, renkli desenli yapışkanlı göz pedidir. 5,7 x 7,3 cm ölçüsündeki pedler kutuda 50 adet olarak sunulur.</p><h2>Cansın Plast Desenli Göz Pedi Özellikleri</h2><ul><li>Kutuda 50 adet göz pedi bulunur.</li><li>Her ped 5,7 x 7,3 cm ölçüsündedir.</li><li>Esnek nonwoven taşıyıcıdan üretilmiştir.</li><li>Hipoalerjenik yapışkan içerir.</li><li>Ortasındaki koyu ped ışık geçişini engeller.</li><li>Gözün anatomik yapısına uygun biçimde tasarlanmıştır.</li><li>Çocukların severek kullanması için renkli desenlidir.</li><li>X-ray geçirgendir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Paketi dikkatlice açın ve pedi temiz ellerle çıkarın. Kapatılacak gözün çevresindeki cildi temizleyip kurulayın. Koruyucu kağıdı ayırın, göz kapalıyken pedi gözün üzerine yerleştirin ve kenarlarından hafifçe bastırarak yapıştırın. Kapama süresi ve sıklığı için göz hekiminizin önerisine uyun.</p><h2>Uyarılar</h2><p>Yalnız harici kullanım içindir. Bileşenlerden herhangi birine karşı aşırı duyarlılığı olanlar kullanmamalıdır. Tahriş veya kızarıklık görülürse kullanımı bırakın ve hekiminize danışın. Pedler tek kullanımlıktır, tekrar kullanmayın. Kullanım sonrası atık olarak uygun şekilde bertaraf edin. Kuru, serin yerde ve çocukların ulaşamayacağı yerde saklayın.</p><p>Çocuklar için desenli göz pedi arayanlar Cansın Plast Desenli Göz Pedi 5,7 x 7,3 cm 50'li ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI30-8698973762326]]></Product_code>
+<Barcode>YI-8698973762326</Barcode>
+<Name><![CDATA[Nimo 3 Katlı Siyah Cerrahi Maske Telli 50’li 30 Adet]]></Name>
+<Brand><![CDATA[Nimo]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Solunum Destek Ürünleri]]></category>
+<subCategory><![CDATA[Maske]]></subCategory>
+<Tax>10</Tax>
+<Stock>0</Stock>
+<Miad></Miad>
+<Price>4292.46</Price>
+<Price2>5436.82</Price2>
+<Price3>5436.82</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8698973762326-0_me6tp.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8698973762326-1_ubex0.webp</Image2>
+<Description><![CDATA[<section><p><strong>Nimo 3 Katlı Siyah Cerrahi Maske Telli 50'li</strong>, üç katlı yapıda, meltblown filtre tabakalı, burun telli ve tek kullanımlık siyah cerrahi maskedir. Bir kutuda 50 adet bulunur.</p><h2>Ürün Özellikleri</h2><ul><li>Üç katlıdır.</li><li>Meltblown filtre tabakası vardır.</li><li>Nonwoven kumaştan üretilmiştir.</li><li>Burun teli sayesinde yüze göre şekil alır.</li><li>Tam ultrasonik dikişsiz üretimdir.</li><li>EN 14683 standardına göre Tip IIR sınıfındadır.</li><li>Siyah renktedir.</li><li>Kutu içeriği 50 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Eller temizlendikten sonra maske kulak lastiklerinden tutulur. Burun teli üste gelecek şekilde yüze yerleştirilir, lastikler kulaklara geçirilir. Tel burun kemerine göre bastırılır ve katlar açılarak maske çeneyi kapatacak biçimde ayarlanır. Çıkarırken yalnızca lastiklerden tutulur ve maske çöpe atılır. Maske takılıyken ağız ve burnun tamamen kapalı olduğundan emin olunmalıdır.</p><h2>Uyarılar</h2><ul><li>Tek kullanımlıktır.</li><li>Nemlenen veya zarar gören maskeyi yenisiyle değiştiriniz.</li><li>Maskenin dış yüzeyine dokunmamaya özen gösteriniz.</li><li>Kuru ve temiz bir yerde, güneş ışığından uzakta saklayınız.</li><li>Çocukların ulaşamayacağı yerde muhafaza ediniz.</li></ul><p>Nimo 3 Katlı Siyah Cerrahi Maske Telli 50'li ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI10-8699546020454]]></Product_code>
