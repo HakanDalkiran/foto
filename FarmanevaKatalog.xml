@@ -261,7 +261,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>21</Stock>
+<Stock>24</Stock>
 <Miad>2028-04-01</Miad>
 <Price>407.91</Price>
 <Price2>512.90</Price2>
@@ -317,7 +317,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-03-01</Miad>
 <Price>480.16</Price>
 <Price2>586.35</Price2>
@@ -9931,7 +9931,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Pişik Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>126.56</Price>
 <Price2>189.93</Price2>
@@ -17511,7 +17511,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>12</Stock>
 <Miad>2028-09-01</Miad>
 <Price>1912.50</Price>
 <Price2>2450.00</Price2>
@@ -21831,7 +21831,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>496</Stock>
+<Stock>500</Stock>
 <Miad></Miad>
 <Price>35.61</Price>
 <Price2>77.36</Price2>
@@ -27935,7 +27935,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>24</Stock>
 <Miad>2027-12-01</Miad>
 <Price>637.41</Price>
 <Price2>767.79</Price2>
@@ -32698,7 +32698,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -32987,7 +32987,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2029-04-01</Miad>
 <Price>208.16</Price>
 <Price2>272.51</Price2>
@@ -33043,7 +33043,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>18</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -35526,7 +35526,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Emzikleri]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>467.41</Price>
 <Price2>571.64</Price2>
@@ -40014,7 +40014,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>7</Stock>
 <Miad>2027-02-01</Miad>
 <Price>89.17</Price>
 <Price2>135.21</Price2>
@@ -46038,7 +46038,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>5</Stock>
 <Miad>2027-05-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -46710,7 +46710,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Pudra]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2027-08-01</Miad>
 <Price>761.17</Price>
 <Price2>943.99</Price2>
@@ -47758,7 +47758,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>6</Stock>
 <Miad>2027-10-01</Miad>
 <Price>654.47</Price>
 <Price2>787.47</Price2>
@@ -56475,7 +56475,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2029-03-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -57276,7 +57276,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>17</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -62633,7 +62633,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>6</Stock>
 <Miad>2029-03-01</Miad>
 <Price>271.91</Price>
 <Price2>346.06</Price2>
@@ -64251,7 +64251,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>32</Stock>
 <Miad>2029-10-01</Miad>
 <Price>713.91</Price>
 <Price2>856.06</Price2>
@@ -66970,7 +66970,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -69176,7 +69176,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>20</Stock>
+<Stock>21</Stock>
 <Miad>2027-09-01</Miad>
 <Price>339.91</Price>
 <Price2>433.35</Price2>
@@ -74298,9 +74298,9 @@
 <Tax>1</Tax>
 <Stock>15</Stock>
 <Miad></Miad>
-<Price>186.36</Price>
-<Price2>234.69</Price2>
-<Price3>234.69</Price3>
+<Price>185.88</Price>
+<Price2>234.15</Price2>
+<Price3>234.15</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74653,9 +74653,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>263.27</Price>
-<Price2>331.51</Price2>
-<Price3>331.51</Price3>
+<Price>262.42</Price>
+<Price2>330.54</Price2>
+<Price3>330.54</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74825,9 +74825,9 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad></Miad>
-<Price>661.01</Price>
-<Price2>786.30</Price2>
-<Price3>786.30</Price3>
+<Price>656.04</Price>
+<Price2>780.62</Price2>
+<Price3>780.62</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74962,7 +74962,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>60</Stock>
+<Stock>55</Stock>
 <Miad></Miad>
 <Price>277.33</Price>
 <Price2>347.59</Price2>
@@ -76069,7 +76069,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>217</Stock>
+<Stock>216</Stock>
 <Miad></Miad>
 <Price>87.47</Price>
 <Price2>130.49</Price2>
@@ -78098,7 +78098,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Pişik Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>153</Stock>
+<Stock>150</Stock>
 <Miad></Miad>
 <Price>118.29</Price>
 <Price2>165.73</Price2>
@@ -78153,7 +78153,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>200</Stock>
+<Stock>195</Stock>
 <Miad></Miad>
 <Price>221.17</Price>
 <Price2>283.37</Price2>
@@ -78234,7 +78234,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>24</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>358.34</Price>
 <Price2>440.22</Price2>
@@ -79664,9 +79664,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.74</Price>
-<Price2>148.63</Price2>
-<Price3>148.63</Price3>
+<Price>106.68</Price>
+<Price2>148.57</Price2>
+<Price3>148.57</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80221,7 +80221,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>122</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>428.28</Price2>
@@ -81570,7 +81570,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>106</Stock>
+<Stock>107</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -85742,7 +85742,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>298.20</Price>
 <Price2>371.45</Price2>
@@ -103339,33 +103339,6 @@
 <Description><![CDATA[<section><p><strong>Orkid Platinum Hijyenik Ped Gece Ekstra Boy 4 Ekonomik Paket 10'lu</strong> gece kullanımı için geliştirilmiş boy 4 ölçüsünde, kanatlı ultra ince hijyenik peddir. Geniş arka yüzeyi sayesinde uyku sırasında rahat bir kullanım sunmak üzere tasarlanmıştır; ekonomik pakette 10 adet ped bulunur.</p><h2>Orkid Platinum Gece Ekstra Özellikleri</h2><ul><li>Boy 4, gece ekstra ölçü</li><li>Orkid Ultra Normal boy 1'e kıyasla %60 daha büyük arka kısım</li><li>Ambalaj beyanına göre 10 saate kadar koruma ve ekstra rahatlık</li><li>3 boyutlu sızıntı kalkanı ile tasarlanmış yapı</li><li>Vücuda uyum sağlayan kanatlar</li><li>Ekonomik pakette 10 adet ultra ped</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Pedi ambalajından çıkarın ve arkasındaki koruyucu bandı ayırın.</li><li>Pedi geniş arka kısmı arkaya gelecek şekilde iç çamaşırına yerleştirin.</li><li>Kanatların bandını ayırarak kanatları iç çamaşırının altına katlayın.</li><li>Yatmadan önce takın, sabah ilk fırsatta değiştirin.</li></ul><h2>Uyarılar</h2><ul><li>Pedi en geç birkaç saatte bir, akış yoğunluğuna göre daha sık değiştirin.</li><li>Kullanılmış pedi sarıp çöpe atın, tuvalete atmayın.</li><li>Ciltte tahriş veya rahatsızlık hissederseniz kullanımı bırakın.</li><li>Kuru ve serin ortamda, çocukların ulaşamayacağı yerde saklayın.</li></ul><p>Gece boyunca rahat kullanım için geniş arka yüzeyli ped arayanlar Orkid Platinum Hijyenik Ped Gece Ekstra Boy 4 Ekonomik Paket 10'lu ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[YI10-850081345060]]></Product_code>
-<Barcode>YI-850081345060</Barcode>
-<Name><![CDATA[Ocean Extramag 90 Tablet 10 Adet]]></Name>
-<Brand><![CDATA[Ocean]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Mineraller]]></category>
-<subCategory><![CDATA[Magnezyum]]></subCategory>
-<Tax>1</Tax>
-<Stock>4</Stock>
-<Miad>2028-01-01</Miad>
-<Price>5715.00</Price>
-<Price2>6732.80</Price2>
-<Price3>6732.80</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin>TR</Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-850081345060-0_tkgjz.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Ocean Extramag 90 Tablet</strong>, Orzax tarafından sunulan, üç farklı magnezyum formunu bir arada içeren tablet formunda bir takviye edici gıdadır.</p><h2>Ocean ExtraMag Özellikleri</h2><ul><li>Kutuda 90 tablet bulunur.</li><li>"Üçlü kombinasyon" olarak magnezyum malat, magnezyum bisglisinat ve magnezyum sitrat içerir.</li><li>Ambalajında 200 mg magnezyum ibaresi yer alır.</li><li>P5P (aktif B6 vitamini formu) içerir.</li><li>Takviye edici gıdadır.</li><li>Ambalajında gluten, şeker, laktoz, tatlandırıcı, koruyucu ve renklendirici içermediği belirtilir.</li><li>Ambalajı 60+30 tablet avantajlı paket olarak sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı için ambalaj üzerindeki önerilere uyun. Tavsiye edilen günlük porsiyonu aşmayın. Tableti bir bardak su ile yutarak alın.</p><h2>Uyarılar</h2><p>Ürünü kullanmadan önce ambalaj üzerindeki bilgileri okuyun. Çocukların ulaşamayacağı yerde saklayın. Serin ve kuru bir yerde, doğrudan güneş ışığından uzakta saklayın. Takviye edici gıdalar normal beslenmenin yerine geçemez. İlaç değildir. Hamilelik ve emzirme dönemi ile hastalık veya ilaç kullanılması durumlarında doktorunuza danışın. Çocukların ulaşamayacağı yerde, serin ve kuru ortamda saklayın.</p><p>Ocean Extramag 90 Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[YI30-8596149000565]]></Product_code>
 <Barcode>YI-8596149000565</Barcode>
 <Name><![CDATA[Corega Whitening 30 Tablet - İthal 30 Adet]]></Name>
@@ -105043,6 +105016,33 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-i5108453-0_jo19i.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-i5108453-1_dzcfp.webp</Image2>
 <Description><![CDATA[<section><p><strong>Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu</strong>, yetişkin kullanıcılar için hazırlanmış, orta (medium) beden, belden bantlı bir hasta bezidir. Bir pakette 30 adet bez bulunur. Paketin üzerinde beden "Orta Boy" olarak yazılıdır ve ıslaklık göstergesi ibaresi yer alır.</p><h2>Actual Yetişkin Hasta Bezi Orta Boy Özellikleri</h2><ul><li>Beden: orta boy (M).</li><li>Ambalajda belirtilen bel ölçüsü 85-125 cm'dir.</li><li>Islaklık göstergesi bulunur.</li><li>Unisex olarak sunulur.</li><li>Belden bantlı modeldir.</li><li>Paket içeriği 30 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Bel ölçüsünü kontrol ederek bedenin uygun olduğundan emin olun. Bezi açıp arka kısmını belin altına yerleştirin, ön kısmı bacak arasından yukarı alın ve yan bantlarla belde sabitleyin. Islaklık göstergesini ve cildi düzenli olarak kontrol edip gerektiğinde bezi değiştirin. Her değişimde cildi temizleyip kurulayın.</p><h2>Uyarılar</h2><p>Ürün tek kullanımlıktır; yıkayıp yeniden kullanmayın. Ciltte kızarıklık, tahriş ya da yara oluşursa sağlık personeline danışın. Kullanılmış bezi tuvalete atmayın, kapalı çöpe atın. Plastik ambalajı çocuklardan uzak tutun. Paketi kuru ve serin bir yerde saklayın.</p><p>Orta beden bantlı yetişkin bezi arayanlar Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI10-850081345060]]></Product_code>
+<Barcode>YI-850081345060</Barcode>
+<Name><![CDATA[Ocean Extramag 90 Tablet 10 Adet]]></Name>
+<Brand><![CDATA[Ocean]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Magnezyum]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2028-01-01</Miad>
+<Price>5715.00</Price>
+<Price2>6732.80</Price2>
+<Price3>6732.80</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin>TR</Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-850081345060-0_tkgjz.jpg</Image1>
+<Description><![CDATA[<section><p><strong>Ocean Extramag 90 Tablet</strong>, Orzax tarafından sunulan, üç farklı magnezyum formunu bir arada içeren tablet formunda bir takviye edici gıdadır.</p><h2>Ocean ExtraMag Özellikleri</h2><ul><li>Kutuda 90 tablet bulunur.</li><li>"Üçlü kombinasyon" olarak magnezyum malat, magnezyum bisglisinat ve magnezyum sitrat içerir.</li><li>Ambalajında 200 mg magnezyum ibaresi yer alır.</li><li>P5P (aktif B6 vitamini formu) içerir.</li><li>Takviye edici gıdadır.</li><li>Ambalajında gluten, şeker, laktoz, tatlandırıcı, koruyucu ve renklendirici içermediği belirtilir.</li><li>Ambalajı 60+30 tablet avantajlı paket olarak sunulur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı için ambalaj üzerindeki önerilere uyun. Tavsiye edilen günlük porsiyonu aşmayın. Tableti bir bardak su ile yutarak alın.</p><h2>Uyarılar</h2><p>Ürünü kullanmadan önce ambalaj üzerindeki bilgileri okuyun. Çocukların ulaşamayacağı yerde saklayın. Serin ve kuru bir yerde, doğrudan güneş ışığından uzakta saklayın. Takviye edici gıdalar normal beslenmenin yerine geçemez. İlaç değildir. Hamilelik ve emzirme dönemi ile hastalık veya ilaç kullanılması durumlarında doktorunuza danışın. Çocukların ulaşamayacağı yerde, serin ve kuru ortamda saklayın.</p><p>Ocean Extramag 90 Tablet ürününü Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI50-8694357340890]]></Product_code>
