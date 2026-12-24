@@ -35454,15 +35454,15 @@
 <Tax>1</Tax>
 <Stock>1</Stock>
 <Miad></Miad>
-<Price>475.06</Price>
-<Price2>580.46</Price2>
-<Price3>580.46</Price3>
-<Price4>603.17</Price4>
-<Price5>595.01</Price5>
-<Price6>585.34</Price6>
-<Price7>843.19</Price7>
-<Price8>806.40</Price8>
-<Price9>585.34</Price9>
+<Price>467.41</Price>
+<Price2>571.64</Price2>
+<Price3>571.64</Price3>
+<Price4>593.56</Price4>
+<Price5>585.43</Price5>
+<Price6>576.02</Price6>
+<Price7>832.22</Price7>
+<Price8>795.58</Price8>
+<Price9>576.02</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GU33QI</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00986</SaticiStokKodu>
@@ -73130,7 +73130,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>437.66</Price>
 <Price2>559.59</Price2>
@@ -89957,7 +89957,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>6426.00</Price>
 <Price2>7807.55</Price2>
@@ -90229,7 +90229,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>5850.00</Price>
 <Price2>7043.23</Price2>
