@@ -9206,7 +9206,7 @@
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
 <Stock>10</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2028-01-01</Miad>
 <Price>1784.07</Price>
 <Price2>2090.84</Price2>
 <Price3>2090.84</Price3>
@@ -25029,17 +25029,17 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>6</Stock>
 <Miad>2028-08-01</Miad>
-<Price>352.66</Price>
-<Price2>439.24</Price2>
-<Price3>439.24</Price3>
-<Price4>449.40</Price4>
-<Price5>441.71</Price5>
-<Price6>436.11</Price6>
-<Price7>667.58</Price7>
-<Price8>624.38</Price8>
-<Price9>436.11</Price9>
+<Price>399.41</Price>
+<Price2>493.18</Price2>
+<Price3>493.18</Price3>
+<Price4>508.13</Price4>
+<Price5>500.26</Price5>
+<Price6>493.11</Price6>
+<Price7>734.66</Price7>
+<Price8>689.56</Price8>
+<Price9>493.11</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKUGJ</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00690</SaticiStokKodu>
@@ -27541,7 +27541,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>4</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -32671,7 +32671,7 @@
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
 <Stock>8</Stock>
-<Miad>2029-07-01</Miad>
+<Miad>2027-10-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
 <Price3>502.99</Price3>
@@ -35302,36 +35302,6 @@
 <Image6>https://www.farmaneva.com/uploads/urunler/pharmaton-essential-men-30-film-kapli-tablet-10051.webp</Image6>
 <Image7>https://www.farmaneva.com/uploads/urunler/pharmaton-essential-men-30-film-kapli-tablet-10052.webp</Image7>
 <Description><![CDATA[<section><p><strong>Pharmaton Essential Men 30 Film Kaplı Tablet</strong>, 12 vitamin ve 6 mineral içeren, erkeklere yönelik hazırlanmış bir takviye edici gıdadır. </p><p>Günde 1 film kaplı tablet ile pratik kullanım sunan ürün, 30 tabletlik aylık ambalajda yer alır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>12 vitamin ve 6 mineral bir arada</li><li>Erkeklerin günlük ihtiyacı gözetilerek hazırlanmış formül</li><li>Kolay yutulan film kaplı tablet formu</li><li>30 tabletlik ambalaj</li></ul><h2>İçerik</h2><ul><li>C, D ve E vitaminleri ile B grubu vitaminleri</li><li>Magnezyum, çinko, demir, bakır, manganez ve selenyum mineralleri</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkin erkeklerde genellikle günde 1 film kaplı tablet suyla birlikte alınması önerilir. Doz ve kullanım süresi için ürün ambalajındaki yönergeleri dikkate alın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Düzenli ilaç kullanımı veya süregelen bir rahatsızlık durumunda hekiminize danışın. Çocukların erişemeyeceği yerde saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Pharmaton Essential Men günde kaç tablet alınır?</strong><br>Yetişkin erkeklerde genellikle günde 1 film kaplı tablet önerilir; doz için ambalajdaki yönergelere bakın.</p><p><strong>Kutuda kaç tablet var?</strong><br>30 film kaplı tablet içerir.</p><p><strong>Kimler için uygundur?</strong><br>Yetişkin erkeklere yönelik hazırlanmıştır.</p><p>Pharmaton Essential Men 30 Film Kaplı Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayınız.</p>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00979]]></Product_code>
-<Barcode>8683060010244</Barcode>
-<Name><![CDATA[Pharmaton Vitality 100 Tablet]]></Name>
-<Brand><![CDATA[Pharmaton]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Vitaminler]]></category>
-<subCategory><![CDATA[Multivitamin]]></subCategory>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2028-11-01</Miad>
-<Price>1147.41</Price>
-<Price2>1356.24</Price2>
-<Price3>1356.24</Price3>
-<Price4>1447.85</Price4>
-<Price5>1437.13</Price5>
-<Price6>1405.06</Price6>
-<Price7>1807.83</Price7>
-<Price8>1732.50</Price8>
-<Price9>1405.06</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKUS0</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00979</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-100-tablet-10053.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-100-tablet-10054.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-100-tablet-10055.webp</Image3>
-<Image4>https://www.farmaneva.com/uploads/urunler/pharmaton-vitality-100-tablet-10056.webp</Image4>
-<Description><![CDATA[<section><p><strong>Pharmaton Vitality 100 Kapsül</strong>, standardize Ginseng G115 ekstresi ile vitamin ve mineralleri bir arada içeren bir takviye edici gıdadır. Yoğun tempoda günlük vitamin ve mineral desteği arayan yetişkinler için hazırlanmıştır; 100 kapsüllük ambalajda sunulur.</p><h2>Pharmaton Vitality Özellikleri</h2><ul><li>Kapsül başına 40 mg standardize Panax ginseng kök ekstresi (G115) içerir.</li><li>A, C, D, E, B1, B2, B3, B6 ve B12 vitaminleri ile folik asit ve biotin içerir.</li><li>Kalsiyum, demir, manganez, çinko, bakır ve selenyum mineralleri içerir.</li><li>Vitamin C, A, D, çinko ve selenyum bağışıklık sisteminin normal fonksiyonuna katkıda bulunur.</li><li>B vitaminleri ve demir normal enerji metabolizmasına katkıda bulunur.</li><li>Soya lesitini içerir.</li><li>Glutensizdir.</li><li>100 kapsüllük ambalaj uzun süreli kullanıma uygundur.</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için günde 1 kapsül, tercihen sabah ve tok karnına alınır. Üretici, 3-4 aylık kullanımdan sonra 1-2 hafta ara verilmesini önerir. Ambalajdaki talimata uyun.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayın. Birden fazla multivitamin ürününü birlikte almayın. Soya alerjisi olanlar kullanmamalıdır. Hamilelik, emzirme veya düzenli ilaç kullanımında hekiminize danışın. Çocukların erişemeyeceği yerde saklayın.</p><p>Günlük vitamin ve mineral desteği arayanlar Pharmaton Vitality 100 Kapsül'ü Farmaneva'da bulabilir.</p></section><p>Normal beslenmenin yerine geçmez.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00981]]></Product_code>
@@ -48498,7 +48468,7 @@
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
 <Stock>8</Stock>
-<Miad>2027-01-01</Miad>
+<Miad>2028-08-01</Miad>
 <Price>612.00</Price>
 <Price2>738.47</Price2>
 <Price3>738.47</Price3>
@@ -53170,7 +53140,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2028-04-01</Miad>
 <Price>660.37</Price>
 <Price2>824.21</Price2>
@@ -53282,7 +53252,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2028-04-01</Miad>
 <Price>552.33</Price>
 <Price2>695.84</Price2>
@@ -53422,7 +53392,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Tonik]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2028-04-01</Miad>
 <Price>424.06</Price>
 <Price2>543.43</Price2>
@@ -53838,7 +53808,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>112</Stock>
+<Stock>110</Stock>
 <Miad>2028-01-01</Miad>
 <Price>469.96</Price>
 <Price2>597.97</Price2>
@@ -57248,7 +57218,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>7</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -63749,8 +63719,8 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
-<Miad>2027-03-01</Miad>
+<Stock>2</Stock>
+<Miad>2029-03-01</Miad>
 <Price>395.16</Price>
 <Price2>488.27</Price2>
 <Price3>488.27</Price3>
@@ -66508,7 +66478,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2029-10-01</Miad>
 <Price>352.62</Price>
 <Price2>439.19</Price2>
@@ -73485,7 +73455,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>0</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -73928,7 +73898,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>209</Stock>
+<Stock>205</Stock>
 <Miad></Miad>
 <Price>142.13</Price>
 <Price2>184.97</Price2>
@@ -73955,7 +73925,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad></Miad>
 <Price>129.21</Price>
 <Price2>170.45</Price2>
@@ -74015,9 +73985,9 @@
 <Tax>1</Tax>
 <Stock>49</Stock>
 <Miad></Miad>
-<Price>123.76</Price>
-<Price2>164.32</Price2>
-<Price3>164.32</Price3>
+<Price>123.75</Price>
+<Price2>164.31</Price2>
+<Price3>164.31</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74044,9 +74014,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>128.49</Price>
-<Price2>169.64</Price2>
-<Price3>169.64</Price3>
+<Price>128.48</Price>
+<Price2>169.63</Price2>
+<Price3>169.63</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74323,7 +74293,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Efervesan Tablet]]></subCategory>
 <Tax>1</Tax>
-<Stock>172</Stock>
+<Stock>171</Stock>
 <Miad></Miad>
 <Price>106.85</Price>
 <Price2>145.32</Price2>
@@ -74378,7 +74348,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>409</Stock>
+<Stock>403</Stock>
 <Miad></Miad>
 <Price>111.82</Price>
 <Price2>150.90</Price2>
@@ -74461,7 +74431,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>305</Stock>
+<Stock>300</Stock>
 <Miad></Miad>
 <Price>576.52</Price>
 <Price2>673.23</Price2>
@@ -74516,7 +74486,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>87</Stock>
+<Stock>67</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74543,7 +74513,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>41</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74569,7 +74539,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>94</Stock>
+<Stock>30</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -74768,7 +74738,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>251</Stock>
+<Stock>246</Stock>
 <Miad></Miad>
 <Price>214.70</Price>
 <Price2>275.97</Price2>
@@ -74934,7 +74904,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>53</Stock>
+<Stock>48</Stock>
 <Miad></Miad>
 <Price>277.33</Price>
 <Price2>347.59</Price2>
@@ -76433,7 +76403,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>20</Tax>
-<Stock>456</Stock>
+<Stock>454</Stock>
 <Miad></Miad>
 <Price>516.88</Price>
 <Price2>621.50</Price2>
@@ -76539,7 +76509,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>198.80</Price>
 <Price2>257.79</Price2>
@@ -76779,9 +76749,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>202.77</Price>
-<Price2>262.33</Price2>
-<Price3>262.33</Price3>
+<Price>200.78</Price>
+<Price2>260.06</Price2>
+<Price3>260.06</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77514,7 +77484,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Efervesan Tablet]]></subCategory>
 <Tax>1</Tax>
-<Stock>263</Stock>
+<Stock>258</Stock>
 <Miad></Miad>
 <Price>197.81</Price>
 <Price2>247.56</Price2>
@@ -78347,7 +78317,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>175</Stock>
+<Stock>173</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>269.16</Price2>
@@ -78435,9 +78405,9 @@
 <Tax>20</Tax>
 <Stock>144</Stock>
 <Miad></Miad>
-<Price>224.35</Price>
-<Price2>287.01</Price2>
-<Price3>287.01</Price3>
+<Price>224.23</Price>
+<Price2>286.87</Price2>
+<Price3>286.87</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79636,9 +79606,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>107.25</Price>
-<Price2>149.21</Price2>
-<Price3>149.21</Price3>
+<Price>107.17</Price>
+<Price2>149.12</Price2>
+<Price3>149.12</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79856,7 +79826,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>153</Stock>
+<Stock>152</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>416.26</Price2>
@@ -81405,7 +81375,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-09-01</Miad>
 <Price>690.96</Price>
 <Price2>829.58</Price2>
@@ -84792,7 +84762,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>500</Stock>
+<Stock>498</Stock>
 <Miad></Miad>
 <Price>198.79</Price>
 <Price2>248.66</Price2>
@@ -85241,7 +85211,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -85769,7 +85739,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>15</Stock>
 <Miad>2027-10-01</Miad>
 <Price>243.01</Price>
 <Price2>312.72</Price2>
@@ -87657,9 +87627,9 @@
 <Tax>20</Tax>
 <Stock>0</Stock>
 <Miad></Miad>
-<Price>444.18</Price>
-<Price2>538.37</Price2>
-<Price3>538.37</Price3>
+<Price>444.16</Price>
+<Price2>538.35</Price2>
+<Price3>538.35</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
