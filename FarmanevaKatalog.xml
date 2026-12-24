@@ -6462,7 +6462,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>396</Stock>
+<Stock>394</Stock>
 <Miad></Miad>
 <Price>803.16</Price>
 <Price2>993.88</Price2>
@@ -6630,7 +6630,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>58</Stock>
+<Stock>50</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -12880,17 +12880,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2027-08-01</Miad>
-<Price>327.49</Price>
-<Price2>418.82</Price2>
-<Price3>418.82</Price3>
-<Price4>428.12</Price4>
-<Price5>419.62</Price5>
-<Price6>414.06</Price6>
-<Price7>671.90</Price7>
-<Price8>622.99</Price8>
-<Price9>414.06</Price9>
+<Stock>24</Stock>
+<Miad>2028-08-01</Miad>
+<Price>540.00</Price>
+<Price2>667.42</Price2>
+<Price3>667.42</Price3>
+<Price4>701.34</Price4>
+<Price5>691.92</Price5>
+<Price6>678.31</Price6>
+<Price7>989.08</Price7>
+<Price8>930.09</Price8>
+<Price9>678.31</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL5RA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00358</SaticiStokKodu>
@@ -34147,7 +34147,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>17</Stock>
 <Miad>2028-07-01</Miad>
 <Price>288.06</Price>
 <Price2>364.70</Price2>
@@ -39462,7 +39462,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>64</Stock>
+<Stock>62</Stock>
 <Miad>2030-07-01</Miad>
 <Price>108.72</Price>
 <Price2>162.88</Price2>
@@ -48240,7 +48240,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>73</Stock>
+<Stock>72</Stock>
 <Miad></Miad>
 <Price>101.06</Price>
 <Price2>159.63</Price2>
@@ -48451,7 +48451,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>5</Stock>
 <Miad>2028-08-01</Miad>
 <Price>612.00</Price>
 <Price2>738.47</Price2>
@@ -53541,15 +53541,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54364,15 +54364,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2029-02-01</Miad>
-<Price>348.41</Price>
-<Price2>453.54</Price2>
-<Price3>453.54</Price3>
-<Price4>467.81</Price4>
-<Price5>458.14</Price5>
-<Price6>450.67</Price6>
-<Price7>753.51</Price7>
-<Price8>694.95</Price8>
-<Price9>450.67</Price9>
+<Price>408.00</Price>
+<Price2>524.34</Price2>
+<Price3>524.34</Price3>
+<Price4>546.46</Price4>
+<Price5>536.50</Price5>
+<Price6>526.45</Price6>
+<Price7>846.62</Price7>
+<Price8>784.70</Price8>
+<Price9>526.45</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099237</HepsiburadaSku>
 <SaticiStokKodu>8681511099237</SaticiStokKodu>
@@ -54651,7 +54651,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad>2028-06-01</Miad>
 <Price>1244.32</Price>
 <Price2>1468.06</Price2>
@@ -55678,7 +55678,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2028-09-01</Miad>
 <Price>365.41</Price>
 <Price2>463.18</Price2>
@@ -57202,7 +57202,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>7</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -67037,7 +67037,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2029-07-01</Miad>
 <Price>403.66</Price>
 <Price2>498.08</Price2>
@@ -68770,7 +68770,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>10</Stock>
 <Miad>2029-04-01</Miad>
 <Price>972.40</Price>
 <Price2>1154.31</Price2>
@@ -71712,15 +71712,15 @@
 <Tax>1</Tax>
 <Stock>1</Stock>
 <Miad>2029-07-01</Miad>
-<Price>1104.15</Price>
-<Price2>1306.33</Price2>
-<Price3>1306.33</Price3>
-<Price4>1393.50</Price4>
-<Price5>1382.95</Price5>
-<Price6>1352.32</Price6>
-<Price7>1745.76</Price7>
-<Price8>1672.19</Price8>
-<Price9>1352.32</Price9>
+<Price>1183.97</Price>
+<Price2>1398.43</Price2>
+<Price3>1398.43</Price3>
+<Price4>1493.78</Price4>
+<Price5>1482.92</Price5>
+<Price6>1449.64</Price6>
+<Price7>1860.28</Price7>
+<Price8>1783.48</Price8>
+<Price9>1449.64</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OOZRZE</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02106</SaticiStokKodu>
@@ -72020,15 +72020,15 @@
 <Tax>1</Tax>
 <Stock>1</Stock>
 <Miad>2029-08-01</Miad>
-<Price>760.66</Price>
-<Price2>910.00</Price2>
-<Price3>910.00</Price3>
-<Price4>961.97</Price4>
-<Price5>952.73</Price5>
-<Price6>933.54</Price6>
-<Price7>1252.95</Price7>
-<Price8>1193.25</Price8>
-<Price9>933.54</Price9>
+<Price>824.41</Price>
+<Price2>983.55</Price2>
+<Price3>983.55</Price3>
+<Price4>1042.06</Price4>
+<Price5>1032.57</Price5>
+<Price6>1011.27</Price6>
+<Price7>1344.41</Price7>
+<Price8>1282.14</Price8>
+<Price9>1011.27</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OP15Y9</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02117</SaticiStokKodu>
@@ -86745,7 +86745,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>165</Stock>
+<Stock>164</Stock>
 <Miad>2030-03-01</Miad>
 <Price>151.21</Price>
 <Price2>206.80</Price2>
