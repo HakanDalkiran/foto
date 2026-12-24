@@ -6462,17 +6462,17 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad></Miad>
-<Price>764.91</Price>
-<Price2>948.43</Price2>
-<Price3>948.43</Price3>
-<Price4>1017.57</Price4>
-<Price5>1005.83</Price5>
-<Price6>980.30</Price6>
-<Price7>1404.29</Price7>
-<Price8>1233.08</Price8>
-<Price9>980.30</Price9>
+<Stock>198</Stock>
+<Miad>2027-04-01</Miad>
+<Price>803.16</Price>
+<Price2>993.88</Price2>
+<Price3>993.88</Price3>
+<Price4>1068.06</Price4>
+<Price5>1056.12</Price5>
+<Price6>1028.94</Price6>
+<Price7>1464.06</Price7>
+<Price8>1286.80</Price8>
+<Price9>1028.94</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKZ8P</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00183</SaticiStokKodu>
@@ -25423,7 +25423,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2028-09-01</Miad>
 <Price>328.95</Price>
 <Price2>411.88</Price2>
@@ -39047,17 +39047,17 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2028-10-01</Miad>
-<Price>415.63</Price>
-<Price2>521.93</Price2>
-<Price3>521.93</Price3>
-<Price4>541.44</Price4>
-<Price5>532.56</Price5>
-<Price6>523.66</Price6>
-<Price7>803.45</Price7>
-<Price8>750.36</Price8>
-<Price9>523.66</Price9>
+<Stock>276</Stock>
+<Miad>2027-10-01</Miad>
+<Price>497.16</Price>
+<Price2>617.31</Price2>
+<Price3>617.31</Price3>
+<Price4>646.26</Price4>
+<Price5>637.03</Price5>
+<Price6>625.04</Price6>
+<Price7>925.14</Price7>
+<Price8>868.18</Price8>
+<Price9>625.04</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000TPKY43</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01074</SaticiStokKodu>
