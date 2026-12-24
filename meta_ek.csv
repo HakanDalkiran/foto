@@ -319,6 +319,7 @@ FRMNV00352,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takvi
 FRMNV00353,Vitamin & Takviye > Vitaminler > Efervesan Tablet,525,Vitamin & Takviye,G-D
 FRMNV00354,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00356,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
+FRMNV00357,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00358,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00362,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-C
 FRMNV00364,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
@@ -1959,7 +1960,7 @@ FRMNV02098,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Ki
 FRMNV02099,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
 FRMNV02100,Kişisel Bakım > Saç Bakımı > Saç Serumu,486,Kişisel Bakım,G-D
 FRMNV02101,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-A
-FRMNV02102,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-A
+FRMNV02102,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-C
 FRMNV02103,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-A
 FRMNV02104,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
 FRMNV02105,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
@@ -2527,6 +2528,8 @@ CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,C
 FRMNV02387,Anne & Bebek > Bebek Bakımı > Bebek Pişik Kremi,2949,Anne & Bebek,G-B
 FRMNV02388,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-A
 CC21-8680176000169,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-A
+FRMNV02389,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
+FRMNV02390,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
