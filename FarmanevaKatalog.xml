@@ -14553,7 +14553,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>26</Stock>
+<Stock>25</Stock>
 <Miad></Miad>
 <Price>218.36</Price>
 <Price2>299.01</Price2>
@@ -57248,7 +57248,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -75357,7 +75357,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>240</Stock>
 <Miad></Miad>
 <Price>376.73</Price>
 <Price2>461.24</Price2>
@@ -79636,9 +79636,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>107.17</Price>
-<Price2>149.12</Price2>
-<Price3>149.12</Price3>
+<Price>107.07</Price>
+<Price2>149.01</Price2>
+<Price3>149.01</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
