@@ -157,7 +157,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>1564.77</Price>
 <Price2>1866.27</Price2>
@@ -1915,7 +1915,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>8</Stock>
 <Miad>2027-10-01</Miad>
 <Price>423.30</Price>
 <Price2>520.74</Price2>
@@ -10017,7 +10017,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Vücut Losyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>84</Stock>
+<Stock>83</Stock>
 <Miad></Miad>
 <Price>126.65</Price>
 <Price2>190.04</Price2>
@@ -41155,7 +41155,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2029-09-01</Miad>
 <Price>163.97</Price>
 <Price2>234.38</Price2>
@@ -46580,7 +46580,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>10</Tax>
-<Stock>42</Stock>
+<Stock>41</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1062.41</Price>
 <Price2>1278.57</Price2>
@@ -48423,7 +48423,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-08-01</Miad>
 <Price>612.00</Price>
 <Price2>738.47</Price2>
