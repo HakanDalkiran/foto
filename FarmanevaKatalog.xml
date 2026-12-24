@@ -69683,7 +69683,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>3</Stock>
 <Miad>2029-03-01</Miad>
 <Price>168.22</Price>
 <Price2>226.42</Price2>
@@ -74043,9 +74043,9 @@
 <Tax>1</Tax>
 <Stock>49</Stock>
 <Miad></Miad>
-<Price>123.77</Price>
-<Price2>164.33</Price2>
-<Price3>164.33</Price3>
+<Price>123.76</Price>
+<Price2>164.32</Price2>
+<Price3>164.32</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74072,9 +74072,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>128.50</Price>
-<Price2>169.65</Price2>
-<Price3>169.65</Price3>
+<Price>128.49</Price>
+<Price2>169.64</Price2>
+<Price3>169.64</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -76461,7 +76461,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>20</Tax>
-<Stock>473</Stock>
+<Stock>471</Stock>
 <Miad></Miad>
 <Price>516.88</Price>
 <Price2>621.50</Price2>
@@ -78153,7 +78153,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>195</Stock>
+<Stock>193</Stock>
 <Miad></Miad>
 <Price>221.17</Price>
 <Price2>283.37</Price2>
@@ -78375,7 +78375,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>196</Stock>
+<Stock>190</Stock>
 <Miad></Miad>
 <Price>208.74</Price>
 <Price2>269.16</Price2>
@@ -79664,9 +79664,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.68</Price>
-<Price2>148.57</Price2>
-<Price3>148.57</Price3>
+<Price>106.58</Price>
+<Price2>148.45</Price2>
+<Price3>148.45</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
