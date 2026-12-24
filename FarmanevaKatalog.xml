@@ -716,7 +716,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2027-03-01</Miad>
 <Price>92.56</Price>
 <Price2>139.13</Price2>
@@ -35452,17 +35452,17 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Emzikleri]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>467.41</Price>
-<Price2>571.64</Price2>
-<Price3>571.64</Price3>
-<Price4>593.56</Price4>
-<Price5>585.43</Price5>
-<Price6>576.02</Price6>
-<Price7>832.22</Price7>
-<Price8>795.58</Price8>
-<Price9>576.02</Price9>
+<Price>475.06</Price>
+<Price2>580.46</Price2>
+<Price3>580.46</Price3>
+<Price4>603.17</Price4>
+<Price5>595.01</Price5>
+<Price6>585.34</Price6>
+<Price7>843.19</Price7>
+<Price8>806.40</Price8>
+<Price9>585.34</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GU33QI</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00986</SaticiStokKodu>
@@ -39940,7 +39940,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>3</Stock>
 <Miad>2027-02-01</Miad>
 <Price>89.17</Price>
 <Price2>135.21</Price2>
@@ -47684,7 +47684,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>12</Stock>
 <Miad>2027-02-01</Miad>
 <Price>653.09</Price>
 <Price2>785.88</Price2>
@@ -61012,7 +61012,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2028-02-01</Miad>
 <Price>181.05</Price>
 <Price2>254.68</Price2>
@@ -67333,15 +67333,15 @@
 <Tax>10</Tax>
 <Stock>86</Stock>
 <Miad>2029-11-01</Miad>
-<Price>458.91</Price>
-<Price2>572.56</Price2>
-<Price3>572.56</Price3>
-<Price4>597.08</Price4>
-<Price5>588.01</Price5>
-<Price6>577.48</Price6>
-<Price7>868.05</Price7>
-<Price8>812.90</Price8>
-<Price9>577.48</Price9>
+<Price>456.36</Price>
+<Price2>569.58</Price2>
+<Price3>569.58</Price3>
+<Price4>593.80</Price4>
+<Price5>584.75</Price5>
+<Price6>574.31</Price6>
+<Price7>864.24</Price7>
+<Price8>809.22</Price8>
+<Price9>574.31</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>5206892100278</HepsiburadaSku>
 <SaticiStokKodu>5206892100278</SaticiStokKodu>
@@ -67620,15 +67620,15 @@
 <Tax>10</Tax>
 <Stock>80</Stock>
 <Miad>2029-09-01</Miad>
-<Price>361.16</Price>
-<Price2>458.21</Price2>
-<Price3>458.21</Price3>
-<Price4>471.41</Price4>
-<Price5>462.76</Price5>
-<Price6>455.93</Price6>
-<Price7>722.15</Price7>
-<Price8>671.65</Price8>
-<Price9>455.93</Price9>
+<Price>358.61</Price>
+<Price2>455.22</Price2>
+<Price3>455.22</Price3>
+<Price4>468.13</Price4>
+<Price5>459.50</Price5>
+<Price6>452.76</Price6>
+<Price7>718.35</Price7>
+<Price8>667.96</Price8>
+<Price9>452.76</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680010052</HepsiburadaSku>
 <SaticiStokKodu>8699680010052</SaticiStokKodu>
@@ -67732,15 +67732,15 @@
 <Tax>1</Tax>
 <Stock>11</Stock>
 <Miad>2028-11-01</Miad>
-<Price>1266.41</Price>
-<Price2>1493.55</Price2>
-<Price3>1493.55</Price3>
-<Price4>1597.35</Price4>
-<Price5>1586.18</Price5>
-<Price6>1550.15</Price6>
-<Price7>1978.56</Price7>
-<Price8>1898.43</Price8>
-<Price9>1550.15</Price9>
+<Price>1262.16</Price>
+<Price2>1488.64</Price2>
+<Price3>1488.64</Price3>
+<Price4>1592.01</Price4>
+<Price5>1580.85</Price5>
+<Price6>1544.96</Price6>
+<Price7>1972.46</Price7>
+<Price8>1892.50</Price8>
+<Price9>1544.96</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699680092201</HepsiburadaSku>
 <SaticiStokKodu>8699680092201</SaticiStokKodu>
@@ -72715,7 +72715,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>2</Stock>
 <Miad>2027-12-01</Miad>
 <Price>386.66</Price>
 <Price2>488.04</Price2>
@@ -81496,7 +81496,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>75</Stock>
+<Stock>76</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -86328,6 +86328,34 @@
 <Origin>TR</Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/8680512660446-0_ly32n.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli</strong>, erkeklere &#246;zel &#231;ok bile&#351;enli tablet formundaki takviye edici g&#305;da ile seyahat boyu &#351;ampuan&#305; bir arada sunan settir. Kutuda 30 tablet bulunur; hediye olarak 100 ml erkeklere &#246;zel multivitamin &#351;ampuan verilir.</p><h2>Bioxcin Men Hair Set &#214;zellikleri</h2><ul><li>Sette 30 tablet ve 100 ml seyahat boy &#351;ampuan bulunur.</li><li>Ambalaj&#305;nda 21 vitamin, mineral ve bitkisel kompleks ibaresi yer al&#305;r.</li><li>Tablet ba&#351;&#305;na 150 mg hidrolize keratin ve 50 mg L-arjinin i&#231;erir.</li><li>Is&#305;rgan k&#246;k&#252; ve c&#252;ce palmiye ekstresi ile L-sistein, L-karnitin i&#231;erir.</li><li>Tablet ba&#351;&#305;na 2500 mcg biotin ve 10 mg &#231;inko i&#231;erir.</li><li>Yeti&#351;kinler i&#231;in takviye edici g&#305;dad&#305;r.</li><li>Hediye &#351;ampuan erkeklere &#246;zel multivitamin &#351;ampuand&#305;r.</li><li>Seyahat boyu &#351;ampuan &#231;antada kolayca ta&#351;&#305;n&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Yeti&#351;kinler i&#231;in &#246;nerilen kullan&#305;m g&#252;nde 1 tablettir; yemekle birlikte veya yemekten sonra, &#231;i&#287;nenmeden bol suyla al&#305;n&#305;r. &#350;ampuan&#305; ambalaj&#305;ndaki talimata g&#246;re kullan&#305;n ve g&#252;nl&#252;k porsiyonu a&#351;may&#305;n.</p><h2>Uyar&#305;lar</h2><p>Takviye edici g&#305;dalar normal beslenmenin yerine ge&#231;mez. Hamilelik, emzirme, hastal&#305;k veya ila&#231; kullan&#305;m&#305; durumunda doktorunuza dan&#305;&#351;&#305;n. Serin ve kuru yerde, &#231;ocuklar&#305;n eri&#351;emeyece&#287;i &#351;ekilde saklay&#305;n. &#350;ampuan&#305;n g&#246;zle temas&#305;nda bol suyla durulay&#305;n.</p><p>Erkeklere &#246;zel tablet ve &#351;ampuan&#305; tek sette arayanlar Bioxcin Men Hair Set 30 Tablet + 100 ml &#350;ampuan Hediyeli'&#305; Farmaneva'da bulabilir.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02366]]></Product_code>
+<Barcode>8683060590029</Barcode>
+<Name><![CDATA[Enterogermina Minies Comfort Probiyotik Damla 8 ml]]></Name>
+<Brand><![CDATA[Enterogermina]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Probiyotik]]></category>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2028-02-01</Miad>
+<Price>330.00</Price>
+<Price2>400.00</Price2>
+<Price3>400.00</Price3>
+<Price4>413.99</Price4>
+<Price5>435.00</Price5>
+<Price6>435.00</Price6>
+<Price7>635.07</Price7>
+<Price8>592.78</Price8>
+<Price9>435.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000VEPN5Y</HepsiburadaSku>
+<SaticiStokKodu>FRMNV02366</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8683060590029-0_juxex.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8683060590029-1_fruf7.jpg</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8683060590029-2_qtk5f.jpg</Image3>
+<Description><![CDATA[<section><p><strong>Enterogermina Minies Comfort Probiyotik Damla 8 ml</strong>, Bifidobacterium animalis subsp. lactis (BB-12) i&#231;eren, 8 ml'lik &#351;i&#351;ede sunulan s&#305;v&#305; formda bir probiyotik takviye edici g&#305;dad&#305;r. G&#252;nl&#252;k porsiyon olan 6 damlada 1 milyar kob (1x10&#8313;) BB-12 bulunur. 3-10 ya&#351; grubu &#231;ocuklar i&#231;in haz&#305;rlanm&#305;&#351;t&#305;r.</p><h2>Enterogermina Minies Comfort &#214;zellikleri</h2><ul><li>6 damlada 1x10&#8313; kob Bifidobacterium animalis subsp. lactis (BB-12) bulunur.</li><li>&#220;r&#252;n 8 ml'lik damlal&#305;kl&#305; &#351;i&#351;ede gelir.</li><li>Gluten ve laktoz i&#231;ermez.</li><li>Di&#287;er bile&#351;enleri y&#252;ksek oleik asitli ay&#231;i&#231;ek ya&#287;&#305;, sukroz, maltodekstrin, alfa-tokoferol ve sodyum askorbatt&#305;r.</li><li>&#304;talya'da &#252;retilir.</li><li>Ambalaj&#305;nda takviye edici g&#305;da oldu&#287;u belirtilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>3-10 ya&#351; &#231;ocuklar i&#231;in g&#252;nde 1 kez 6 damla &#246;nerilir. Tercihen yemeklerden &#246;nce al&#305;n&#305;r; s&#252;t veya yemekle birlikte de al&#305;nabilir. Kullanmadan &#246;nce &#351;i&#351;e iyice &#231;alkalan&#305;r. A&#287;z&#305; s&#305;k&#305;ca kapal&#305;, serin ve g&#252;ne&#351; g&#246;rmeyen bir yerde, 30&#176;C'nin alt&#305;nda saklan&#305;r; a&#231;&#305;ld&#305;ktan sonra 4 hafta i&#231;inde t&#252;ketilir.</p><h2>Uyar&#305;lar</h2><p>&#304;la&#231; de&#287;ildir ve normal beslenmenin yerini tutmaz. &#214;nerilen g&#252;nl&#252;k miktar&#305; a&#351;may&#305;n. &#199;ocuklar&#305;n ula&#351;amayaca&#287;&#305; yerde saklay&#305;n. Hastal&#305;&#287;&#305; olan ya da ila&#231; kullanan &#231;ocuklarda kullanmadan &#246;nce doktora dan&#305;&#351;&#305;n.</p><p>&#199;ocuklar i&#231;in damla formunda probiyotik arayanlar Enterogermina Minies Comfort Probiyotik Damla 8 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02367]]></Product_code>
