@@ -14525,7 +14525,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad></Miad>
 <Price>218.36</Price>
 <Price2>299.01</Price2>
@@ -41776,7 +41776,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>220</Stock>
+<Stock>219</Stock>
 <Miad>2027-07-01</Miad>
 <Price>367.96</Price>
 <Price2>456.89</Price2>
@@ -52797,7 +52797,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2029-03-01</Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -58097,7 +58097,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>99</Stock>
 <Miad>2027-10-01</Miad>
 <Price>296.56</Price>
 <Price2>391.93</Price2>
@@ -62177,7 +62177,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>27</Stock>
+<Stock>26</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -64926,17 +64926,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2028-09-01</Miad>
-<Price>201.88</Price>
-<Price2>265.26</Price2>
-<Price3>265.26</Price3>
-<Price4>259.97</Price4>
-<Price5>252.85</Price5>
-<Price6>252.29</Price6>
-<Price7>451.26</Price7>
-<Price8>403.16</Price8>
-<Price9>252.29</Price9>
+<Stock>59</Stock>
+<Miad>2027-09-01</Miad>
+<Price>217.60</Price>
+<Price2>283.40</Price2>
+<Price3>283.40</Price3>
+<Price4>279.72</Price4>
+<Price5>272.54</Price5>
+<Price6>271.45</Price6>
+<Price7>473.81</Price7>
+<Price8>425.08</Price8>
+<Price9>271.45</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9HY2</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01870</SaticiStokKodu>
@@ -67349,7 +67349,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>46</Stock>
+<Stock>45</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -81542,7 +81542,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>54</Stock>
+<Stock>78</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -83015,7 +83015,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>20</Stock>
+<Stock>19</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
