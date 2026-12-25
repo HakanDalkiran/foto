@@ -1622,7 +1622,7 @@
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
 <Stock>10</Stock>
-<Miad>2027-04-01</Miad>
+<Miad>2027-10-01</Miad>
 <Price>824.41</Price>
 <Price2>983.55</Price2>
 <Price3>983.55</Price3>
@@ -1834,7 +1834,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
 <Stock>120</Stock>
-<Miad>2027-03-01</Miad>
+<Miad>2029-11-01</Miad>
 <Price>382.41</Price>
 <Price2>473.56</Price2>
 <Price3>473.56</Price3>
@@ -1915,7 +1915,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>25</Stock>
 <Miad>2027-10-01</Miad>
 <Price>423.30</Price>
 <Price2>520.74</Price2>
@@ -1942,7 +1942,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>24</Stock>
 <Miad>2027-10-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -4293,7 +4293,7 @@
 <subCategory><![CDATA[Göz Nemlendirici]]></subCategory>
 <Tax>20</Tax>
 <Stock>1</Stock>
-<Miad>2029-04-01</Miad>
+<Miad>2029-05-01</Miad>
 <Price>1062.41</Price>
 <Price2>1301.92</Price2>
 <Price3>1301.92</Price3>
@@ -6009,57 +6009,6 @@
 </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00170]]></Product_code>
-<Barcode>8683060570083</Barcode>
-<Name><![CDATA[Bisolnatur Bitkisel Şurup 128 gr]]></Name>
-<Brand><![CDATA[Bisolnatur]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Şurup]]></subCategory>
-<Tax>1</Tax>
-<Stock>28</Stock>
-<Miad>2029-02-01</Miad>
-<Price>278.19</Price>
-<Price2>420.00</Price2>
-<Price3>420.00</Price3>
-<Price4>499.00</Price4>
-<Price5>499.00</Price5>
-<Price6>499.00</Price6>
-<Price7>510.00</Price7>
-<Price8>510.00</Price8>
-<Price9>499.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQL4SM</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00170</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/bisolnatur-bitkisel-surup-128-gr-8213.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/bisolnatur-bitkisel-surup-128-gr-8214.webp</Image2>
-<Description><![CDATA[<section>
-<p><strong>Bisolnatur Bitkisel Şurup 128 gr</strong>, mızrak yapraklı sinirotu ve kekik ekstresini bal ile bir araya getiren bitkisel bir şuruptur. Renklendirici, koruyucu ve paraben içermeyen formülüyle çocuklar ve yetişkinler için hazırlanmıştır.</p>
-<h2>Bisolnatur Bitkisel Şurup 128 gr Özellikleri</h2>
-<ul>
-<li>Mızrak yapraklı sinirotu ve kekik ekstresi içerir.</li>
-<li>Bal ile tatlandırılmıştır.</li>
-<li>Renklendirici, koruyucu ve paraben içermez.</li>
-<li>Doğal portakal, limon ve şeftali aromalıdır.</li>
-<li>Çocuk ve yetişkin kullanımına uygundur.</li>
-<li>Şişe 128 gr'dır.</li>
-</ul>
-<h2>Nasıl Kullanılır?</h2>
-<p>1-6 yaş için günde 2 kez 5 ml, 6 yaş üzeri çocuklarda günde 2 kez 10 ml, yetişkinlerde günde 2-3 kez 10 ml alınması önerilir. Kullanmadan önce çalkalayın.</p>
-<h2>Uyarılar</h2>
-<p>Takviye edici gıdalar ilaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayın. Hamilelik, emzirme dönemi veya düzenli ilaç kullanımında hekiminize danışın. Çocukların ulaşamayacağı yerde, serin ve kuru ortamda saklayın. Takviye edici gıdalar normal beslenmenin yerine geçmez.</p>
-<h2>Sık Sorulan Sorular</h2>
-<h3>Bisolnatur şurup ne işe yarar?</h3>
-<p>Bisolnatur, mızrak yapraklı sinirotu ve kekik ekstresini bal ile bir araya getiren, çocuk ve yetişkin kullanımına uygun bitkisel bir takviye edici gıdadır.</p>
-<h3>Bisolnatur bitkisel şurubun içeriğinde neler var?</h3>
-<p>Mızrak yapraklı sinirotu ve kekik ekstresi ile bal içerir. Renklendirici, koruyucu ve paraben içermez; doğal portakal, limon ve şeftali aromalıdır.</p>
-<h3>Bisolnatur şurup nasıl kullanılır?</h3>
-<p>1-6 yaş için günde 2 kez 5 ml, 6 yaş üzeri çocuklarda günde 2 kez 10 ml, yetişkinlerde günde 2-3 kez 10 ml alınması önerilir. Kullanmadan önce çalkalayın.</p>
-<p>Bal ve bitki ekstresi içeren bir şurup arayanlar Bisolnatur Bitkisel Şurup'u Farmaneva'da bulabilir.</p>
-</section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00172]]></Product_code>
 <Barcode>8699956000930</Barcode>
 <Name><![CDATA[Bitex Bit Spreyi 100 ml + Şampuan 150 ml Çelik Tarak Hediyeli]]></Name>
@@ -6864,7 +6813,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>7</Stock>
 <Miad>2028-01-01</Miad>
 <Price>586.09</Price>
 <Price2>708.57</Price2>
@@ -16298,36 +16247,6 @@
 </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00451]]></Product_code>
-<Barcode>8689415912812</Barcode>
-<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
-<Brand><![CDATA[Hhs]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
-<Tax>1</Tax>
-<Stock>620</Stock>
-<Miad>2029-07-01</Miad>
-<Price>700.00</Price>
-<Price2>940.00</Price2>
-<Price3>940.00</Price3>
-<Price4>1100.00</Price4>
-<Price5>1100.00</Price5>
-<Price6>1100.00</Price6>
-<Price7>1100.00</Price7>
-<Price8>1100.00</Price8>
-<Price9>1100.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8689415912812</HepsiburadaSku>
-<SaticiStokKodu>8689415912812</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
-<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
 <Barcode>8699540024557</Barcode>
 <Name><![CDATA[Hidroten Çatlak Önlemeye Yardımcı Jel 100 ml]]></Name>
@@ -25108,7 +25027,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>44</Stock>
+<Stock>46</Stock>
 <Miad>2028-05-01</Miad>
 <Price>1869.07</Price>
 <Price2>2188.91</Price2>
@@ -27812,7 +27731,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>198.81</Price>
 <Price2>261.72</Price2>
@@ -32320,8 +32239,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>28</Stock>
-<Miad>2027-09-01</Miad>
+<Stock>2</Stock>
+<Miad>2029-02-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
 <Price3>689.33</Price3>
@@ -33429,7 +33348,7 @@
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
 <Stock>51</Stock>
-<Miad>2027-05-01</Miad>
+<Miad>2028-12-01</Miad>
 <Price>637.41</Price>
 <Price2>767.79</Price2>
 <Price3>767.79</Price3>
@@ -34489,7 +34408,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>44</Stock>
+<Stock>38</Stock>
 <Miad>2027-10-01</Miad>
 <Price>398.65</Price>
 <Price2>492.30</Price2>
@@ -43719,7 +43638,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad>2027-07-01</Miad>
 <Price>320.00</Price>
 <Price2>401.55</Price2>
@@ -48293,7 +48212,7 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>63</Stock>
+<Stock>68</Stock>
 <Miad></Miad>
 <Price>101.06</Price>
 <Price2>159.63</Price2>
@@ -53594,15 +53513,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53847,15 +53766,15 @@
 <Tax>20</Tax>
 <Stock>110</Stock>
 <Miad>2028-01-01</Miad>
-<Price>442.00</Price>
-<Price2>564.74</Price2>
-<Price3>564.74</Price3>
-<Price4>591.34</Price4>
-<Price5>581.21</Price5>
-<Price6>569.68</Price6>
-<Price7>899.74</Price7>
-<Price8>835.90</Price8>
-<Price9>569.68</Price9>
+<Price>469.96</Price>
+<Price2>597.97</Price2>
+<Price3>597.97</Price3>
+<Price4>628.25</Price4>
+<Price5>617.98</Price5>
+<Price6>605.24</Price6>
+<Price7>943.43</Price7>
+<Price8>878.01</Price8>
+<Price9>605.24</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -53903,15 +53822,15 @@
 <Tax>20</Tax>
 <Stock>101</Stock>
 <Miad>2028-08-01</Miad>
-<Price>433.50</Price>
-<Price2>554.64</Price2>
-<Price3>554.64</Price3>
-<Price4>580.12</Price4>
-<Price5>570.03</Price5>
-<Price6>558.88</Price6>
-<Price7>886.46</Price7>
-<Price8>823.10</Price8>
-<Price9>558.88</Price9>
+<Price>531.00</Price>
+<Price2>670.49</Price2>
+<Price3>670.49</Price3>
+<Price4>708.82</Price4>
+<Price5>698.24</Price5>
+<Price6>682.86</Price6>
+<Price7>1038.81</Price7>
+<Price8>969.94</Price8>
+<Price9>682.86</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EBAG</HepsiburadaSku>
 <SaticiStokKodu>850069595845</SaticiStokKodu>
@@ -54545,15 +54464,15 @@
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad>2029-04-01</Miad>
-<Price>180.97</Price>
-<Price2>254.58</Price2>
-<Price3>254.58</Price3>
-<Price4>246.79</Price4>
-<Price5>237.97</Price5>
-<Price6>237.75</Price6>
-<Price7>491.88</Price7>
-<Price8>428.69</Price8>
-<Price9>237.75</Price9>
+<Price>198.90</Price>
+<Price2>275.89</Price2>
+<Price3>275.89</Price3>
+<Price4>270.46</Price4>
+<Price5>261.55</Price5>
+<Price6>260.55</Price6>
+<Price7>519.90</Price7>
+<Price8>455.69</Price8>
+<Price9>260.55</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099275</HepsiburadaSku>
 <SaticiStokKodu>8681511099275</SaticiStokKodu>
@@ -57255,7 +57174,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2028-04-01</Miad>
 <Price>1128.72</Price>
 <Price2>1334.68</Price2>
@@ -62184,7 +62103,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -68768,7 +68687,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -69465,7 +69384,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2029-10-01</Miad>
 <Price>412.16</Price>
 <Price2>507.89</Price2>
@@ -69551,7 +69470,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>158</Stock>
+<Stock>157</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -71680,17 +71599,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>28</Stock>
 <Miad>2029-09-01</Miad>
-<Price>381.56</Price>
-<Price2>472.58</Price2>
-<Price3>472.58</Price3>
-<Price4>485.70</Price4>
-<Price5>477.90</Price5>
-<Price6>471.35</Price6>
-<Price7>709.05</Price7>
-<Price8>664.67</Price8>
-<Price9>471.35</Price9>
+<Price>569.41</Price>
+<Price2>689.33</Price2>
+<Price3>689.33</Price3>
+<Price4>721.70</Price4>
+<Price5>713.19</Price5>
+<Price6>700.37</Price6>
+<Price7>978.56</Price7>
+<Price8>926.59</Price8>
+<Price9>700.37</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OP0HM5</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02103</SaticiStokKodu>
@@ -80792,7 +80711,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>10</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-10-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -86558,7 +86477,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>57</Stock>
+<Stock>60</Stock>
 <Miad>2029-11-01</Miad>
 <Price>148.66</Price>
 <Price2>203.86</Price2>
@@ -86826,7 +86745,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>158</Stock>
+<Stock>160</Stock>
 <Miad>2030-03-01</Miad>
 <Price>151.21</Price>
 <Price2>206.80</Price2>
@@ -86853,7 +86772,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>228</Stock>
+<Stock>459</Stock>
 <Miad>2030-03-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -86905,7 +86824,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>22</Stock>
 <Miad>2028-01-01</Miad>
 <Price>693.51</Price>
 <Price2>832.52</Price2>
@@ -87710,8 +87629,8 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad></Miad>
+<Stock>1</Stock>
+<Miad>2029-06-01</Miad>
 <Price>743.66</Price>
 <Price2>923.18</Price2>
 <Price3>923.18</Price3>
