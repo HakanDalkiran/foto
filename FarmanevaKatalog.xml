@@ -12095,7 +12095,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
 <Price>1253.66</Price>
 <Price2>1529.17</Price2>
@@ -14525,7 +14525,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>218.36</Price>
 <Price2>299.01</Price2>
@@ -34517,7 +34517,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>9</Stock>
 <Miad>2030-07-01</Miad>
 <Price>687.56</Price>
 <Price2>825.65</Price2>
@@ -57573,7 +57573,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>198</Stock>
 <Miad>2027-10-01</Miad>
 <Price>622.96</Price>
 <Price2>764.48</Price2>
@@ -58023,7 +58023,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>19</Stock>
+<Stock>0</Stock>
 <Miad>2027-10-01</Miad>
 <Price>296.56</Price>
 <Price2>391.93</Price2>
