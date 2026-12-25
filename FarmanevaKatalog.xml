@@ -3924,7 +3924,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -6324,7 +6324,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>214</Stock>
+<Stock>213</Stock>
 <Miad></Miad>
 <Price>721.56</Price>
 <Price2>879.82</Price2>
@@ -7124,7 +7124,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>24</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>679.06</Price>
 <Price2>846.42</Price2>
@@ -7268,7 +7268,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>650.16</Price>
 <Price2>812.08</Price2>
@@ -12933,7 +12933,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>106</Stock>
+<Stock>101</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1021.70</Price>
 <Price2>1211.19</Price2>
@@ -25495,7 +25495,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-01-01</Miad>
 <Price>1136.25</Price>
 <Price2>1343.36</Price2>
@@ -27513,7 +27513,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -27674,7 +27674,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2028-10-01</Miad>
 <Price>305.91</Price>
 <Price2>385.29</Price2>
@@ -27731,7 +27731,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>198.81</Price>
 <Price2>261.72</Price2>
@@ -35167,6 +35167,36 @@
 <p>Yalnızca haricen kullanılır; göz ile temasından kaçının, temas hâlinde bol suyla durulayın. Ciltte kızarıklık, tahriş veya hassasiyet gözlenirse kullanımı bırakın; hassas ciltlerde önce küçük bir alanda denenmesi önerilir.</p>
 <p>Farmaneva güvencesiyle cilt temizliği rutininize yönelik çözümü evinize taşır.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00976]]></Product_code>
+<Barcode>8683060150018</Barcode>
+<Name><![CDATA[Pharmaton 50 Plus 30 Kapsül]]></Name>
+<Brand><![CDATA[Pharmaton]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>40</Stock>
+<Miad>2028-11-01</Miad>
+<Price>440.00</Price>
+<Price2>548.00</Price2>
+<Price3>548.00</Price3>
+<Price4>544.99</Price4>
+<Price5>544.00</Price5>
+<Price6>543.96</Price6>
+<Price7>790.00</Price7>
+<Price8>740.00</Price8>
+<Price9>543.96</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKUA9</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00976</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10039.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10040.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10041.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10042.webp</Image4>
+<Description><![CDATA[<section><p><strong>Pharmaton 50 Plus 30 Kapsül</strong>, 50 yaş ve üzeri yetişkinler için hazırlanmış; omega-3 yağ asitleri, vitaminler ve mineralleri bir arada sunan bir takviye edici gıdadır. 30 kapsüllük ambalajıyla bir aylık günlük kullanıma uygundur.</p><h2>Pharmaton 50 Plus 30 Kapsül Özellikleri</h2><ul><li>30 kapsüllük ambalajda sunulur.</li><li>Her kapsülde 250 mg omega-3 yağ asidi bulunur (62,5 mg EPA ve 40 mg DHA).</li><li>C, D ve E vitaminleri ile B grubu vitaminleri içerir.</li><li>Folik asit içerir.</li><li>Çinko, demir, bakır ve selenyum minerallerini içerir.</li><li>50 yaş ve üzeri yetişkinlerin günlük kullanımına uygundur.</li><li>Günde tek kapsül kullanım kolaylığı sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 kapsül, tercihen sabah kahvaltıyla birlikte bir bardak su ile alınır. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Sürekli ilaç kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Serin ve kuru yerde, güneş ışığından uzakta, çocukların erişemeyeceği yerde saklayın.</p><p>Günlük multivitamin, mineral ve omega-3 desteği arayan yetişkinler Pharmaton 50 Plus 30 Kapsül ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00977]]></Product_code>
@@ -64156,7 +64186,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>29</Stock>
 <Miad>2029-10-01</Miad>
 <Price>713.91</Price>
 <Price2>856.06</Price2>
@@ -65184,8 +65214,8 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
-<Miad>2027-05-01</Miad>
+<Stock>2</Stock>
+<Miad>2028-03-01</Miad>
 <Price>2119.82</Price>
 <Price2>2478.24</Price2>
 <Price3>2478.24</Price3>
@@ -66441,7 +66471,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2029-10-01</Miad>
 <Price>352.62</Price>
 <Price2>439.19</Price2>
@@ -67653,7 +67683,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>62</Stock>
+<Stock>61</Stock>
 <Miad>2030-08-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
@@ -68721,7 +68751,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>29</Stock>
+<Stock>24</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -69476,7 +69506,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>38</Stock>
+<Stock>37</Stock>
 <Miad>2029-04-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -69504,7 +69534,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>156</Stock>
+<Stock>154</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -85728,7 +85758,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>11</Stock>
 <Miad>2027-10-01</Miad>
 <Price>243.01</Price>
 <Price2>312.72</Price2>
@@ -86806,7 +86836,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>231</Stock>
+<Stock>230</Stock>
 <Miad>2030-03-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -87718,7 +87748,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>23</Stock>
 <Miad>2029-12-01</Miad>
 <Price>1372.66</Price>
 <Price2>1616.14</Price2>
