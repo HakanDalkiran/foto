@@ -2185,17 +2185,17 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2028-02-01</Miad>
-<Price>421.58</Price>
-<Price2>528.89</Price2>
-<Price3>528.89</Price3>
-<Price4>549.09</Price4>
-<Price5>540.18</Price5>
-<Price6>531.06</Price6>
-<Price7>812.33</Price7>
-<Price8>758.96</Price8>
-<Price9>531.06</Price9>
+<Stock>485</Stock>
+<Miad>2027-01-01</Miad>
+<Price>424.06</Price>
+<Price2>531.79</Price2>
+<Price3>531.79</Price3>
+<Price4>552.28</Price4>
+<Price5>543.36</Price5>
+<Price6>534.15</Price6>
+<Price7>816.03</Price7>
+<Price8>762.54</Price8>
+<Price9>534.15</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699856710083</HepsiburadaSku>
 <SaticiStokKodu>8699856710083</SaticiStokKodu>
@@ -44258,17 +44258,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>500</Stock>
 <Miad>2027-04-01</Miad>
-<Price>820.00</Price>
-<Price2>978.47</Price2>
-<Price3>978.47</Price3>
-<Price4>1036.52</Price4>
-<Price5>1027.05</Price5>
-<Price6>1005.89</Price6>
-<Price7>1338.09</Price7>
-<Price8>1275.99</Price8>
-<Price9>1005.89</Price9>
+<Price>844.14</Price>
+<Price2>1006.32</Price2>
+<Price3>1006.32</Price3>
+<Price4>1066.85</Price4>
+<Price5>1057.28</Price5>
+<Price6>1035.32</Price6>
+<Price7>1372.72</Price7>
+<Price8>1309.65</Price8>
+<Price9>1035.32</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL43H</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01237</SaticiStokKodu>
@@ -66868,7 +66868,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-08-01</Miad>
 <Price>266.81</Price>
 <Price2>340.18</Price2>
@@ -67275,7 +67275,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>41</Stock>
+<Stock>40</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -72687,7 +72687,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2027-12-01</Miad>
 <Price>386.66</Price>
 <Price2>488.04</Price2>
