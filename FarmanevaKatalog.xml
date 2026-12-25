@@ -11462,15 +11462,15 @@
 <Tax>20</Tax>
 <Stock>298</Stock>
 <Miad></Miad>
-<Price>305.91</Price>
-<Price2>403.04</Price2>
-<Price3>403.04</Price3>
-<Price4>411.71</Price4>
-<Price5>402.26</Price5>
-<Price6>396.63</Price6>
-<Price7>687.10</Price7>
-<Price8>630.95</Price8>
-<Price9>396.63</Price9>
+<Price>244.80</Price>
+<Price2>330.43</Price2>
+<Price3>330.43</Price3>
+<Price4>331.05</Price4>
+<Price5>321.90</Price5>
+<Price6>318.92</Price6>
+<Price7>591.62</Price7>
+<Price8>538.92</Price8>
+<Price9>318.92</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL3GF</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00314</SaticiStokKodu>
@@ -32239,17 +32239,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-02-01</Miad>
-<Price>381.56</Price>
-<Price2>472.58</Price2>
-<Price3>472.58</Price3>
-<Price4>485.70</Price4>
-<Price5>477.90</Price5>
-<Price6>471.35</Price6>
-<Price7>709.05</Price7>
-<Price8>664.67</Price8>
-<Price9>471.35</Price9>
+<Stock>28</Stock>
+<Miad>2027-09-01</Miad>
+<Price>569.41</Price>
+<Price2>689.33</Price2>
+<Price3>689.33</Price3>
+<Price4>721.70</Price4>
+<Price5>713.19</Price5>
+<Price6>700.37</Price6>
+<Price7>978.56</Price7>
+<Price8>926.59</Price8>
+<Price9>700.37</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKYEA</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00889</SaticiStokKodu>
@@ -34293,7 +34293,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-02-01</Miad>
 <Price>355.21</Price>
 <Price2>442.18</Price2>
@@ -53513,15 +53513,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>594.06</Price>
-<Price2>745.42</Price2>
-<Price3>745.42</Price3>
-<Price4>792.05</Price4>
-<Price5>781.16</Price5>
-<Price6>763.05</Price6>
-<Price7>1137.34</Price7>
-<Price8>1064.91</Price8>
-<Price9>763.05</Price9>
+<Price>573.75</Price>
+<Price2>721.29</Price2>
+<Price3>721.29</Price3>
+<Price4>765.25</Price4>
+<Price5>754.46</Price5>
+<Price6>737.22</Price6>
+<Price7>1105.60</Price7>
+<Price8>1034.32</Price8>
+<Price9>737.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54363,15 +54363,15 @@
 <Tax>20</Tax>
 <Stock>12</Stock>
 <Miad>2029-06-01</Miad>
-<Price>577.91</Price>
-<Price2>726.23</Price2>
-<Price3>726.23</Price3>
-<Price4>770.74</Price4>
-<Price5>759.93</Price5>
-<Price6>742.51</Price6>
-<Price7>1112.10</Price7>
-<Price8>1040.59</Price8>
-<Price9>742.51</Price9>
+<Price>458.06</Price>
+<Price2>583.83</Price2>
+<Price3>583.83</Price3>
+<Price4>612.54</Price4>
+<Price5>602.33</Price5>
+<Price6>590.11</Price6>
+<Price7>924.84</Price7>
+<Price8>860.09</Price8>
+<Price9>590.11</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099244</HepsiburadaSku>
 <SaticiStokKodu>8681511099244</SaticiStokKodu>
@@ -57573,7 +57573,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-10-01</Miad>
 <Price>622.96</Price>
 <Price2>764.48</Price2>
@@ -73854,7 +73854,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>205</Stock>
+<Stock>203</Stock>
 <Miad></Miad>
 <Price>142.13</Price>
 <Price2>184.97</Price2>
@@ -75463,9 +75463,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>158.94</Price>
-<Price2>212.21</Price2>
-<Price3>212.21</Price3>
+<Price>161.03</Price>
+<Price2>214.60</Price2>
+<Price3>214.60</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -75848,7 +75848,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>155</Stock>
+<Stock>154</Stock>
 <Miad></Miad>
 <Price>336.89</Price>
 <Price2>415.69</Price2>
@@ -81468,7 +81468,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>71</Stock>
+<Stock>72</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -81926,7 +81926,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>333</Stock>
+<Stock>332</Stock>
 <Miad></Miad>
 <Price>395.12</Price>
 <Price2>469.34</Price2>
@@ -83876,15 +83876,15 @@
 <Tax>20</Tax>
 <Stock>0</Stock>
 <Miad>2029-09-01</Miad>
-<Price>195.41</Price>
-<Price2>271.74</Price2>
-<Price3>271.74</Price3>
-<Price4>265.85</Price4>
-<Price5>256.96</Price5>
-<Price6>256.12</Price6>
-<Price7>514.45</Price7>
-<Price8>450.44</Price8>
-<Price9>256.12</Price9>
+<Price>186.49</Price>
+<Price2>261.14</Price2>
+<Price3>261.14</Price3>
+<Price4>254.08</Price4>
+<Price5>245.23</Price5>
+<Price6>244.77</Price6>
+<Price7>500.51</Price7>
+<Price8>437.00</Price8>
+<Price9>244.77</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099503</HepsiburadaSku>
 <SaticiStokKodu>8681511099503</SaticiStokKodu>
@@ -84217,7 +84217,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>409</Stock>
+<Stock>408</Stock>
 <Miad></Miad>
 <Price>391.63</Price>
 <Price2>478.28</Price2>
@@ -84718,7 +84718,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>424</Stock>
+<Stock>421</Stock>
 <Miad></Miad>
 <Price>198.79</Price>
 <Price2>248.66</Price2>
