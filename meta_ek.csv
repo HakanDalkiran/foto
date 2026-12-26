@@ -2293,6 +2293,7 @@ FRMNV02205,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
 CC21-8699177824261,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-D
 CC21-8699177824278,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
 FRMNV02206,Vitamin & Takviye > Kolajen,525,Vitamin & Takviye,G-C
+FRMNV02207,Vitamin & Takviye > Vitaminler > C Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02208,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi > Çocuk Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-D
 FRMNV02209,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-D
 FRMNV02211,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-D
@@ -2497,7 +2498,6 @@ CC21-8680176000435,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler
 FRMNV02386,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-A
 CC21-8681161100291,Anne & Bebek > Beslenme > Bebek Maması,562,Anne & Bebek,G-B
 FRMNV02203,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02207,Vitamin & Takviye > Vitaminler > C Vitamini,525,Vitamin & Takviye,G-D
 FRMNV02210,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
 FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02214,Vitamin & Takviye > Genel Takviye Edici Gıda,525,Vitamin & Takviye,G-D
@@ -2818,7 +2818,7 @@ YI10-8684790325981,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Tak
 YI50-8684935120150,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-A
 YI20-8684990400136,Kişisel Bakım > Saç Bakımı > Dökülme Önleyici Şampuan,2441,Kişisel Bakım,G-A
 YI100-8690008002087,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-D
-YI100-8690008002117,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-D
+YI100-8690008002117,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-A
 YI100-8690008070277,Kişisel Bakım > Duş & Banyo Ürünleri > Sabun,2503,Kişisel Bakım,G-D
 YI100-8690021105017,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-A
 YI100-8690021105055,Cilt Bakımı > Vücut Bakımı > Vücut Nemlendirici,2592,Cilt Bakımı,G-D
