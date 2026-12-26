@@ -6630,7 +6630,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>6</Stock>
+<Stock>0</Stock>
 <Miad>2027-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -38572,6 +38572,57 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01064]]></Product_code>
+<Barcode>8699546020447</Barcode>
+<Name><![CDATA[Redoxon 3’lü Etki 15 Efervesan Tablet]]></Name>
+<Brand><![CDATA[Redoxon]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[C Vitamini]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2028-10-01</Miad>
+<Price>365.41</Price>
+<Price2>453.95</Price2>
+<Price3>453.95</Price3>
+<Price4>465.41</Price4>
+<Price5>457.68</Price5>
+<Price6>451.66</Price6>
+<Price7>685.88</Price7>
+<Price8>642.15</Price8>
+<Price9>451.66</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699546020447</HepsiburadaSku>
+<SaticiStokKodu>8699546020447</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/redoxon-3-lu-etki-15-efervesan-tablet-10237.webp</Image1>
+<Description><![CDATA[<section>
+<p><strong>Redoxon 3'lü Etki 15 Efervesan Tablet</strong>, C vitamini, D vitamini ve çinkoyu tek tablette bir araya getiren, suda eriyen efervesan formda bir takviye edici gıdadır. Günlük bağışıklık desteğini pratik ve lezzetli bir içecekle almak isteyenler için 15'li ekonomik boyda sunulur.</p>
+<h2>Redoxon 3'lü Etki Özellikleri</h2>
+<ul>
+<li>Her tablette 1000 mg C vitamini, D vitamini ve çinko içerir.</li>
+<li>C, D vitaminleri ve çinko bağışıklık sisteminin normal işleyişine katkıda bulunur.</li>
+<li>Suda hızlıca eriyen efervesan formdadır.</li>
+<li>Portakal aromasıyla keyifli bir kullanım sunar.</li>
+<li>11 yaş ve üzeri için uygundur.</li>
+<li>Günde tek tabletle pratik kullanım sağlar.</li>
+<li>15 tabletlik ambalajda sunulur.</li></ul>
+<h2>Nasıl Kullanılır?</h2>
+<p>11 yaş ve üzeri için günde 1 efervesan tableti 1 bardak (200 ml) suda eritip, tercihen tok karnına için. Tavsiye edilen günlük dozu aşmayın.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdadır, ilaç değildir. Hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Tavsiye edilen günlük porsiyonu aşmayın. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın. Çocukların erişemeyeceği yerde saklayın.</p>
+<h2>Sık Sorulan Sorular</h2>
+<h3>Redoxon 3'lü Etki nasıl kullanılır?</h3>
+<p>11 yaş ve üzeri için günde 1 efervesan tablet, 1 bardak (200 ml) suda eritilip tercihen tok karnına içilir.</p>
+<h3>İçeriğinde neler var?</h3>
+<p>Her tablette 1000 mg C vitamini, D vitamini ve çinko bulunur. Portakal aromalıdır.</p>
+<h3>Efervesan form ne demek?</h3>
+<p>Suda hızlıca eriyen tablet formudur; içecek olarak tüketilir.</p>
+<h3>15 tablet kaç güne yeter?</h3>
+<p>Günde 1 tablet kullanımda 15 günlük kullanım sağlar.</p>
+<p>Günlük bağışıklık desteğini pratik bir içecekle almak isteyenler Redoxon 3'lü Etki'yi Farmaneva'da bulabilir.</p></section><h3>Takviye İçeriği</h3><p>C vitamini 1000 mg, D vitamini 10 µg, Çinko 10 mg</p><p>Normal beslenmenin yerine geçmez.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01065]]></Product_code>
 <Barcode>8699546020454</Barcode>
 <Name><![CDATA[Redoxon 3lü Etki 30 Efervesan Tablet]]></Name>
@@ -44180,7 +44231,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>499</Stock>
+<Stock>498</Stock>
 <Miad>2028-02-01</Miad>
 <Price>827.67</Price>
 <Price2>987.32</Price2>
@@ -66471,7 +66522,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>95</Stock>
+<Stock>94</Stock>
 <Miad>2027-10-01</Miad>
 <Price>199.00</Price>
 <Price2>258.00</Price2>
