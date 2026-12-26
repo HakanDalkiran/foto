@@ -131,7 +131,7 @@
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <subCategory><![CDATA[Spacer]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
@@ -6324,7 +6324,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>212</Stock>
+<Stock>213</Stock>
 <Miad></Miad>
 <Price>721.56</Price>
 <Price2>879.82</Price2>
@@ -6756,7 +6756,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>74</Stock>
+<Stock>75</Stock>
 <Miad>2027-03-01</Miad>
 <Price>226.01</Price>
 <Price2>308.10</Price2>
@@ -7124,7 +7124,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>679.06</Price>
 <Price2>846.42</Price2>
@@ -7369,7 +7369,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>654.41</Price>
 <Price2>817.13</Price2>
@@ -9009,7 +9009,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>16</Stock>
 <Miad>2027-09-01</Miad>
 <Price>424.15</Price>
 <Price2>521.72</Price2>
@@ -10981,7 +10981,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>61</Stock>
+<Stock>62</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -12904,7 +12904,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>96</Stock>
+<Stock>101</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1021.70</Price>
 <Price2>1211.19</Price2>
@@ -24489,6 +24489,54 @@
 <Description><![CDATA[<section><p><strong>NBT Life Benfolife 60 Kapsül</strong>, yağda çözünen B1 türevi benfotiamini B1, B6 ve B12 vitaminleriyle birleştiren bir takviyedir. B vitaminlerini tek kapsülde almak isteyenler için 60 DR kapsüllük ambalajda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Benfotiamin ve B1 vitamini (tiamin) içerir.</li><li>Pratik, günlük kapsül kullanımı sunar.</li><li>Yetişkinler için uygundur.</li><li>60 DR kapsüllük ambalajda sunulur.</li><li>Pratik ambalajıyla evde ve yolda kolayca kullanılabilir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Genellikle günde 1 kapsül, bir bardak su ile bütün olarak yutulur. Kesin doz için ürün ambalajındaki talimatı izleyin; önerilen günlük dozu aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük dozu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışın. Çocukların erişemeyeceği yerde saklayın.</p><p>NBT Life Benfolife 60 DR Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye İçeriği</h3><p>B1 vitamini 75 mg, Benfotiamin 25 mg, B6 vitamini 5 mg, B12 vitamini 100 µg</p><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00670]]></Product_code>
+<Barcode>8680645530210</Barcode>
+<Name><![CDATA[NBT Life Berliv Lipozomal Berberin 60 Kapsül]]></Name>
+<Brand><![CDATA[Nbt Life]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Kalp & Damar Sağlığı]]></category>
+<Tax>1</Tax>
+<Stock>4</Stock>
+<Miad>2029-01-01</Miad>
+<Price>1100.66</Price>
+<Price2>1302.30</Price2>
+<Price3>1302.30</Price3>
+<Price4>1389.12</Price4>
+<Price5>1378.58</Price5>
+<Price6>1348.07</Price6>
+<Price7>1740.75</Price7>
+<Price8>1667.32</Price8>
+<Price9>1348.07</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQL267</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00670</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8680645530210-0_mc27k.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8680645530210-3_rj0ce.jpg</Image2>
+<Description><![CDATA[<section>
+<p><strong>NBT Life Berliv Lipozomal Berberin 60 Kapsül</strong>, lipozomal teknolojiyle hazırlanmış berberis vulgaris (kadın tuzluğu) ekstresini deve dikeni ve fosfatidilkolin ile bir araya getiren bir takviye edici gıdadır. Berberini lipozomal formda almak isteyen yetişkinler için tasarlanmıştır. 60 kapsüllük ambalajda sunulur.</p>
+<h2>Özellikler</h2>
+<ul>
+<li>Lipozomal berberis vulgaris (berberin) ekstresi içerir.</li>
+<li>Deve dikeni (Silybum marianum) ekstresi ile birlikte formüle edilmiştir.</li>
+<li>Fosfatidilkolin (lesitin) içerir.</li>
+<li>Lipozomal teknolojiyle hazırlanmıştır.</li>
+<li>Bitkisel bazlı kapsül formundadır.</li>
+<li>60 kapsüllük ambalaj, günde 2 kapsül kullanımda 30 gün yeter.</li>
+</ul>
+<h2>İçerik</h2>
+<p>Lipozomal berberis vulgaris (kadın tuzluğu) ekstresi, deve dikeni (Silybum marianum) ekstresi ve fosfatidilkolin (lesitin) içerir.</p>
+<h2>Nasıl Kullanılır?</h2>
+<p>11 yaş ve üzeri yetişkinler için günde 2 kez 1 kapsül, bir miktar su ile alınması tavsiye edilir. Tavsiye edilen günlük porsiyonu aşmayın.</p>
+<h2>Uyarılar</h2>
+<p>Takviye edici gıdadır, ilaç değildir; hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Önerilen günlük porsiyonu aşmayın. Dengeli ve çeşitli beslenmenin ve sağlıklı yaşam tarzının yerine geçmez. Çocukların erişemeyeceği yerde saklayın. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın.</p>
+<h2>Sık Sorulan Sorular</h2>
+<p><strong>NBT Life Berliv nasıl kullanılır?</strong><br>11 yaş ve üzeri yetişkinler için günde 2 kez 1 kapsül, bir miktar su ile alınması tavsiye edilir.</p>
+<p><strong>İçeriğinde neler var?</strong><br>Lipozomal berberis vulgaris (kadın tuzluğu) ekstresi, deve dikeni ekstresi ve fosfatidilkolin (lesitin) içerir.</p>
+<p><strong>60 kapsül ne kadar süre yeter?</strong><br>Günde 2 kapsül kullanımda 60 kapsüllük ambalaj 30 gün yeter.</p>
+</section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00672]]></Product_code>
 <Barcode>8680645531057</Barcode>
 <Name><![CDATA[NBT Life Betula 30 Kapsül]]></Name>
@@ -25466,7 +25514,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>22</Stock>
 <Miad>2029-01-01</Miad>
 <Price>1136.25</Price>
 <Price2>1343.36</Price2>
@@ -27731,7 +27779,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>2</Stock>
 <Miad>2029-08-01</Miad>
 <Price>238.76</Price>
 <Price2>307.82</Price2>
@@ -32181,7 +32229,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-06-01</Miad>
 <Price>535.41</Price>
 <Price2>650.10</Price2>
@@ -32476,7 +32524,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>14</Stock>
 <Miad>2028-12-01</Miad>
 <Price>322.91</Price>
 <Price2>404.91</Price2>
@@ -32902,7 +32950,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>208.16</Price>
 <Price2>272.51</Price2>
@@ -32958,7 +33006,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>8</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -33028,7 +33076,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2028-02-01</Miad>
 <Price>280.41</Price>
 <Price2>355.87</Price2>
@@ -38058,7 +38106,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Parfüm]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>15</Stock>
 <Miad></Miad>
 <Price>301.75</Price>
 <Price2>398.10</Price2>
@@ -39088,7 +39136,7 @@
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
 <Stock>10</Stock>
-<Miad>2029-01-01</Miad>
+<Miad>2029-02-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
 <Price3>93.77</Price3>
@@ -40792,7 +40840,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>41</Stock>
 <Miad>2028-03-01</Miad>
 <Price>211.56</Price>
 <Price2>290.93</Price2>
@@ -41484,7 +41532,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>37</Stock>
+<Stock>38</Stock>
 <Miad>2027-02-01</Miad>
 <Price>322.06</Price>
 <Price2>403.93</Price2>
@@ -47928,7 +47976,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad>2029-02-01</Miad>
 <Price>883.15</Price>
 <Price2>1088.92</Price2>
@@ -50767,8 +50815,8 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2028-06-01</Miad>
+<Stock>24</Stock>
+<Miad>2028-04-01</Miad>
 <Price>526.91</Price>
 <Price2>640.29</Price2>
 <Price3>640.29</Price3>
@@ -53358,15 +53406,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53609,7 +53657,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>108</Stock>
+<Stock>109</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -54181,15 +54229,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2029-02-01</Miad>
-<Price>408.00</Price>
-<Price2>524.34</Price2>
-<Price3>524.34</Price3>
-<Price4>546.46</Price4>
-<Price5>536.50</Price5>
-<Price6>526.45</Price6>
-<Price7>846.62</Price7>
-<Price8>784.70</Price8>
-<Price9>526.45</Price9>
+<Price>348.41</Price>
+<Price2>453.54</Price2>
+<Price3>453.54</Price3>
+<Price4>467.81</Price4>
+<Price5>458.14</Price5>
+<Price6>450.67</Price6>
+<Price7>753.51</Price7>
+<Price8>694.95</Price8>
+<Price9>450.67</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099237</HepsiburadaSku>
 <SaticiStokKodu>8681511099237</SaticiStokKodu>
@@ -54427,15 +54475,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2028-04-01</Miad>
-<Price>323.00</Price>
-<Price2>423.35</Price2>
-<Price3>423.35</Price3>
-<Price4>434.27</Price4>
-<Price5>424.73</Price5>
-<Price6>418.36</Price6>
-<Price7>713.81</Price7>
-<Price8>656.69</Price8>
-<Price9>418.36</Price9>
+<Price>290.61</Price>
+<Price2>384.86</Price2>
+<Price3>384.86</Price3>
+<Price4>391.51</Price4>
+<Price5>382.14</Price5>
+<Price6>377.17</Price6>
+<Price7>663.20</Price7>
+<Price8>607.91</Price8>
+<Price9>377.17</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099602</HepsiburadaSku>
 <SaticiStokKodu>8681511099602</SaticiStokKodu>
@@ -57418,7 +57466,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>196</Stock>
+<Stock>197</Stock>
 <Miad>2028-05-01</Miad>
 <Price>550.78</Price>
 <Price2>680.04</Price2>
@@ -57868,7 +57916,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Roll On]]></subCategory>
 <Tax>20</Tax>
-<Stock>19</Stock>
+<Stock>43</Stock>
 <Miad>2027-10-01</Miad>
 <Price>296.56</Price>
 <Price2>391.93</Price2>
@@ -60405,7 +60453,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>31</Stock>
+<Stock>25</Stock>
 <Miad>2029-06-01</Miad>
 <Price>458.91</Price>
 <Price2>561.83</Price2>
@@ -60513,7 +60561,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>70</Stock>
+<Stock>68</Stock>
 <Miad>2029-06-01</Miad>
 <Price>509.06</Price>
 <Price2>619.70</Price2>
@@ -64020,17 +64068,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>6</Stock>
 <Miad>2029-12-01</Miad>
-<Price>840.64</Price>
-<Price2>1002.29</Price2>
-<Price3>1002.29</Price3>
-<Price4>1062.46</Price4>
-<Price5>1052.91</Price5>
-<Price6>1031.06</Price6>
-<Price7>1367.71</Price7>
-<Price8>1304.79</Price8>
-<Price9>1031.05</Price9>
+<Price>841.41</Price>
+<Price2>1003.17</Price2>
+<Price3>1003.17</Price3>
+<Price4>1063.42</Price4>
+<Price5>1053.86</Price5>
+<Price6>1031.99</Price6>
+<Price7>1368.80</Price7>
+<Price8>1305.84</Price8>
+<Price9>1031.99</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000BNPQF0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01848</SaticiStokKodu>
@@ -65318,17 +65366,17 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2029-04-01</Miad>
-<Price>352.66</Price>
-<Price2>439.24</Price2>
-<Price3>439.24</Price3>
-<Price4>449.40</Price4>
-<Price5>441.71</Price5>
-<Price6>436.11</Price6>
-<Price7>667.58</Price7>
-<Price8>624.38</Price8>
-<Price9>436.11</Price9>
+<Price>395.16</Price>
+<Price2>488.27</Price2>
+<Price3>488.27</Price3>
+<Price4>502.79</Price4>
+<Price5>494.94</Price5>
+<Price6>487.93</Price6>
+<Price7>728.56</Price7>
+<Price8>683.63</Price8>
+<Price9>487.93</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000IR9H9Z</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01889</SaticiStokKodu>
@@ -65378,7 +65426,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>34</Stock>
+<Stock>35</Stock>
 <Miad>2030-12-01</Miad>
 <Price>97.33</Price>
 <Price2>149.56</Price2>
@@ -65918,7 +65966,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>12</Stock>
 <Miad>2029-11-01</Miad>
 <Price>382.49</Price>
 <Price2>483.16</Price2>
@@ -67122,7 +67170,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>78</Stock>
+<Stock>82</Stock>
 <Miad>2029-11-01</Miad>
 <Price>456.36</Price>
 <Price2>569.58</Price2>
@@ -67438,7 +67486,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>60</Stock>
+<Stock>61</Stock>
 <Miad>2030-08-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
@@ -69289,7 +69337,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>155</Stock>
+<Stock>205</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -70312,7 +70360,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>10</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>637.41</Price>
 <Price2>781.38</Price2>
@@ -70674,7 +70722,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>20</Stock>
 <Miad>2029-09-01</Miad>
 <Price>796.37</Price>
 <Price2>951.20</Price2>
@@ -70815,7 +70863,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>617.87</Price>
 <Price2>773.71</Price2>
@@ -72029,7 +72077,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>55</Stock>
+<Stock>56</Stock>
 <Miad>2029-08-01</Miad>
 <Price>433.41</Price>
 <Price2>532.41</Price2>
@@ -73539,7 +73587,7 @@
 <subCategory><![CDATA[Anti Age & Yaşlanma Karşıtı]]></subCategory>
 <Tax>20</Tax>
 <Stock>2</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2029-02-01</Miad>
 <Price>551.56</Price>
 <Price2>694.92</Price2>
 <Price3>694.92</Price3>
@@ -83755,7 +83803,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2029-09-01</Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -85937,7 +85985,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad>2029-07-01</Miad>
 <Price>718.16</Price>
 <Price2>860.96</Price2>
@@ -86215,7 +86263,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2030-03-01</Miad>
 <Price>157.16</Price>
 <Price2>213.66</Price2>
@@ -86510,7 +86558,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>154</Stock>
+<Stock>153</Stock>
 <Miad>2030-03-01</Miad>
 <Price>151.21</Price>
 <Price2>206.80</Price2>
@@ -86754,7 +86802,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>22</Stock>
 <Miad>2029-10-01</Miad>
 <Price>202.22</Price>
 <Price2>265.65</Price2>
@@ -87449,7 +87497,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>23</Stock>
 <Miad>2029-12-01</Miad>
 <Price>1372.66</Price>
 <Price2>1616.14</Price2>
