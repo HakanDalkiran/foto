@@ -1539,7 +1539,7 @@
 <Tax>1</Tax>
 <Stock>0</Stock>
 <Miad>2027-11-01</Miad>
-<Price>823.56</Price>
+<Price>823.55</Price>
 <Price2>982.57</Price2>
 <Price3>982.57</Price3>
 <Price4>1040.99</Price4>
@@ -1547,7 +1547,7 @@
 <Price6>1010.23</Price6>
 <Price7>1343.19</Price7>
 <Price8>1109.14</Price8>
-<Price9>1010.23</Price9>
+<Price9>1010.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQM64R</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00050</SaticiStokKodu>
@@ -6631,7 +6631,7 @@
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
 <Stock>5</Stock>
-<Miad>2027-04-01</Miad>
+<Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
 <Price3>800.38</Price3>
@@ -7124,7 +7124,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>679.06</Price>
 <Price2>846.42</Price2>
@@ -10045,7 +10045,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Vücut Losyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>69</Stock>
+<Stock>55</Stock>
 <Miad></Miad>
 <Price>126.65</Price>
 <Price2>190.04</Price2>
@@ -12904,7 +12904,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>101</Stock>
+<Stock>96</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1021.70</Price>
 <Price2>1211.19</Price2>
@@ -13972,7 +13972,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>243.01</Price>
 <Price2>328.30</Price2>
@@ -19017,7 +19017,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Tonik]]></subCategory>
 <Tax>20</Tax>
-<Stock>36</Stock>
+<Stock>38</Stock>
 <Miad>2029-04-01</Miad>
 <Price>617.01</Price>
 <Price2>772.69</Price2>
@@ -20735,7 +20735,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>24</Stock>
 <Miad>2028-10-01</Miad>
 <Price>599.22</Price>
 <Price2>723.72</Price2>
@@ -21845,7 +21845,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tens Cihazı Aksesuarları]]></category>
 <Tax>10</Tax>
-<Stock>24</Stock>
+<Stock>22</Stock>
 <Miad>2027-11-01</Miad>
 <Price>63.67</Price>
 <Price2>110.18</Price2>
@@ -27703,7 +27703,7 @@
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-05-01</Miad>
+<Miad>2029-07-01</Miad>
 <Price>199.66</Price>
 <Price2>262.70</Price2>
 <Price3>262.70</Price3>
@@ -32290,7 +32290,7 @@
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
 <Stock>0</Stock>
-<Miad>2027-01-01</Miad>
+<Miad>2028-10-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
 <Price3>434.33</Price3>
@@ -32614,7 +32614,7 @@
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
 <Stock>7</Stock>
-<Miad>2027-10-01</Miad>
+<Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
 <Price3>502.99</Price3>
@@ -33028,7 +33028,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2028-02-01</Miad>
 <Price>280.41</Price>
 <Price2>355.87</Price2>
@@ -35223,7 +35223,7 @@
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
 <Stock>4</Stock>
-<Miad>2027-02-01</Miad>
+<Miad>2027-09-01</Miad>
 <Price>375.61</Price>
 <Price2>465.72</Price2>
 <Price3>465.72</Price3>
@@ -38581,7 +38581,7 @@
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
 <Stock>0</Stock>
-<Miad>2028-03-01</Miad>
+<Miad>2028-10-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
 <Price3>669.71</Price3>
@@ -46341,7 +46341,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>40</Stock>
+<Stock>41</Stock>
 <Miad>2030-04-01</Miad>
 <Price>446.16</Price>
 <Price2>557.64</Price2>
@@ -47684,7 +47684,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>314.41</Price>
 <Price2>413.14</Price2>
@@ -48224,7 +48224,7 @@
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-01-01</Miad>
+<Miad>2028-08-01</Miad>
 <Price>612.00</Price>
 <Price2>738.47</Price2>
 <Price3>738.47</Price3>
@@ -52731,7 +52731,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>258</Stock>
+<Stock>260</Stock>
 <Miad>2028-10-01</Miad>
 <Price>207.31</Price>
 <Price2>278.22</Price2>
@@ -60443,17 +60443,17 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>49</Stock>
-<Miad>2027-03-01</Miad>
-<Price>225.16</Price>
-<Price2>292.12</Price2>
-<Price3>292.12</Price3>
-<Price4>289.22</Price4>
-<Price5>282.01</Price5>
-<Price6>280.67</Price6>
-<Price7>484.66</Price7>
-<Price8>435.62</Price8>
-<Price9>280.67</Price9>
+<Stock>1</Stock>
+<Miad>2028-04-01</Miad>
+<Price>237.91</Price>
+<Price2>306.83</Price2>
+<Price3>306.83</Price3>
+<Price4>305.23</Price4>
+<Price5>297.98</Price5>
+<Price6>296.21</Price6>
+<Price7>502.95</Price7>
+<Price8>453.39</Price8>
+<Price9>296.21</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000ABDOZ0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01754</SaticiStokKodu>
@@ -60470,7 +60470,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>14</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -62557,7 +62557,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad>2029-04-01</Miad>
 <Price>667.16</Price>
 <Price2>802.12</Price2>
@@ -63866,7 +63866,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>27</Stock>
 <Miad>2029-10-01</Miad>
 <Price>713.91</Price>
 <Price2>856.06</Price2>
@@ -64119,7 +64119,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad>2031-04-01</Miad>
 <Price>653.65</Price>
 <Price2>800.38</Price2>
@@ -65161,8 +65161,8 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>13</Stock>
-<Miad>2027-04-01</Miad>
+<Stock>6</Stock>
+<Miad>2028-06-01</Miad>
 <Price>577.91</Price>
 <Price2>699.14</Price2>
 <Price3>699.14</Price3>
@@ -65425,7 +65425,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>17</Stock>
+<Stock>20</Stock>
 <Miad>2029-05-01</Miad>
 <Price>238.85</Price>
 <Price2>323.36</Price2>
@@ -65573,7 +65573,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>27</Stock>
+<Stock>30</Stock>
 <Miad></Miad>
 <Price>616.16</Price>
 <Price2>756.52</Price2>
@@ -67365,7 +67365,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>10</Stock>
 <Miad>2027-10-01</Miad>
 <Price>399.41</Price>
 <Price2>493.18</Price2>
@@ -69161,7 +69161,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>152</Stock>
+<Stock>155</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -69187,7 +69187,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-03-01</Miad>
 <Price>1286.30</Price>
 <Price2>1516.50</Price2>
@@ -69243,7 +69243,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad>2029-03-01</Miad>
 <Price>619.54</Price>
 <Price2>747.17</Price2>
@@ -71929,7 +71929,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nazal Aspiratör]]></category>
 <Tax>10</Tax>
-<Stock>21</Stock>
+<Stock>16</Stock>
 <Miad>2030-04-01</Miad>
 <Price>100.22</Price>
 <Price2>152.94</Price2>
@@ -72140,7 +72140,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>22</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -73048,7 +73048,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>7</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -73578,9 +73578,9 @@
 <Tax>1</Tax>
 <Stock>49</Stock>
 <Miad></Miad>
-<Price>123.73</Price>
-<Price2>164.29</Price2>
-<Price3>164.29</Price3>
+<Price>123.72</Price>
+<Price2>164.28</Price2>
+<Price3>164.28</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -73607,9 +73607,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>128.46</Price>
-<Price2>169.61</Price2>
-<Price3>169.61</Price3>
+<Price>128.45</Price>
+<Price2>169.59</Price2>
+<Price3>169.59</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74132,7 +74132,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>63</Stock>
 <Miad></Miad>
 <Price>1093.40</Price>
 <Price2>1254.22</Price2>
@@ -74331,7 +74331,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>172</Stock>
+<Stock>167</Stock>
 <Miad></Miad>
 <Price>214.70</Price>
 <Price2>275.97</Price2>
@@ -74497,7 +74497,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>33</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
 <Price>277.33</Price>
 <Price2>347.59</Price2>
@@ -76824,7 +76824,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>295</Stock>
+<Stock>294</Stock>
 <Miad></Miad>
 <Price>260.43</Price>
 <Price2>317.94</Price2>
@@ -79199,9 +79199,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>107.25</Price>
-<Price2>149.21</Price2>
-<Price3>149.21</Price3>
+<Price>107.17</Price>
+<Price2>149.12</Price2>
+<Price3>149.12</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81215,7 +81215,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Sabunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>26</Stock>
 <Miad>2031-07-01</Miad>
 <Price>37.31</Price>
 <Price2>83.89</Price2>
@@ -84355,7 +84355,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>354</Stock>
+<Stock>352</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>254.26</Price2>
@@ -85974,7 +85974,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>20</Stock>
 <Miad>2029-11-01</Miad>
 <Price>1763.75</Price>
 <Price2>2067.39</Price2>
@@ -86114,7 +86114,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>49</Stock>
+<Stock>38</Stock>
 <Miad>2029-11-01</Miad>
 <Price>148.66</Price>
 <Price2>203.86</Price2>
@@ -86409,7 +86409,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>228</Stock>
+<Stock>229</Stock>
 <Miad>2030-03-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -86513,7 +86513,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>373</Stock>
+<Stock>371</Stock>
 <Miad></Miad>
 <Price>420.23</Price>
 <Price2>497.56</Price2>
