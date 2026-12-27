@@ -261,7 +261,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-04-01</Miad>
 <Price>403.75</Price>
 <Price2>508.03</Price2>
@@ -6324,7 +6324,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>213</Stock>
+<Stock>212</Stock>
 <Miad></Miad>
 <Price>721.56</Price>
 <Price2>879.82</Price2>
@@ -6462,7 +6462,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>391</Stock>
+<Stock>387</Stock>
 <Miad></Miad>
 <Price>803.16</Price>
 <Price2>993.88</Price2>
@@ -39129,7 +39129,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>189</Stock>
+<Stock>186</Stock>
 <Miad>2029-04-01</Miad>
 <Price>55.08</Price>
 <Price2>100.13</Price2>
@@ -46648,7 +46648,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>10</Tax>
-<Stock>37</Stock>
+<Stock>36</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1062.41</Price>
 <Price2>1278.57</Price2>
@@ -48052,7 +48052,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>10</Tax>
-<Stock>64</Stock>
+<Stock>63</Stock>
 <Miad>2028-09-01</Miad>
 <Price>1274.07</Price>
 <Price2>1526.19</Price2>
@@ -55537,7 +55537,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-07-01</Miad>
 <Price>347.56</Price>
 <Price2>442.30</Price2>
@@ -82163,9 +82163,9 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Boyası]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>141.87</Price>
+<Price>141.86</Price>
 <Price2>208.12</Price2>
 <Price3>208.12</Price3>
 <Price4>195.18</Price4>
@@ -82173,7 +82173,7 @@
 <Price6>188.03</Price6>
 <Price7>430.79</Price7>
 <Price8>369.80</Price8>
-<Price9>188.03</Price9>
+<Price9>188.02</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000RT2M37</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02244</SaticiStokKodu>
@@ -86160,7 +86160,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>12</Stock>
 <Miad>2029-04-01</Miad>
 <Price>607.66</Price>
 <Price2>733.46</Price2>
