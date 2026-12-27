@@ -44011,7 +44011,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>10</Stock>
 <Miad>2030-01-01</Miad>
 <Price>543.06</Price>
 <Price2>658.93</Price2>
@@ -79497,9 +79497,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.42</Price>
-<Price2>148.27</Price2>
-<Price3>148.27</Price3>
+<Price>107.25</Price>
+<Price2>149.21</Price2>
+<Price3>149.21</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
