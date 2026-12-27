@@ -67234,7 +67234,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>36</Stock>
+<Stock>35</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -79467,9 +79467,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.80</Price>
-<Price2>148.70</Price2>
-<Price3>148.70</Price3>
+<Price>106.72</Price>
+<Price2>148.61</Price2>
+<Price3>148.61</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85158,7 +85158,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>1</Stock>
 <Miad>2029-11-01</Miad>
 <Price>279.56</Price>
 <Price2>354.89</Price2>
@@ -86463,7 +86463,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>391</Stock>
+<Stock>381</Stock>
 <Miad></Miad>
 <Price>86.97</Price>
 <Price2>129.92</Price2>
