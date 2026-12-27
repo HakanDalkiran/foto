@@ -11566,7 +11566,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>67</Stock>
+<Stock>66</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -27532,7 +27532,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-10-01</Miad>
 <Price>265.11</Price>
 <Price2>338.22</Price2>
@@ -41580,7 +41580,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>32</Stock>
 <Miad>2027-02-01</Miad>
 <Price>322.06</Price>
 <Price2>403.93</Price2>
@@ -60738,7 +60738,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -65897,9 +65897,9 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>110.42</Price>
+<Price>110.41</Price>
 <Price2>164.87</Price2>
 <Price3>164.87</Price3>
 <Price4>149.04</Price4>
@@ -65907,7 +65907,7 @@
 <Price6>144.14</Price6>
 <Price7>341.59</Price7>
 <Price8>296.91</Price8>
-<Price9>144.14</Price9>
+<Price9>144.13</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000JN7MY1</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01904</SaticiStokKodu>
@@ -79467,9 +79467,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.74</Price>
-<Price2>148.63</Price2>
-<Price3>148.63</Price3>
+<Price>106.68</Price>
+<Price2>148.57</Price2>
+<Price3>148.57</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -84763,7 +84763,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>1</Stock>
 <Miad>2027-07-01</Miad>
 <Price>940.00</Price>
 <Price2>1116.93</Price2>
