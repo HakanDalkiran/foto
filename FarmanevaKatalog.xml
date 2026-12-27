@@ -70645,7 +70645,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>26</Stock>
 <Miad>2028-07-01</Miad>
 <Price>1742.41</Price>
 <Price2>2042.77</Price2>
@@ -84933,9 +84933,9 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
-<Price>237.91</Price>
+<Price>237.90</Price>
 <Price2>306.83</Price2>
 <Price3>306.83</Price3>
 <Price4>305.23</Price4>
@@ -84943,7 +84943,7 @@
 <Price6>296.21</Price6>
 <Price7>502.95</Price7>
 <Price8>453.39</Price8>
-<Price9>296.21</Price9>
+<Price9>296.20</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000STDFJ2</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02346</SaticiStokKodu>
