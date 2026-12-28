@@ -19362,7 +19362,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Leke Karşıtı Bakım]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>15</Stock>
 <Miad>2027-01-01</Miad>
 <Price>1988.91</Price>
 <Price2>2402.80</Price2>
@@ -59735,7 +59735,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2028-02-01</Miad>
 <Price>194.65</Price>
 <Price2>256.92</Price2>
@@ -66849,7 +66849,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>93</Stock>
+<Stock>94</Stock>
 <Miad>2027-10-01</Miad>
 <Price>199.00</Price>
 <Price2>258.00</Price2>
@@ -69983,15 +69983,15 @@
 <Tax>1</Tax>
 <Stock>6</Stock>
 <Miad>2029-11-01</Miad>
-<Price>382.41</Price>
-<Price2>473.56</Price2>
-<Price3>473.56</Price3>
-<Price4>486.77</Price4>
-<Price5>478.97</Price5>
-<Price6>472.39</Price6>
-<Price7>710.27</Price7>
-<Price8>647.62</Price8>
-<Price9>472.39</Price9>
+<Price>325.46</Price>
+<Price2>407.85</Price2>
+<Price3>407.85</Price3>
+<Price4>415.22</Price4>
+<Price5>407.64</Price5>
+<Price6>402.95</Price6>
+<Price7>628.56</Price7>
+<Price8>570.39</Price8>
+<Price9>402.95</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OE9S2H</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02040</SaticiStokKodu>
@@ -73754,15 +73754,15 @@
 <Tax>1</Tax>
 <Stock>30</Stock>
 <Miad>2029-10-01</Miad>
-<Price>385.60</Price>
-<Price2>477.24</Price2>
-<Price3>477.24</Price3>
-<Price4>490.78</Price4>
-<Price5>482.96</Price5>
-<Price6>476.27</Price6>
-<Price7>714.84</Price7>
-<Price8>670.30</Price8>
-<Price9>476.27</Price9>
+<Price>356.06</Price>
+<Price2>443.16</Price2>
+<Price3>443.16</Price3>
+<Price4>453.67</Price4>
+<Price5>445.96</Price5>
+<Price6>440.26</Price6>
+<Price7>672.46</Price7>
+<Price8>629.12</Price8>
+<Price9>440.26</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000PSL0HC</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02170</SaticiStokKodu>
