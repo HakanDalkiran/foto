@@ -193,6 +193,7 @@ FRMNV00219,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G
 FRMNV00220,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00221,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 FRMNV00222,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-B
+FRMNV00223,Anne & Bebek > Bebek Bakımı > Bebek Vücut Losyonu,2592,Anne & Bebek,G-D
 FRMNV00224,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
 FRMNV00225,Kişisel Bakım > Saç Bakımı > Saç Kremi & Losyon & Sprey,2441,Kişisel Bakım,G-B
 FRMNV00226,Anne & Bebek > Bebek Bakımı > Bebek Kolonyası,479,Anne & Bebek,G-B
@@ -621,6 +622,7 @@ FRMNV00680,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-D
 FRMNV00681,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-C
 FRMNV00682,Vitamin & Takviye > Probiyotik,525,Vitamin & Takviye,G-A
 FRMNV00683,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-C
+FRMNV00684,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV00686,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 FRMNV00687,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
 FRMNV00688,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
@@ -819,7 +821,6 @@ FRMNV00884,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV00885,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-C
 FRMNV00886,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-C
 FRMNV00887,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
-FRMNV00888,Vitamin & Takviye > Karaciğer & Antioksidan,525,Vitamin & Takviye,G-C
 FRMNV00889,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-C
 FRMNV00890,Vitamin & Takviye > Koenzim Q10,525,Vitamin & Takviye,G-A
 FRMNV00891,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-A
