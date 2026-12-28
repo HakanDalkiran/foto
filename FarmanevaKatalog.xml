@@ -102,7 +102,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>4037.50</Price>
 <Price2>4759.02</Price2>
@@ -1611,6 +1611,33 @@
 <p><strong>Nasıl hazırlanır?</strong><br>Her 30 ml içme sıcaklığındaki kaynatılmış su için 1 silme ölçek toz kullanılır; ayrıntılar kutudaki tabloda yer alır.</p>
 <p><strong>Kutu açıldıktan sonra ne kadar sürede tüketilmeli?</strong><br>Açılan kutu 4 hafta içinde tüketilmelidir.</p>
 </section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV00053]]></Product_code>
+<Barcode>8699745030339</Barcode>
+<Name><![CDATA[Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş]]></Name>
+<Brand><![CDATA[Aptamil]]></Brand>
+<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
+<category><![CDATA[Beslenme]]></category>
+<subCategory><![CDATA[Bebek Maması]]></subCategory>
+<Tax>1</Tax>
+<Stock>6</Stock>
+<Miad>2027-10-01</Miad>
+<Price>824.41</Price>
+<Price2>983.55</Price2>
+<Price3>983.55</Price3>
+<Price4>1042.06</Price4>
+<Price5>1032.57</Price5>
+<Price6>1011.27</Price6>
+<Price7>1344.41</Price7>
+<Price8>1110.17</Price8>
+<Price9>1011.27</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQLPGV</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00053</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/8699745030339-0_ny86i.webp</Image1>
+<Description><![CDATA[<section><p><strong>Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş</strong>, 1-2 yaş arası çocukların beslenmesine yönelik geliştirilmiş, prebiyotik ve DHA içeren, vitamin ve minerallerle zenginleştirilmiş bir devam sütüdür. Toz formdadır, su ile hazırlanır ve 900 gramlık kutuda sunulur; dengeli bir beslenme düzeninin parçası olarak kullanılır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>1-2 yaş arası çocuklar için hazırlanmıştır</li><li>Prebiyotik içeren bir formüle sahiptir</li><li>DHA gibi yağ asitleri içerir</li><li>Vitamin ve minerallerle zenginleştirilmiştir</li><li>Toz formdadır, su ile hazırlanır</li><li>900 gramlık kutuda sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Hazırlamadan önce ellerinizi yıkayın ve kullanılacak ekipmanı temizleyin. Kaynatılmış ve uygun sıcaklığa soğutulmuş içme suyuna, ambalajdaki tabloda belirtilen ölçüde ürün ekleyip iyice karıştırın. Yalnızca kutudan çıkan ölçeği kullanın. Her öğünü taze hazırlayın ve artan ürünü tekrar kullanmayın. Kutu açıldıktan sonra ambalajda belirtilen süre içinde tüketin.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en ideal besindir. Devam sütleri sağlık profesyonelinin önerisiyle kullanılmalıdır ve dengeli beslenmenin yerine geçmez. Hazırlama ve saklama talimatlarına uyulmaması çocuğun sağlığını olumsuz etkileyebilir. Kutuyu ağzı kapalı olarak serin ve kuru bir yerde saklayın. Çocukların erişemeyeceği yerde saklayın.</p><p>Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00054]]></Product_code>
@@ -6486,7 +6513,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>355</Stock>
+<Stock>451</Stock>
 <Miad></Miad>
 <Price>803.16</Price>
 <Price2>993.88</Price2>
@@ -8089,7 +8116,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Vücut Losyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>407.06</Price>
 <Price2>523.23</Price2>
@@ -27872,7 +27899,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2028-10-01</Miad>
 <Price>305.91</Price>
 <Price2>385.29</Price2>
@@ -32466,7 +32493,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>356.91</Price>
 <Price2>444.14</Price2>
@@ -32840,7 +32867,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>5</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -40250,7 +40277,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Mineraller]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>14</Stock>
 <Miad>2027-03-01</Miad>
 <Price>66.30</Price>
 <Price2>108.83</Price2>
@@ -46725,7 +46752,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>41</Stock>
+<Stock>42</Stock>
 <Miad>2030-04-01</Miad>
 <Price>446.16</Price>
 <Price2>557.64</Price2>
@@ -50790,7 +50817,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>10</Tax>
-<Stock>67</Stock>
+<Stock>64</Stock>
 <Miad>2028-10-01</Miad>
 <Price>636.65</Price>
 <Price2>780.49</Price2>
@@ -51040,7 +51067,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2028-04-01</Miad>
 <Price>382.41</Price>
 <Price2>473.56</Price2>
@@ -53160,7 +53187,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Gazlı Bez & Kompres]]></subCategory>
 <Tax>10</Tax>
-<Stock>252</Stock>
+<Stock>254</Stock>
 <Miad>2028-10-01</Miad>
 <Price>207.31</Price>
 <Price2>278.22</Price2>
@@ -53910,7 +53937,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>104</Stock>
+<Stock>102</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -54818,7 +54845,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>156</Stock>
+<Stock>152</Stock>
 <Miad>2028-06-01</Miad>
 <Price>1044.57</Price>
 <Price2>1237.58</Price2>
@@ -60950,7 +60977,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -64346,7 +64373,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>29</Stock>
 <Miad>2029-10-01</Miad>
 <Price>713.91</Price>
 <Price2>856.06</Price2>
@@ -66053,7 +66080,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>27</Stock>
+<Stock>30</Stock>
 <Miad></Miad>
 <Price>616.16</Price>
 <Price2>756.52</Price2>
@@ -66469,7 +66496,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tens Cihazı Aksesuarları]]></category>
 <Tax>10</Tax>
-<Stock>247</Stock>
+<Stock>248</Stock>
 <Miad>2027-11-01</Miad>
 <Price>55.17</Price>
 <Price2>100.24</Price2>
@@ -66687,7 +66714,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Şampuanı]]></subCategory>
 <Tax>20</Tax>
-<Stock>23</Stock>
+<Stock>26</Stock>
 <Miad>2029-10-01</Miad>
 <Price>288.06</Price>
 <Price2>381.83</Price2>
@@ -69666,7 +69693,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>28</Stock>
+<Stock>29</Stock>
 <Miad>2029-04-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -69694,7 +69721,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>201</Stock>
+<Stock>200</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -71823,7 +71850,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>26</Stock>
+<Stock>27</Stock>
 <Miad>2029-09-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
@@ -72489,7 +72516,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nazal Aspiratör]]></category>
 <Tax>10</Tax>
-<Stock>17</Stock>
+<Stock>19</Stock>
 <Miad>2030-04-01</Miad>
 <Price>100.22</Price>
 <Price2>152.94</Price2>
@@ -72569,7 +72596,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>191</Stock>
+<Stock>196</Stock>
 <Miad>2029-04-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -72597,7 +72624,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>185</Stock>
+<Stock>188</Stock>
 <Miad>2028-11-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -72700,7 +72727,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>10</Stock>
+<Stock>18</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -73608,7 +73635,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>5</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -76556,7 +76583,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>3</Stock>
 <Miad>2029-09-01</Miad>
 <Price>579.62</Price>
 <Price2>701.11</Price2>
@@ -80908,7 +80935,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>10</Tax>
-<Stock>16</Stock>
+<Stock>15</Stock>
 <Miad>2028-10-01</Miad>
 <Price>594.91</Price>
 <Price2>731.66</Price2>
@@ -81108,15 +81135,15 @@
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad></Miad>
-<Price>185.22</Price>
-<Price2>259.63</Price2>
-<Price3>259.63</Price3>
-<Price4>252.40</Price4>
-<Price5>243.56</Price5>
-<Price6>243.16</Price6>
-<Price7>498.53</Price7>
-<Price8>435.09</Price8>
-<Price9>243.16</Price9>
+<Price>195.32</Price>
+<Price2>271.63</Price2>
+<Price3>271.63</Price3>
+<Price4>265.73</Price4>
+<Price5>256.84</Price5>
+<Price6>256.00</Price6>
+<Price7>514.31</Price7>
+<Price8>450.30</Price8>
+<Price9>256.00</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3600541358553</HepsiburadaSku>
 <SaticiStokKodu>3600541358553</SaticiStokKodu>
@@ -86702,7 +86729,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>28</Stock>
+<Stock>34</Stock>
 <Miad>2029-11-01</Miad>
 <Price>148.66</Price>
 <Price2>203.86</Price2>
@@ -86970,7 +86997,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>132</Stock>
+<Stock>136</Stock>
 <Miad>2030-03-01</Miad>
 <Price>151.21</Price>
 <Price2>206.80</Price2>
@@ -86997,7 +87024,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>227</Stock>
+<Stock>228</Stock>
 <Miad>2030-03-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
