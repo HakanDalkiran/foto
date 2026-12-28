@@ -2185,17 +2185,17 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2028-02-01</Miad>
-<Price>416.10</Price>
-<Price2>522.48</Price2>
-<Price3>522.48</Price3>
-<Price4>542.04</Price4>
-<Price5>533.16</Price5>
-<Price6>524.25</Price6>
-<Price7>804.15</Price7>
-<Price8>751.04</Price8>
-<Price9>524.25</Price9>
+<Stock>413</Stock>
+<Miad>2027-01-01</Miad>
+<Price>424.06</Price>
+<Price2>531.79</Price2>
+<Price3>531.79</Price3>
+<Price4>552.28</Price4>
+<Price5>543.36</Price5>
+<Price6>534.15</Price6>
+<Price7>816.03</Price7>
+<Price8>762.54</Price8>
+<Price9>534.15</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699856710083</HepsiburadaSku>
 <SaticiStokKodu>8699856710083</SaticiStokKodu>
@@ -47912,7 +47912,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2027-10-01</Miad>
 <Price>654.47</Price>
 <Price2>787.47</Price2>
