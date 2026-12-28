@@ -67475,7 +67475,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>26</Stock>
+<Stock>28</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -70008,17 +70008,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>26</Stock>
 <Miad>2028-11-01</Miad>
-<Price>348.41</Price>
-<Price2>434.33</Price2>
-<Price3>434.33</Price3>
-<Price4>444.06</Price4>
-<Price5>436.38</Price5>
-<Price6>430.93</Price6>
-<Price7>661.49</Price7>
-<Price8>601.51</Price8>
-<Price9>430.93</Price9>
+<Price>382.41</Price>
+<Price2>473.56</Price2>
+<Price3>473.56</Price3>
+<Price4>486.77</Price4>
+<Price5>478.97</Price5>
+<Price6>472.39</Price6>
+<Price7>710.27</Price7>
+<Price8>647.62</Price8>
+<Price9>472.39</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000OE9S2H</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02040</SaticiStokKodu>
@@ -73779,17 +73779,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2029-10-01</Miad>
-<Price>337.31</Price>
-<Price2>421.53</Price2>
-<Price3>421.53</Price3>
-<Price4>430.11</Price4>
-<Price5>422.48</Price5>
-<Price6>417.40</Price6>
-<Price7>645.56</Price7>
-<Price8>602.97</Price8>
-<Price9>417.40</Price9>
+<Stock>30</Stock>
+<Miad>2029-02-01</Miad>
+<Price>385.60</Price>
+<Price2>477.24</Price2>
+<Price3>477.24</Price3>
+<Price4>490.78</Price4>
+<Price5>482.96</Price5>
+<Price6>476.27</Price6>
+<Price7>714.84</Price7>
+<Price8>670.30</Price8>
+<Price9>476.27</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000PSL0HC</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02170</SaticiStokKodu>
@@ -87777,7 +87777,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>21</Stock>
 <Miad>2029-01-01</Miad>
 <Price>1129.57</Price>
 <Price2>1335.66</Price2>
