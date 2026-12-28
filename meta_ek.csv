@@ -141,6 +141,7 @@ FRMNV00166,Kişisel Bakım > Saç Bakımı > Kuru & Yıpranmış Saçlar İçin 
 FRMNV00167,Kişisel Bakım > Saç Bakımı > Saç Serumu,486,Kişisel Bakım,G-C
 FRMNV00168,Kişisel Bakım > Saç Bakımı > Yağlı Saçlar İçin Şampuan,2441,Kişisel Bakım,G-D
 FRMNV00169,Kişisel Bakım > Saç Bakımı > Şampuan,2441,Kişisel Bakım,G-B
+FRMNV00170,Vitamin & Takviye > Bitkisel Ürünler > Şurup,525,Vitamin & Takviye,G-B
 FRMNV00172,Kişisel Bakım > Saç Bakımı > Bit ve Sirke Önleyiciler,486,Kişisel Bakım,G-D
 FRMNV00173,Medikal Ürünler > Cinsel Sağlık Ürünleri,491,Medikal Ürünler,G-B
 FRMNV00174,Kişisel Bakım > Göz Bakımı > Göz Temizleyici,1380,Kişisel Bakım,G-D
@@ -2016,9 +2017,9 @@ FRMNV02155,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-D
 FRMNV02156,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
 FRMNV02157,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02158,Cilt Bakımı > Yüz Bakımı > Leke Karşıtı Bakım,567,Cilt Bakımı,G-D
-FRMNV02159,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
-FRMNV02160,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-A
-FRMNV02161,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-A
+FRMNV02159,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-A
+FRMNV02160,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
+FRMNV02161,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
 FRMNV02162,Vitamin & Takviye > Bitkisel Ürünler > Ananas Ekstresi (Bromelain),525,Vitamin & Takviye,G-D
 FRMNV02163,Vitamin & Takviye > Omega 3 / Balık Yağı,525,Vitamin & Takviye,G-A
 FRMNV02164,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
@@ -2065,7 +2066,7 @@ CC21-6001159117773,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,
 CC21-6001159112082,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-D
 CC21-6001159128083,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-D
 CC21-703558833471,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
-CC21-703558833464,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
+CC21-703558833464,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-D
 CC21-8680512630432,Kişisel Bakım > Ağda & Epilasyon > Tüy Dökücü Krem,4508,Kişisel Bakım,G-D
 CC21-3401353778733,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-C
 CC21-3701129812105,Cilt Bakımı > Yüz Bakımı > Yüz Temizleme,2526,Cilt Bakımı,G-C
