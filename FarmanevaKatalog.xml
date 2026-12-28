@@ -6462,7 +6462,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>363</Stock>
+<Stock>355</Stock>
 <Miad></Miad>
 <Price>803.16</Price>
 <Price2>993.88</Price2>
@@ -7316,7 +7316,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>721.56</Price>
 <Price2>896.92</Price2>
@@ -16063,7 +16063,7 @@
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <subCategory><![CDATA[Şeker Ölçüm Çubukları]]></subCategory>
 <Tax>10</Tax>
-<Stock>46</Stock>
+<Stock>45</Stock>
 <Miad></Miad>
 <Price>371.36</Price>
 <Price2>470.14</Price2>
@@ -16395,7 +16395,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>39</Stock>
+<Stock>38</Stock>
 <Miad>2028-01-01</Miad>
 <Price>406.30</Price>
 <Price2>501.13</Price2>
@@ -20812,7 +20812,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>23</Stock>
 <Miad>2028-10-01</Miad>
 <Price>599.22</Price>
 <Price2>723.72</Price2>
@@ -24977,7 +24977,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>23</Stock>
 <Miad>2028-01-01</Miad>
 <Price>781.91</Price>
 <Price2>934.52</Price2>
@@ -31736,7 +31736,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Beyin, Hafıza, Uyku & Stres]]></category>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>17</Stock>
 <Miad>2028-01-01</Miad>
 <Price>565.16</Price>
 <Price2>684.42</Price2>
@@ -32355,9 +32355,9 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-02-01</Miad>
-<Price>403.66</Price>
+<Price>403.65</Price>
 <Price2>498.08</Price2>
 <Price3>498.08</Price3>
 <Price4>513.47</Price4>
@@ -32365,7 +32365,7 @@
 <Price6>498.29</Price6>
 <Price7>740.75</Price7>
 <Price8>695.49</Price8>
-<Price9>498.29</Price9>
+<Price9>498.28</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKQOC</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00887</SaticiStokKodu>
@@ -32442,7 +32442,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>1</Stock>
 <Miad>2029-07-01</Miad>
 <Price>356.91</Price>
 <Price2>444.14</Price2>
@@ -32572,7 +32572,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2028-12-01</Miad>
 <Price>262.56</Price>
 <Price2>335.28</Price2>
@@ -32679,7 +32679,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>13</Stock>
+<Stock>14</Stock>
 <Miad>2028-12-01</Miad>
 <Price>322.91</Price>
 <Price2>404.91</Price2>
@@ -34737,7 +34737,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2030-07-01</Miad>
 <Price>687.56</Price>
 <Price2>825.65</Price2>
@@ -35389,6 +35389,36 @@
 </section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV00976]]></Product_code>
+<Barcode>8683060150018</Barcode>
+<Name><![CDATA[Pharmaton 50 Plus 30 Kapsül]]></Name>
+<Brand><![CDATA[Pharmaton]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Vitaminler]]></category>
+<subCategory><![CDATA[Multivitamin]]></subCategory>
+<Tax>1</Tax>
+<Stock>0</Stock>
+<Miad>2028-11-01</Miad>
+<Price>440.00</Price>
+<Price2>540.01</Price2>
+<Price3>540.01</Price3>
+<Price4>559.12</Price4>
+<Price5>551.10</Price5>
+<Price6>542.60</Price6>
+<Price7>792.89</Price7>
+<Price8>746.15</Price8>
+<Price9>542.60</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKUA9</HepsiburadaSku>
+<SaticiStokKodu>FRMNV00976</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10039.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10040.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10041.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/pharmaton-50-plus-30-kapsul-10042.webp</Image4>
+<Description><![CDATA[<section><p><strong>Pharmaton 50 Plus 30 Kapsül</strong>, 50 yaş ve üzeri yetişkinler için hazırlanmış; omega-3 yağ asitleri, vitaminler ve mineralleri bir arada sunan bir takviye edici gıdadır. 30 kapsüllük ambalajıyla bir aylık günlük kullanıma uygundur.</p><h2>Pharmaton 50 Plus 30 Kapsül Özellikleri</h2><ul><li>30 kapsüllük ambalajda sunulur.</li><li>Her kapsülde 250 mg omega-3 yağ asidi bulunur (62,5 mg EPA ve 40 mg DHA).</li><li>C, D ve E vitaminleri ile B grubu vitaminleri içerir.</li><li>Folik asit içerir.</li><li>Çinko, demir, bakır ve selenyum minerallerini içerir.</li><li>50 yaş ve üzeri yetişkinlerin günlük kullanımına uygundur.</li><li>Günde tek kapsül kullanım kolaylığı sağlar.</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 kapsül, tercihen sabah kahvaltıyla birlikte bir bardak su ile alınır. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Sürekli ilaç kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Serin ve kuru yerde, güneş ışığından uzakta, çocukların erişemeyeceği yerde saklayın.</p><p>Günlük multivitamin, mineral ve omega-3 desteği arayan yetişkinler Pharmaton 50 Plus 30 Kapsül ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV00977]]></Product_code>
 <Barcode>8699809190160</Barcode>
 <Name><![CDATA[Pharmaton 50 Plus 30 Kapsül Omega 3 Multivitamin ve Mineraller]]></Name>
@@ -35426,16 +35456,16 @@
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
 <Stock>2</Stock>
-<Miad>2027-02-01</Miad>
-<Price>375.61</Price>
-<Price2>465.72</Price2>
-<Price3>465.72</Price3>
-<Price4>478.23</Price4>
-<Price5>470.45</Price5>
-<Price6>464.09</Price6>
-<Price7>700.51</Price7>
-<Price8>656.37</Price8>
-<Price9>464.09</Price9>
+<Miad>2027-09-01</Miad>
+<Price>369.73</Price>
+<Price2>458.93</Price2>
+<Price3>458.93</Price3>
+<Price4>470.84</Price4>
+<Price5>463.09</Price5>
+<Price6>456.93</Price6>
+<Price7>692.07</Price7>
+<Price8>648.18</Price8>
+<Price9>456.93</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKQOL</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00978</SaticiStokKodu>
@@ -39236,7 +39266,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>186</Stock>
+<Stock>185</Stock>
 <Miad>2029-04-01</Miad>
 <Price>55.08</Price>
 <Price2>100.13</Price2>
@@ -41687,7 +41717,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>31</Stock>
 <Miad>2027-02-01</Miad>
 <Price>322.06</Price>
 <Price2>403.93</Price2>
@@ -43813,7 +43843,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2027-07-01</Miad>
 <Price>305.00</Price>
 <Price2>384.24</Price2>
@@ -46755,7 +46785,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>10</Tax>
-<Stock>35</Stock>
+<Stock>36</Stock>
 <Miad>2028-12-01</Miad>
 <Price>1062.41</Price>
 <Price2>1278.57</Price2>
@@ -51538,7 +51568,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>509.91</Price>
 <Price2>645.43</Price2>
@@ -51587,7 +51617,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>29</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -51615,7 +51645,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>22</Stock>
 <Miad>2029-03-01</Miad>
 <Price>320.45</Price>
 <Price2>402.07</Price2>
@@ -54585,7 +54615,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>85</Stock>
+<Stock>84</Stock>
 <Miad>2029-03-01</Miad>
 <Price>414.71</Price>
 <Price2>532.32</Price2>
@@ -56338,7 +56368,7 @@
 <subCategory><![CDATA[Anti Age & Yaşlanma Karşıtı]]></subCategory>
 <Tax>20</Tax>
 <Stock>23</Stock>
-<Miad>2027-03-01</Miad>
+<Miad>2028-12-01</Miad>
 <Price>2035.66</Price>
 <Price2>2458.35</Price2>
 <Price3>2458.35</Price3>
@@ -56368,7 +56398,7 @@
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
 <Stock>24</Stock>
-<Miad>2027-05-01</Miad>
+<Miad>2028-04-01</Miad>
 <Price>2037.45</Price>
 <Price2>2460.48</Price2>
 <Price3>2460.48</Price3>
@@ -60896,7 +60926,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2028-11-01</Miad>
 <Price>381.56</Price>
 <Price2>472.58</Price2>
@@ -64756,7 +64786,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2029-10-01</Miad>
 <Price>208.16</Price>
 <Price2>272.51</Price2>
@@ -67067,7 +67097,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>31</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
 <Price>140.16</Price>
 <Price2>206.09</Price2>
@@ -67262,7 +67292,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Sporcu Ürünleri]]></category>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad>2029-09-01</Miad>
 <Price>586.41</Price>
 <Price2>708.94</Price2>
@@ -67816,7 +67846,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>124</Stock>
+<Stock>123</Stock>
 <Miad>2028-07-01</Miad>
 <Price>348.41</Price>
 <Price2>434.33</Price2>
@@ -68495,7 +68525,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad>2029-04-01</Miad>
 <Price>446.16</Price>
 <Price2>547.12</Price2>
@@ -68885,7 +68915,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Yara Bakımı]]></category>
 <Tax>10</Tax>
-<Stock>186</Stock>
+<Stock>176</Stock>
 <Miad>2030-10-01</Miad>
 <Price>55.17</Price>
 <Price2>100.24</Price2>
@@ -69612,7 +69642,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>28</Stock>
 <Miad>2029-04-01</Miad>
 <Price>552.41</Price>
 <Price2>669.71</Price2>
@@ -72646,7 +72676,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>10</Stock>
 <Miad>2028-03-01</Miad>
 <Price>110.42</Price>
 <Price2>159.73</Price2>
@@ -73582,7 +73612,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>8</Stock>
 <Miad>2029-06-01</Miad>
 <Price>144.41</Price>
 <Price2>211.14</Price2>
@@ -73943,7 +73973,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>20</Stock>
+<Stock>14</Stock>
 <Miad>2028-12-01</Miad>
 <Price>2018.75</Price>
 <Price2>2438.26</Price2>
@@ -83936,7 +83966,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2028-06-01</Miad>
 <Price>72.67</Price>
 <Price2>125.90</Price2>
@@ -84442,7 +84472,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>9</Stock>
 <Miad>2028-11-01</Miad>
 <Price>157.24</Price>
 <Price2>213.76</Price2>
@@ -86398,7 +86428,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2029-04-01</Miad>
 <Price>607.66</Price>
 <Price2>733.46</Price2>
@@ -87292,7 +87322,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>28</Stock>
 <Miad>2028-12-01</Miad>
 <Price>715.62</Price>
 <Price2>858.03</Price2>
@@ -87801,7 +87831,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>22</Stock>
 <Miad>2029-04-01</Miad>
 <Price>687.65</Price>
 <Price2>825.76</Price2>
@@ -87936,7 +87966,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>20</Tax>
-<Stock>13</Stock>
+<Stock>8</Stock>
 <Miad>2028-01-01</Miad>
 <Price>327.16</Price>
 <Price2>428.29</Price2>
