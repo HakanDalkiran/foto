@@ -2185,8 +2185,8 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>471</Stock>
-<Miad>2027-01-01</Miad>
+<Stock>12</Stock>
+<Miad>2028-02-01</Miad>
 <Price>424.06</Price>
 <Price2>531.79</Price2>
 <Price3>531.79</Price3>
@@ -2214,17 +2214,17 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
-<Miad>2028-04-01</Miad>
-<Price>552.41</Price>
-<Price2>681.94</Price2>
-<Price3>681.94</Price3>
-<Price4>717.29</Price4>
-<Price5>707.82</Price5>
-<Price6>693.75</Price6>
-<Price7>1007.60</Price7>
-<Price8>948.02</Price8>
-<Price9>693.75</Price9>
+<Stock>1</Stock>
+<Miad>2027-08-01</Miad>
+<Price>569.41</Price>
+<Price2>701.83</Price2>
+<Price3>701.83</Price3>
+<Price4>739.15</Price4>
+<Price5>729.60</Price5>
+<Price6>714.88</Price6>
+<Price7>1032.97</Price7>
+<Price8>972.59</Price8>
+<Price9>714.88</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000514B22</HepsiburadaSku>
 <SaticiStokKodu>6655889</SaticiStokKodu>
@@ -22350,7 +22350,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2027-03-01</Miad>
 <Price>188.62</Price>
 <Price2>249.96</Price2>
@@ -34433,7 +34433,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>6</Stock>
 <Miad>2027-11-01</Miad>
 <Price>350.20</Price>
 <Price2>436.40</Price2>
@@ -53498,15 +53498,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>594.06</Price>
-<Price2>745.42</Price2>
-<Price3>745.42</Price3>
-<Price4>792.05</Price4>
-<Price5>781.16</Price5>
-<Price6>763.05</Price6>
-<Price7>1137.34</Price7>
-<Price8>1064.91</Price8>
-<Price9>763.05</Price9>
+<Price>573.75</Price>
+<Price2>721.29</Price2>
+<Price3>721.29</Price3>
+<Price4>765.25</Price4>
+<Price5>754.46</Price5>
+<Price6>737.22</Price6>
+<Price7>1105.60</Price7>
+<Price8>1034.32</Price8>
+<Price9>737.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -62088,7 +62088,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -67234,7 +67234,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>31</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -81401,7 +81401,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>72</Stock>
+<Stock>71</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
