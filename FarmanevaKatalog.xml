@@ -2187,15 +2187,15 @@
 <Tax>10</Tax>
 <Stock>12</Stock>
 <Miad>2028-02-01</Miad>
-<Price>424.06</Price>
-<Price2>531.79</Price2>
-<Price3>531.79</Price3>
-<Price4>552.28</Price4>
-<Price5>543.36</Price5>
-<Price6>534.15</Price6>
-<Price7>816.03</Price7>
-<Price8>762.54</Price8>
-<Price9>534.15</Price9>
+<Price>416.10</Price>
+<Price2>522.48</Price2>
+<Price3>522.48</Price3>
+<Price4>542.04</Price4>
+<Price5>533.16</Price5>
+<Price6>524.25</Price6>
+<Price7>804.15</Price7>
+<Price8>751.04</Price8>
+<Price9>524.25</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8699856710083</HepsiburadaSku>
 <SaticiStokKodu>8699856710083</SaticiStokKodu>
@@ -34591,7 +34591,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>3</Stock>
 <Miad>2027-11-01</Miad>
 <Price>350.20</Price>
 <Price2>436.40</Price2>
@@ -44992,7 +44992,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>1181.41</Price>
 <Price2>1443.32</Price2>
@@ -62327,7 +62327,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yağlı & Akneli Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>369.66</Price>
 <Price2>478.79</Price2>
@@ -67526,7 +67526,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>26</Stock>
 <Miad>2027-03-01</Miad>
 <Price>1772.16</Price>
 <Price2>2077.10</Price2>
@@ -81749,7 +81749,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>64</Stock>
+<Stock>63</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
