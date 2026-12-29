@@ -77236,9 +77236,9 @@
 <Tax>20</Tax>
 <Stock>123</Stock>
 <Miad></Miad>
-<Price>155.37</Price>
-<Price2>208.13</Price2>
-<Price3>208.13</Price3>
+<Price>155.27</Price>
+<Price2>208.02</Price2>
+<Price3>208.02</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77875,7 +77875,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>1406.51</Price>
 <Price2>1621.45</Price2>
@@ -79803,9 +79803,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>107.00</Price>
-<Price2>148.93</Price2>
-<Price3>148.93</Price3>
+<Price>106.92</Price>
+<Price2>148.84</Price2>
+<Price3>148.84</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85636,11 +85636,11 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>412</Stock>
+<Stock>416</Stock>
 <Miad></Miad>
-<Price>163.96</Price>
-<Price2>217.95</Price2>
-<Price3>217.95</Price3>
+<Price>163.02</Price>
+<Price2>216.88</Price2>
+<Price3>216.88</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -87658,11 +87658,11 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>150</Stock>
+<Stock>140</Stock>
 <Miad></Miad>
-<Price>514.39</Price>
-<Price2>610.56</Price2>
-<Price3>610.56</Price3>
+<Price>514.37</Price>
+<Price2>610.54</Price2>
+<Price3>610.54</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
