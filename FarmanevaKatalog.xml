@@ -2216,15 +2216,15 @@
 <Tax>10</Tax>
 <Stock>5</Stock>
 <Miad>2028-04-01</Miad>
-<Price>568.56</Price>
-<Price2>700.84</Price2>
-<Price3>700.84</Price3>
-<Price4>738.06</Price4>
-<Price5>728.51</Price5>
-<Price6>713.83</Price6>
-<Price7>1031.71</Price7>
-<Price8>971.36</Price8>
-<Price9>713.83</Price9>
+<Price>552.41</Price>
+<Price2>681.94</Price2>
+<Price3>681.94</Price3>
+<Price4>717.29</Price4>
+<Price5>707.82</Price5>
+<Price6>693.75</Price6>
+<Price7>1007.60</Price7>
+<Price8>948.02</Price8>
+<Price9>693.75</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000514B22</HepsiburadaSku>
 <SaticiStokKodu>6655889</SaticiStokKodu>
@@ -53703,15 +53703,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>594.06</Price>
-<Price2>745.42</Price2>
-<Price3>745.42</Price3>
-<Price4>792.05</Price4>
-<Price5>781.16</Price5>
-<Price6>763.05</Price6>
-<Price7>1137.34</Price7>
-<Price8>1064.91</Price8>
-<Price9>763.05</Price9>
+<Price>573.75</Price>
+<Price2>721.29</Price2>
+<Price3>721.29</Price3>
+<Price4>765.25</Price4>
+<Price5>754.46</Price5>
+<Price6>737.22</Price6>
+<Price7>1105.60</Price7>
+<Price8>1034.32</Price8>
+<Price9>737.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -81467,17 +81467,17 @@
 <category><![CDATA[Göz Çevresi Bakımı]]></category>
 <subCategory><![CDATA[Kaş & Kirpik Bakımı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
-<Price>8927.68</Price>
-<Price2>9999.00</Price2>
-<Price3>9999.00</Price3>
-<Price4>9999.00</Price4>
-<Price5>9999.00</Price5>
-<Price6>9999.00</Price6>
-<Price7>9999.00</Price7>
-<Price8>9999.00</Price8>
-<Price9>11360.22</Price9>
+<Price>569.41</Price>
+<Price2>716.13</Price2>
+<Price3>716.13</Price3>
+<Price4>759.52</Price4>
+<Price5>748.75</Price5>
+<Price6>731.70</Price6>
+<Price7>1098.82</Price7>
+<Price8>1027.79</Price8>
+<Price9>731.70</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3600524136987</HepsiburadaSku>
 <SaticiStokKodu>3600524136987</SaticiStokKodu>
@@ -81766,7 +81766,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>62</Stock>
+<Stock>63</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
