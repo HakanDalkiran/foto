@@ -20880,7 +20880,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-10-01</Miad>
 <Price>599.22</Price>
 <Price2>723.72</Price2>
@@ -25689,7 +25689,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>20</Stock>
 <Miad>2029-01-01</Miad>
 <Price>1136.25</Price>
 <Price2>1343.36</Price2>
@@ -42462,7 +42462,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Saç, Cilt ve Tırnak]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-06-01</Miad>
 <Price>581.20</Price>
 <Price2>702.93</Price2>
@@ -69767,7 +69767,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>193</Stock>
+<Stock>192</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -74712,7 +74712,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>35.78</Price>
 <Price2>71.39</Price2>
@@ -74819,7 +74819,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>444</Stock>
+<Stock>443</Stock>
 <Miad></Miad>
 <Price>262.41</Price>
 <Price2>330.53</Price2>
@@ -77263,11 +77263,11 @@
 <mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
 <category><![CDATA[Bebek Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>122</Stock>
+<Stock>120</Stock>
 <Miad></Miad>
-<Price>155.07</Price>
-<Price2>207.79</Price2>
-<Price3>207.79</Price3>
+<Price>155.06</Price>
+<Price2>207.78</Price2>
+<Price3>207.78</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -79832,9 +79832,9 @@
 <Tax>10</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>106.75</Price>
-<Price2>148.65</Price2>
-<Price3>148.65</Price3>
+<Price>106.67</Price>
+<Price2>148.56</Price2>
+<Price3>148.56</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85665,7 +85665,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>416</Stock>
+<Stock>415</Stock>
 <Miad></Miad>
 <Price>163.02</Price>
 <Price2>216.88</Price2>
@@ -85721,7 +85721,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>496</Stock>
+<Stock>486</Stock>
 <Miad></Miad>
 <Price>33.79</Price>
 <Price2>69.11</Price2>
@@ -85802,7 +85802,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>258</Stock>
+<Stock>256</Stock>
 <Miad></Miad>
 <Price>172.95</Price>
 <Price2>219.61</Price2>
@@ -86857,7 +86857,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>226</Stock>
+<Stock>216</Stock>
 <Miad></Miad>
 <Price>86.97</Price>
 <Price2>129.92</Price2>
@@ -87203,7 +87203,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>315</Stock>
+<Stock>314</Stock>
 <Miad></Miad>
 <Price>420.23</Price>
 <Price2>497.56</Price2>
@@ -87258,7 +87258,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>463</Stock>
+<Stock>453</Stock>
 <Miad></Miad>
 <Price>86.78</Price>
 <Price2>122.76</Price2>
@@ -87661,7 +87661,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>492</Stock>
+<Stock>489</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>263.47</Price2>
@@ -87687,7 +87687,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>137</Stock>
+<Stock>134</Stock>
 <Miad></Miad>
 <Price>514.37</Price>
 <Price2>610.54</Price2>
