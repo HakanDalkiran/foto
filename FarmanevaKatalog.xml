@@ -1621,7 +1621,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>1</Stock>
 <Miad>2027-10-01</Miad>
 <Price>824.41</Price>
 <Price2>983.55</Price2>
@@ -50862,7 +50862,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>40</Stock>
+<Stock>39</Stock>
 <Miad>2028-06-01</Miad>
 <Price>908.65</Price>
 <Price2>1080.75</Price2>
@@ -51685,7 +51685,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -68955,7 +68955,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -81629,7 +81629,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>21</Stock>
+<Stock>15</Stock>
 <Miad>2029-10-01</Miad>
 <Price>202.22</Price>
 <Price2>265.65</Price2>
@@ -86470,7 +86470,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>718.16</Price>
 <Price2>860.96</Price2>
