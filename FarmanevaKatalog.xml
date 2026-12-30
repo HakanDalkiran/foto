@@ -77286,9 +77286,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>154.61</Price>
-<Price2>207.26</Price2>
-<Price3>207.26</Price3>
+<Price>154.57</Price>
+<Price2>207.22</Price2>
+<Price3>207.22</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85933,7 +85933,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>308</Stock>
+<Stock>288</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -87629,7 +87629,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>25</Stock>
 <Miad></Miad>
 <Price>427.41</Price>
 <Price2>505.63</Price2>
@@ -87709,7 +87709,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>94</Stock>
+<Stock>68</Stock>
 <Miad></Miad>
 <Price>514.34</Price>
 <Price2>610.50</Price2>
