@@ -20981,7 +20981,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>40</Stock>
+<Stock>39</Stock>
 <Miad>2029-03-01</Miad>
 <Price>537.12</Price>
 <Price2>652.07</Price2>
@@ -43792,6 +43792,32 @@
 </section><h3>Takviye İçeriği</h3><p>Kalsiyum 80 mg, C vitamini 60 mg, magnezyum 30 mg, niasin 18 mg, E vitamini 10 mg, pantotenik asit 6 mg, B6 vitamini 2 mg, B1 vitamini 1,4 mg, folik asit 200 µg, biyotin 150 µg, B12 vitamini 1 µg, koenzim Q10 10 mg</p><p>Çocukların ulaşamayacağı yerde saklayınız.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01212]]></Product_code>
+<Barcode>8699546093939</Barcode>
+<Name><![CDATA[Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet]]></Name>
+<Brand><![CDATA[Supradyn]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Koenzim Q10]]></category>
+<Tax>1</Tax>
+<Stock>12</Stock>
+<Miad>2028-05-01</Miad>
+<Price>466.56</Price>
+<Price2>570.66</Price2>
+<Price3>570.66</Price3>
+<Price4>592.49</Price4>
+<Price5>584.37</Price5>
+<Price6>574.98</Price6>
+<Price7>831.00</Price7>
+<Price8>783.19</Price8>
+<Price9>574.98</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>8699546093939</HepsiburadaSku>
+<SaticiStokKodu>8699546093939</SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/supradyn-daily-koenzim-q10-60-film-kapli-tablet-10470.webp</Image1>
+<Description><![CDATA[<section><p><strong>Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet</strong>, koenzim Q10 ile vitamin ve mineralleri bir arada içeren bir takviye edici gıdadır. Günlük vitamin ve mineral alımını tek tabletle tamamlamak isteyen yetişkinler için hazırlanmıştır. 60 film kaplı tabletlik ambalajıyla yaklaşık iki aylık düzenli kullanıma uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>60 film kaplı tabletlik ambalajda sunulur</li><li>Koenzim Q10 içerir</li><li>Vitamin ve mineralleri bir arada sunar</li><li>Film kaplı tablet yutmayı kolaylaştırır</li><li>Günde tek tablet ile kullanım kolaylığı sağlar</li><li>Günde 1 tablet kullanımda yaklaşık 60 gün yeter</li></ul><h2>Nasıl Kullanılır?</h2><p>Günde 1 film kaplı tablet, tercihen kahvaltıyla birlikte bir bardak su ile alınır. Tableti çiğnemeden yutun. Ambalaj üzerindeki kullanım talimatına uyun; farklı bir kullanım için hekiminize ya da eczacınıza danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Supradyn Daily Koenzim Q10 60 Film Kaplı Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><h3>Takviye İçeriği</h3><p>C vitamini 80 mg, magnezyum 80 mg, kalsiyum 120 mg, E vitamini 12 mg, niasin 16 mg, demir 14 mg, çinko 10 mg, pantotenik asit 6 mg, B2 vitamini 1,4 mg, B1 vitamini 1,1 mg, mangan 2 mg, bakır 1000 µg, A vitamini 800 µg, iyot 150 µg, B12 vitamini 2,5 µg, folik asit 200 µg, D vitamini 5 µg, selenyum 50 µg, molibden 50 µg, biyotin 50 µg, K vitamini 25 µg, koenzim Q10 4,5 mg</p><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01213]]></Product_code>
 <Barcode>8699546020560</Barcode>
 <Name><![CDATA[Supradyn Daily Multivitamin Efervesan 30 Tablet]]></Name>
@@ -52401,7 +52427,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad></Miad>
 <Price>203.91</Price>
 <Price2>281.84</Price2>
@@ -83289,7 +83315,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
