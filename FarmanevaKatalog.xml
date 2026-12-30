@@ -19425,8 +19425,8 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
-<Miad></Miad>
+<Stock>9</Stock>
+<Miad>2029-07-01</Miad>
 <Price>1184.90</Price>
 <Price2>1447.47</Price2>
 <Price3>1447.47</Price3>
@@ -73444,7 +73444,7 @@
 <Brand><![CDATA[L'Oréal Paris]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Makyaj]]></category>
-<subCategory><![CDATA[Yüz Makyajı (BB & CC)]]></subCategory>
+<subCategory><![CDATA[Göz Makyajı]]></subCategory>
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad></Miad>
@@ -81733,17 +81733,17 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>37</Stock>
 <Miad>2028-10-01</Miad>
-<Price>284.75</Price>
-<Price2>360.88</Price2>
-<Price3>360.88</Price3>
-<Price4>364.08</Price4>
-<Price5>356.65</Price5>
-<Price6>353.32</Price6>
-<Price7>570.15</Price7>
-<Price8>529.69</Price8>
-<Price9>353.32</Price9>
+<Price>285.51</Price>
+<Price2>361.76</Price2>
+<Price3>361.76</Price3>
+<Price4>365.03</Price4>
+<Price5>357.60</Price5>
+<Price6>354.25</Price6>
+<Price7>571.24</Price7>
+<Price8>530.75</Price8>
+<Price9>354.25</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000RDQUSX</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02208</SaticiStokKodu>
@@ -84333,7 +84333,8 @@
 <Name><![CDATA[Siveno Doğal Kaş ve Kirpik Güçlendirici Serum 10 ml]]></Name>
 <Brand><![CDATA[Siveno]]></Brand>
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
-<category><![CDATA[Yüz Bakımı]]></category>
+<category><![CDATA[Göz Çevresi Bakımı]]></category>
+<subCategory><![CDATA[Kaş & Kirpik Bakımı]]></subCategory>
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad>2029-09-01</Miad>
