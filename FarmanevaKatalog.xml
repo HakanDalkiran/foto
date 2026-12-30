@@ -1621,9 +1621,9 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2027-10-01</Miad>
-<Price>824.40</Price>
+<Stock>1</Stock>
+<Miad>2027-01-01</Miad>
+<Price>824.41</Price>
 <Price2>983.55</Price2>
 <Price3>983.55</Price3>
 <Price4>1042.06</Price4>
@@ -1631,7 +1631,7 @@
 <Price6>1011.27</Price6>
 <Price7>1344.41</Price7>
 <Price8>1110.17</Price8>
-<Price9>1011.25</Price9>
+<Price9>1011.27</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQLPGV</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00053</SaticiStokKodu>
@@ -18154,17 +18154,17 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Göz Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
-<Price>339.91</Price>
-<Price2>443.44</Price2>
-<Price3>443.44</Price3>
-<Price4>456.59</Price4>
-<Price5>446.97</Price5>
-<Price6>439.87</Price6>
-<Price7>740.23</Price7>
-<Price8>682.15</Price8>
-<Price9>439.87</Price9>
+<Price>373.06</Price>
+<Price2>482.83</Price2>
+<Price3>482.83</Price3>
+<Price4>500.34</Price4>
+<Price5>490.56</Price5>
+<Price6>482.02</Price6>
+<Price7>792.03</Price7>
+<Price8>732.08</Price8>
+<Price9>482.02</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3600524167202</HepsiburadaSku>
 <SaticiStokKodu>3600524167202</SaticiStokKodu>
@@ -34775,17 +34775,17 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
-<Miad>2030-01-01</Miad>
-<Price>329.71</Price>
-<Price2>412.76</Price2>
-<Price3>412.76</Price3>
-<Price4>420.56</Price4>
-<Price5>412.96</Price5>
-<Price6>408.13</Price6>
-<Price7>634.66</Price7>
-<Price8>592.38</Price8>
-<Price9>408.13</Price9>
+<Stock>1</Stock>
+<Miad>2027-10-01</Miad>
+<Price>331.41</Price>
+<Price2>414.72</Price2>
+<Price3>414.72</Price3>
+<Price4>422.70</Price4>
+<Price5>415.09</Price5>
+<Price6>410.21</Price6>
+<Price7>637.10</Price7>
+<Price8>594.75</Price8>
+<Price9>410.21</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKRQ1</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00956</SaticiStokKodu>
@@ -45007,7 +45007,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>1181.41</Price>
 <Price2>1443.32</Price2>
@@ -60662,7 +60662,7 @@
 <category><![CDATA[Göz Çevresi Bakımı]]></category>
 <subCategory><![CDATA[Göz Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>1189.91</Price>
 <Price2>1453.42</Price2>
@@ -64641,7 +64641,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>36</Stock>
+<Stock>37</Stock>
 <Miad>2027-10-01</Miad>
 <Price>322.91</Price>
 <Price2>404.91</Price2>
@@ -73083,17 +73083,17 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
-<Price>518.41</Price>
-<Price2>655.53</Price2>
-<Price3>655.53</Price3>
-<Price4>692.20</Price4>
-<Price5>681.69</Price5>
-<Price6>666.85</Price6>
-<Price7>1019.13</Price7>
-<Price8>968.48</Price8>
-<Price9>666.85</Price9>
+<Price>526.91</Price>
+<Price2>665.63</Price2>
+<Price3>665.63</Price3>
+<Price4>703.42</Price4>
+<Price5>692.87</Price5>
+<Price6>677.66</Price6>
+<Price7>1032.42</Price7>
+<Price8>981.52</Price8>
+<Price9>677.66</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000N76096</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02140</SaticiStokKodu>
@@ -75518,7 +75518,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad></Miad>
 <Price>144.41</Price>
 <Price2>211.14</Price2>
