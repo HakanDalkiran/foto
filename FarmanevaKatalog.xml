@@ -317,7 +317,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>4</Stock>
 <Miad>2029-03-01</Miad>
 <Price>480.16</Price>
 <Price2>586.35</Price2>
@@ -73758,7 +73758,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2029-06-01</Miad>
 <Price>147.81</Price>
 <Price2>215.18</Price2>
@@ -89121,7 +89121,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>275</Stock>
+<Stock>265</Stock>
 <Miad></Miad>
 <Price>129.01</Price>
 <Price2>170.22</Price2>
