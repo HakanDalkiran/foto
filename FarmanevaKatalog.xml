@@ -11065,7 +11065,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>45</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -16359,36 +16359,6 @@
 <p>İlaç değildir, destekleyici bir bakım ürünüdür; kullanım öncesi kılavuzu okuyun. Yalnızca haricen kullanılır, şikayetler sürer veya kanama olursa hekiminize başvurun.</p>
 <p>Hemopropin Merhem, Farmaneva güvencesiyle sunulur.</p>
 </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV00451]]></Product_code>
-<Barcode>8689415912812</Barcode>
-<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
-<Brand><![CDATA[Hhs]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
-<Tax>1</Tax>
-<Stock>497</Stock>
-<Miad>2029-07-01</Miad>
-<Price>710.00</Price>
-<Price2>900.00</Price2>
-<Price3>900.00</Price3>
-<Price4>1100.00</Price4>
-<Price5>1100.00</Price5>
-<Price6>1100.00</Price6>
-<Price7>1100.00</Price7>
-<Price8>1100.00</Price8>
-<Price9>1100.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8689415912812</HepsiburadaSku>
-<SaticiStokKodu>8689415912812</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
-<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
@@ -74957,7 +74927,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>136</Stock>
+<Stock>135</Stock>
 <Miad></Miad>
 <Price>144.13</Price>
 <Price2>195.28</Price2>
@@ -76572,7 +76542,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>237</Stock>
+<Stock>236</Stock>
 <Miad></Miad>
 <Price>159.04</Price>
 <Price2>212.33</Price2>
@@ -81006,7 +80976,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>80</Stock>
+<Stock>75</Stock>
 <Miad></Miad>
 <Price>104.11</Price>
 <Price2>149.52</Price2>
@@ -85746,7 +85716,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>383</Stock>
+<Stock>380</Stock>
 <Miad></Miad>
 <Price>32.80</Price>
 <Price2>67.98</Price2>
@@ -85963,7 +85933,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>287</Stock>
+<Stock>286</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -87659,7 +87629,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>24</Stock>
 <Miad></Miad>
 <Price>427.41</Price>
 <Price2>505.63</Price2>
@@ -87713,7 +87683,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>446</Stock>
+<Stock>436</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>263.47</Price2>
@@ -89178,7 +89148,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>26</Stock>
+<Stock>25</Stock>
 <Miad></Miad>
 <Price>394.61</Price>
 <Price2>468.76</Price2>
