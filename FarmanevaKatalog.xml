@@ -791,7 +791,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>39</Stock>
+<Stock>38</Stock>
 <Miad>2027-08-01</Miad>
 <Price>180.97</Price>
 <Price2>241.14</Price2>
@@ -2388,7 +2388,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>29</Stock>
+<Stock>14</Stock>
 <Miad>2028-09-01</Miad>
 <Price>637.41</Price>
 <Price2>796.93</Price2>
@@ -6546,7 +6546,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>20</Tax>
-<Stock>425</Stock>
+<Stock>295</Stock>
 <Miad></Miad>
 <Price>777.66</Price>
 <Price2>963.58</Price2>
@@ -7933,7 +7933,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Protez Bakım]]></subCategory>
 <Tax>10</Tax>
-<Stock>84</Stock>
+<Stock>12</Stock>
 <Miad>2028-04-01</Miad>
 <Price>148.66</Price>
 <Price2>209.61</Price2>
@@ -8952,7 +8952,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>28</Stock>
+<Stock>18</Stock>
 <Miad>2028-08-01</Miad>
 <Price>1019.15</Price>
 <Price2>1208.25</Price2>
@@ -9093,7 +9093,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>6</Stock>
 <Miad>2027-09-01</Miad>
 <Price>424.15</Price>
 <Price2>521.72</Price2>
@@ -9520,7 +9520,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>155</Stock>
+<Stock>83</Stock>
 <Miad></Miad>
 <Price>161.41</Price>
 <Price2>231.34</Price2>
@@ -10442,7 +10442,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Yüz Makyajı (BB & CC)]]></subCategory>
 <Tax>20</Tax>
-<Stock>64</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
 <Price>482.71</Price>
 <Price2>613.12</Price2>
@@ -11065,7 +11065,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>45</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -11650,7 +11650,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>65</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>463.16</Price>
 <Price2>589.89</Price2>
@@ -16361,36 +16361,6 @@
 </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00451]]></Product_code>
-<Barcode>8689415912812</Barcode>
-<Name><![CDATA[Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül]]></Name>
-<Brand><![CDATA[Hhs]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Bitkisel Ürünler]]></category>
-<subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
-<Tax>1</Tax>
-<Stock>500</Stock>
-<Miad>2029-07-01</Miad>
-<Price>710.00</Price>
-<Price2>920.00</Price2>
-<Price3>920.00</Price3>
-<Price4>1100.00</Price4>
-<Price5>1100.00</Price5>
-<Price6>1100.00</Price6>
-<Price7>1100.00</Price7>
-<Price8>1100.00</Price8>
-<Price9>1100.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>8689415912812</HepsiburadaSku>
-<SaticiStokKodu>8689415912812</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/hhs-a-1-l-carnitine-lepidium-bitkisel-30-kapsul-87334.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/8689415912812-1_3rnzh.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/8689415912812-2_8vv9g.webp</Image3>
-<Description><![CDATA[<section><p><strong>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül</strong>, L-karnitini maca (Lepidium meyenii) başta olmak üzere çeşitli bitki ekstreleriyle bir araya getiren, kapsül formunda bir takviye edici gıdadır. HHS markasının ürünüdür; 30 kapsüllük kutuda sunulur ve gluten, laktoz ve koruyucu bulunmaz.</p><h2>Öne Çıkan Özellikler</h2><ul><li>L-karnitin içerir</li><li>Maca (Lepidium meyenii), zencefil, kakule ve garcinia cambogia ekstreleri içerir</li><li>Havlıcan, tarçın, rezene, karanfil ve dereotu ekstreleri içerir</li><li>Gluten, laktoz ve koruyucu bulunmaz</li><li>Kutuda 30 kapsül bulunur</li><li>Kapsül formu kolay yutulur ve çantada taşınabilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Günlük kullanım miktarı ve kullanım zamanı için ambalaj üzerindeki talimatı izleyin. Kapsülü bir bardak su ile, çiğnemeden yutun. Kullanım şekli ya da süresi hakkında sorunuz varsa eczacınıza ya da hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p><p>Hhs A 1 L-Carnitine Lepidium Bitkisel 30 Kapsül ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-<Keywords><![CDATA[karnitin,l karnitin]]></Keywords>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00452]]></Product_code>
 <Barcode>8699540024557</Barcode>
 <Name><![CDATA[Hidroten Çatlak Önlemeye Yardımcı Jel 100 ml]]></Name>
@@ -17782,7 +17752,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>70</Stock>
 <Miad>2027-12-01</Miad>
 <Price>1317.41</Price>
 <Price2>1552.39</Price2>
@@ -18807,7 +18777,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>50</Stock>
+<Stock>49</Stock>
 <Miad>2029-05-01</Miad>
 <Price>634.87</Price>
 <Price2>793.91</Price2>
@@ -32912,7 +32882,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -37774,7 +37744,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>16</Stock>
+<Stock>4</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -48439,7 +48409,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Yağı]]></subCategory>
 <Tax>20</Tax>
-<Stock>24</Stock>
+<Stock>19</Stock>
 <Miad></Miad>
 <Price>135.06</Price>
 <Price2>200.03</Price2>
@@ -53705,15 +53675,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -67337,7 +67307,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>17</Stock>
 <Miad>2028-06-01</Miad>
 <Price>450.41</Price>
 <Price2>552.02</Price2>
@@ -68899,9 +68869,9 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2029-01-01</Miad>
-<Price>178.41</Price>
+<Price>178.40</Price>
 <Price2>238.18</Price2>
 <Price3>238.18</Price3>
 <Price4>230.48</Price4>
@@ -68909,7 +68879,7 @@
 <Price6>223.67</Price6>
 <Price7>417.58</Price7>
 <Price8>370.43</Price8>
-<Price9>223.67</Price9>
+<Price9>223.66</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8680807008335</HepsiburadaSku>
 <SaticiStokKodu>8680807008335</SaticiStokKodu>
@@ -71118,7 +71088,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>34</Stock>
+<Stock>33</Stock>
 <Miad>2029-06-01</Miad>
 <Price>500.56</Price>
 <Price2>609.89</Price2>
@@ -73116,7 +73086,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>568.56</Price>
 <Price2>715.12</Price2>
@@ -73732,7 +73702,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2029-07-01</Miad>
 <Price>407.91</Price>
 <Price2>502.99</Price2>
@@ -74121,7 +74091,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2028-12-01</Miad>
 <Price>2018.75</Price>
 <Price2>2438.26</Price2>
@@ -74708,7 +74678,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>232</Stock>
+<Stock>221</Stock>
 <Miad></Miad>
 <Price>576.52</Price>
 <Price2>673.23</Price2>
@@ -75015,7 +74985,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>47</Stock>
+<Stock>46</Stock>
 <Miad></Miad>
 <Price>226.52</Price>
 <Price2>289.49</Price2>
@@ -75352,7 +75322,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Kremi & Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>464</Stock>
+<Stock>460</Stock>
 <Miad></Miad>
 <Price>179.90</Price>
 <Price2>236.18</Price2>
@@ -77316,9 +77286,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>154.77</Price>
-<Price2>207.45</Price2>
-<Price3>207.45</Price3>
+<Price>154.69</Price>
+<Price2>207.35</Price2>
+<Price3>207.35</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -81006,7 +80976,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>81</Stock>
+<Stock>80</Stock>
 <Miad></Miad>
 <Price>104.11</Price>
 <Price2>149.52</Price2>
@@ -84596,7 +84566,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>390</Stock>
+<Stock>389</Stock>
 <Miad></Miad>
 <Price>373.63</Price>
 <Price2>457.70</Price2>
@@ -85800,7 +85770,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>290</Stock>
+<Stock>289</Stock>
 <Miad></Miad>
 <Price>33.79</Price>
 <Price2>69.11</Price2>
@@ -85854,7 +85824,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>206</Stock>
+<Stock>202</Stock>
 <Miad></Miad>
 <Price>172.95</Price>
 <Price2>219.61</Price2>
@@ -85963,7 +85933,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>322</Stock>
+<Stock>310</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -86634,7 +86604,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>33</Stock>
+<Stock>21</Stock>
 <Miad></Miad>
 <Price>197.12</Price>
 <Price2>273.77</Price2>
@@ -86909,7 +86879,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>116</Stock>
+<Stock>100</Stock>
 <Miad></Miad>
 <Price>86.97</Price>
 <Price2>129.92</Price2>
@@ -87609,9 +87579,9 @@
 <Tax>1</Tax>
 <Stock>140</Stock>
 <Miad></Miad>
-<Price>952.25</Price>
-<Price2>1095.56</Price2>
-<Price3>1095.56</Price3>
+<Price>949.27</Price>
+<Price2>1092.21</Price2>
+<Price3>1092.21</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -87713,7 +87683,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>469</Stock>
+<Stock>463</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>263.47</Price2>
@@ -89151,11 +89121,11 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>341</Stock>
+<Stock>313</Stock>
 <Miad></Miad>
-<Price>129.07</Price>
-<Price2>170.29</Price2>
-<Price3>170.29</Price3>
+<Price>129.01</Price>
+<Price2>170.22</Price2>
+<Price3>170.22</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
