@@ -2582,6 +2582,24 @@ FRMNV02432,Kişisel Bakım > Duş & Banyo Ürünleri > Duş Jeli,2747,Kişisel B
 FRMNV02433,Anne & Bebek > Bebek Bakımı,537,Anne & Bebek,G-D
 CC21-8699514110156,Vitamin & Takviye > Bitkisel Ürünler > Pastiller,525,Vitamin & Takviye,G-D
 CC21-8685121000027,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-C
+FRMNV02435,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-B
+FRMNV02436,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02437,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02438,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02439,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
+FRMNV02440,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02441,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
+FRMNV02442,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
+FRMNV02443,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02444,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02445,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
+FRMNV02446,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
+FRMNV02447,Cilt Bakımı > Güneş Bakımı > Renkli Güneş Kremi,2844,Cilt Bakımı,G-B
+FRMNV02448,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
+FRMNV02449,Cilt Bakımı > Yüz Bakımı > Tonik,5976,Cilt Bakımı,G-B
+FRMNV02450,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-B
+FRMNV02451,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
+FRMNV02452,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
 FRMNV02203,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02210,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
 FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
@@ -2601,28 +2619,10 @@ FRMNV02222,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
 FRMNV02224,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
-FRMNV02446,Cilt Bakımı > Güneş Bakımı > Yüz İçin Güneş Kremi,2844,Cilt Bakımı,G-D
-FRMNV02447,Cilt Bakımı > Güneş Bakımı > Renkli Güneş Kremi,2844,Cilt Bakımı,G-B
-FRMNV02448,Cilt Bakımı > Göz Çevresi Bakımı > Göz Nemlendirici,2592,Cilt Bakımı,G-D
-FRMNV02449,Cilt Bakımı > Yüz Bakımı > Tonik,5976,Cilt Bakımı,G-B
-FRMNV02435,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-B
-FRMNV02436,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02437,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02438,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02439,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
-FRMNV02440,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02450,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-B
-FRMNV02451,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
-FRMNV02452,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
-FRMNV02441,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-C
-FRMNV02442,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
-FRMNV02443,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02444,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 CC21-8681291340536,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
-FRMNV02445,Vitamin & Takviye > Sindirim & Enzim,525,Vitamin & Takviye,G-C
 CC21-8680176001432,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
 YI100-071603150003,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
 YI100-071603163195,Kişisel Bakım > El & Ayak Bakımı,2915,Kişisel Bakım,G-A
