@@ -1613,33 +1613,6 @@
 </section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00053]]></Product_code>
-<Barcode>8699745030339</Barcode>
-<Name><![CDATA[Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş]]></Name>
-<Brand><![CDATA[Aptamil]]></Brand>
-<mainCategory><![CDATA[Anne & Bebek]]></mainCategory>
-<category><![CDATA[Beslenme]]></category>
-<subCategory><![CDATA[Bebek Maması]]></subCategory>
-<Tax>1</Tax>
-<Stock>6</Stock>
-<Miad>2027-10-01</Miad>
-<Price>824.41</Price>
-<Price2>983.55</Price2>
-<Price3>983.55</Price3>
-<Price4>1042.06</Price4>
-<Price5>1032.57</Price5>
-<Price6>1011.27</Price6>
-<Price7>1344.41</Price7>
-<Price8>1110.17</Price8>
-<Price9>1011.27</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQLPGV</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00053</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/8699745030339-0_ny86i.webp</Image1>
-<Description><![CDATA[<section><p><strong>Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş</strong>, 1-2 yaş arası çocukların beslenmesine yönelik geliştirilmiş, prebiyotik ve DHA içeren, vitamin ve minerallerle zenginleştirilmiş bir devam sütüdür. Toz formdadır, su ile hazırlanır ve 900 gramlık kutuda sunulur; dengeli bir beslenme düzeninin parçası olarak kullanılır.</p><h2>Öne Çıkan Özellikler</h2><ul><li>1-2 yaş arası çocuklar için hazırlanmıştır</li><li>Prebiyotik içeren bir formüle sahiptir</li><li>DHA gibi yağ asitleri içerir</li><li>Vitamin ve minerallerle zenginleştirilmiştir</li><li>Toz formdadır, su ile hazırlanır</li><li>900 gramlık kutuda sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Hazırlamadan önce ellerinizi yıkayın ve kullanılacak ekipmanı temizleyin. Kaynatılmış ve uygun sıcaklığa soğutulmuş içme suyuna, ambalajdaki tabloda belirtilen ölçüde ürün ekleyip iyice karıştırın. Yalnızca kutudan çıkan ölçeği kullanın. Her öğünü taze hazırlayın ve artan ürünü tekrar kullanmayın. Kutu açıldıktan sonra ambalajda belirtilen süre içinde tüketin.</p><h2>Uyarılar</h2><p>Anne sütü bebekler için en ideal besindir. Devam sütleri sağlık profesyonelinin önerisiyle kullanılmalıdır ve dengeli beslenmenin yerine geçmez. Hazırlama ve saklama talimatlarına uyulmaması çocuğun sağlığını olumsuz etkileyebilir. Kutuyu ağzı kapalı olarak serin ve kuru bir yerde saklayın. Çocukların erişemeyeceği yerde saklayın.</p><p>Aptamil Pronutra 4 Devam Sütü 900 gr 1-2 Yaş ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00054]]></Product_code>
 <Barcode>8699745026363</Barcode>
 <Name><![CDATA[Aptamil Prosyneo 1 Bebek Sütü 400 gr]]></Name>
@@ -8936,7 +8909,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>27</Stock>
+<Stock>28</Stock>
 <Miad>2028-08-01</Miad>
 <Price>1019.15</Price>
 <Price2>1208.25</Price2>
@@ -9504,7 +9477,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Maske & Peeling]]></subCategory>
 <Tax>20</Tax>
-<Stock>159</Stock>
+<Stock>158</Stock>
 <Miad></Miad>
 <Price>161.41</Price>
 <Price2>231.34</Price2>
@@ -11049,7 +11022,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>56</Stock>
+<Stock>57</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -18779,7 +18752,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Kuru & Atopik Ciltler İçin Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>20</Stock>
+<Stock>47</Stock>
 <Miad>2029-05-01</Miad>
 <Price>634.87</Price>
 <Price2>793.91</Price2>
@@ -19776,7 +19749,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>10</Stock>
 <Miad>2029-07-01</Miad>
 <Price>874.57</Price>
 <Price2>1078.73</Price2>
@@ -20802,7 +20775,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad>2028-02-01</Miad>
 <Price>671.41</Price>
 <Price2>807.02</Price2>
@@ -20880,7 +20853,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad>2028-10-01</Miad>
 <Price>599.22</Price>
 <Price2>723.72</Price2>
@@ -25561,7 +25534,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2028-09-01</Miad>
 <Price>328.95</Price>
 <Price2>411.88</Price2>
@@ -27579,7 +27552,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>25</Stock>
+<Stock>23</Stock>
 <Miad></Miad>
 <Price>113.90</Price>
 <Price2>174.89</Price2>
@@ -27680,7 +27653,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>5</Stock>
 <Miad>2029-04-01</Miad>
 <Price>245.56</Price>
 <Price2>315.66</Price2>
@@ -31044,7 +31017,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>2889.91</Price>
 <Price2>3473.38</Price2>
@@ -33058,7 +33031,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2028-08-01</Miad>
 <Price>329.80</Price>
 <Price2>412.86</Price2>
@@ -33229,7 +33202,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -34770,34 +34743,6 @@
 <Description><![CDATA[<section><p><strong>Osende Vitamin D3 K2 Damla 20 ml</strong>, D3 ve K2 vitaminlerini damla formunda birleştiren bir takviye edici gıdadır. Damlalıklı 20 ml şişede sunulur. D3 ve K2'yi ayrı ayrı almak yerine tek üründe isteyen yetişkinler için uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>D3 vitamini ve K2 vitamini bir arada bulunur.</li><li>Damlalık, dozun damla sayısıyla ayarlanmasını sağlar.</li><li>Tablet yutmayı gerektirmez.</li><li>Yağ içeren öğünle birlikte alımı önerilir.</li><li>Yetişkinler için uygundur.</li></ul><h2>İçerik</h2><p>Vitamin miktarları için ambalaj etiketine bakın.</p><ul><li>D3 vitamini</li><li>K2 vitamini</li></ul><h2>Nasıl Kullanılır?</h2><p>Ambalajda belirtilen sayıda damlayı doğrudan ağıza veya bir kaşığa damlatarak, yağ içeren bir öğünün ardından alın. Aynı anda başka bir D vitamini takviyesi kullanılıyorsa toplam dozun ambalajdaki öneriyi aşmamasına dikkat edin.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Hamilelik ve emzirme döneminde, bir sağlık sorununuz varsa veya ilaç kullanıyorsanız hekiminize danışın. Çocukların erişemeyeceği yerde, serin ve kuru bir ortamda saklayın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Osende D3 K2 damla ne zaman alınır?</strong><br>Yağ içeren bir öğünün ardından alınması önerilir.</p><p><strong>Damla nasıl alınır?</strong><br>Ambalajda belirtilen sayıda damla doğrudan ağıza veya bir kaşığa damlatılır.</p><p><strong>Kimler için uygundur?</strong><br>Ürün bilgisine göre yetişkinler için uygundur.</p><p>Osende Vitamin D3 K2 Damla 20 ml ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[FRMNV00956]]></Product_code>
-<Barcode>8682225516270</Barcode>
-<Name><![CDATA[Osteocare 30 Tablet]]></Name>
-<Brand><![CDATA[Osteocare]]></Brand>
-<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
-<category><![CDATA[Eklem & Kemik Sağlığı]]></category>
-<Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2030-01-01</Miad>
-<Price>329.71</Price>
-<Price2>412.76</Price2>
-<Price3>412.76</Price3>
-<Price4>420.56</Price4>
-<Price5>412.96</Price5>
-<Price6>408.13</Price6>
-<Price7>634.66</Price7>
-<Price8>592.38</Price8>
-<Price9>408.13</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>HBCV0000GQKRQ1</HepsiburadaSku>
-<SaticiStokKodu>FRMNV00956</SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/osteocare-30-tablet-10005.webp</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/osteocare-30-tablet-10006.webp</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/osteocare-30-tablet-10007.webp</Image3>
-<Description><![CDATA[<section><p><strong>Osteocare 30 Tablet</strong>, kalsiyum, magnezyum, çinko ve D vitamini içeren, yetişkinlere yönelik bir takviye edici gıdadır. 30 tabletlik ambalajda sunulur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Kalsiyum, magnezyum, çinko ve D vitamini içeren dengeli bir formüle sahiptir.</li><li>Günlük kullanıma uygun tablet formundadır.</li><li>Yetişkinlerde günde 2 tablet suyla birlikte kullanılır.</li><li>30 tabletlik pratik ambalajda sunulur.</li><li>Önerilen günlük kullanım miktarı aşılmamalıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinlerde genellikle günde 2 tablet suyla birlikte alınması önerilir. Kesin doz ve kullanım süresi için ürün ambalajındaki yönergeleri ve kullanım kılavuzunu dikkate alın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Hamilelik, emzirme dönemi veya düzenli ilaç kullanımında hekiminize danışın. Çocukların ulaşamayacağı yerde, serin ve kuru ortamda saklayın.</p><h2>Sık Sorulan Sorular</h2><h3>Osteocare 30 tablet nedir, içinde neler var?</h3><p>Kalsiyum, magnezyum, çinko ve D vitamini içeren takviye edici gıdadır.</p><h3>Osteocare günde kaç tablet kullanılır?</h3><p>Yetişkinlerde genellikle günde 2 tablet suyla birlikte alınması önerilir. Kesin doz için ambalajdaki yönergeleri izleyin.</p><h3>Osteocare hangi eser elementleri içerir?</h3><p>Kalsiyum, magnezyum, çinko ve D vitamini ile birlikte bakır, bor ve selenyum gibi ek eser elementler içerir.</p><p>Osteocare 30 Tablet ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[FRMNV00957]]></Product_code>
 <Barcode>5021265220236</Barcode>
 <Name><![CDATA[Osteocare 90 Tablet]]></Name>
@@ -35523,7 +35468,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -36381,7 +36326,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>85</Stock>
+<Stock>93</Stock>
 <Miad></Miad>
 <Price>135.15</Price>
 <Price2>200.14</Price2>
@@ -36428,7 +36373,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>39</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>225.16</Price>
 <Price2>307.09</Price2>
@@ -36524,7 +36469,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>24</Stock>
+<Stock>42</Stock>
 <Miad></Miad>
 <Price>195.41</Price>
 <Price2>271.74</Price2>
@@ -36702,7 +36647,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>3</Stock>
 <Miad></Miad>
 <Price>203.15</Price>
 <Price2>280.94</Price2>
@@ -36828,7 +36773,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>23</Stock>
+<Stock>39</Stock>
 <Miad></Miad>
 <Price>220.06</Price>
 <Price2>301.03</Price2>
@@ -36858,7 +36803,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>29</Stock>
+<Stock>45</Stock>
 <Miad></Miad>
 <Price>150.00</Price>
 <Price2>200.03</Price2>
@@ -37280,7 +37225,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>32</Stock>
+<Stock>36</Stock>
 <Miad></Miad>
 <Price>114.67</Price>
 <Price2>175.81</Price2>
@@ -37353,7 +37298,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
 <Price>114.67</Price>
 <Price2>175.81</Price2>
@@ -44531,7 +44476,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>359</Stock>
+<Stock>358</Stock>
 <Miad>2028-02-01</Miad>
 <Price>827.67</Price>
 <Price2>999.00</Price2>
@@ -46963,7 +46908,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Şeker Ölçüm Cihazları]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>339.06</Price>
 <Price2>432.35</Price2>
@@ -47930,16 +47875,16 @@
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
 <Stock>1</Stock>
-<Miad>2027-02-01</Miad>
-<Price>653.09</Price>
-<Price2>785.88</Price2>
-<Price3>785.88</Price3>
-<Price4>826.83</Price4>
-<Price5>817.99</Price5>
-<Price6>802.39</Price6>
-<Price7>1098.62</Price7>
-<Price8>1043.27</Price8>
-<Price9>802.39</Price9>
+<Miad>2027-10-01</Miad>
+<Price>654.47</Price>
+<Price2>787.47</Price2>
+<Price3>787.47</Price3>
+<Price4>828.56</Price4>
+<Price5>819.72</Price5>
+<Price6>804.08</Price6>
+<Price7>1100.60</Price7>
+<Price8>1045.19</Price8>
+<Price9>804.08</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0E8I5</HepsiburadaSku>
 <SaticiStokKodu>8681738150025</SaticiStokKodu>
@@ -51084,7 +51029,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2028-04-01</Miad>
 <Price>382.41</Price>
 <Price2>473.56</Price2>
@@ -51139,7 +51084,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2027-04-01</Miad>
 <Price>1495.91</Price>
 <Price2>1758.35</Price2>
@@ -51685,7 +51630,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>15</Stock>
 <Miad>2028-01-01</Miad>
 <Price>476.00</Price>
 <Price2>581.55</Price2>
@@ -51767,7 +51712,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>14</Stock>
+<Stock>13</Stock>
 <Miad>2029-02-01</Miad>
 <Price>339.06</Price>
 <Price2>423.54</Price2>
@@ -51823,7 +51768,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>47</Stock>
+<Stock>46</Stock>
 <Miad>2028-06-01</Miad>
 <Price>263.41</Price>
 <Price2>336.26</Price2>
@@ -52230,7 +52175,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Deodorant]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>127.08</Price>
 <Price2>190.55</Price2>
@@ -53956,15 +53901,15 @@
 <Tax>20</Tax>
 <Stock>66</Stock>
 <Miad>2028-01-01</Miad>
-<Price>442.00</Price>
-<Price2>564.74</Price2>
-<Price3>564.74</Price3>
-<Price4>591.34</Price4>
-<Price5>581.21</Price5>
-<Price6>569.68</Price6>
-<Price7>899.74</Price7>
-<Price8>835.90</Price8>
-<Price9>569.68</Price9>
+<Price>469.96</Price>
+<Price2>597.97</Price2>
+<Price3>597.97</Price3>
+<Price4>628.25</Price4>
+<Price5>617.98</Price5>
+<Price6>605.24</Price6>
+<Price7>943.43</Price7>
+<Price8>878.01</Price8>
+<Price9>605.24</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -54012,15 +53957,15 @@
 <Tax>20</Tax>
 <Stock>65</Stock>
 <Miad>2028-08-01</Miad>
-<Price>433.50</Price>
-<Price2>554.64</Price2>
-<Price3>554.64</Price3>
-<Price4>580.12</Price4>
-<Price5>570.03</Price5>
-<Price6>558.88</Price6>
-<Price7>886.46</Price7>
-<Price8>823.10</Price8>
-<Price9>558.88</Price9>
+<Price>531.00</Price>
+<Price2>670.49</Price2>
+<Price3>670.49</Price3>
+<Price4>708.82</Price4>
+<Price5>698.24</Price5>
+<Price6>682.86</Price6>
+<Price7>1038.81</Price7>
+<Price8>969.94</Price8>
+<Price9>682.86</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EBAG</HepsiburadaSku>
 <SaticiStokKodu>850069595845</SaticiStokKodu>
@@ -54042,15 +53987,15 @@
 <Tax>20</Tax>
 <Stock>28</Stock>
 <Miad>2028-04-01</Miad>
-<Price>382.50</Price>
-<Price2>494.04</Price2>
-<Price3>494.04</Price3>
-<Price4>512.80</Price4>
-<Price5>502.97</Price5>
-<Price6>494.02</Price6>
-<Price7>806.78</Price7>
-<Price8>746.30</Price8>
-<Price9>494.02</Price9>
+<Price>424.79</Price>
+<Price2>544.29</Price2>
+<Price3>544.29</Price3>
+<Price4>568.62</Price4>
+<Price5>558.58</Price5>
+<Price6>547.80</Price6>
+<Price7>872.85</Price7>
+<Price8>809.98</Price8>
+<Price9>547.80</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCBMT0</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01534</SaticiStokKodu>
@@ -54862,7 +54807,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>116</Stock>
+<Stock>106</Stock>
 <Miad>2028-06-01</Miad>
 <Price>1044.57</Price>
 <Price2>1237.58</Price2>
@@ -55252,7 +55197,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2029-03-01</Miad>
 <Price>3272.50</Price>
 <Price2>3808.23</Price2>
@@ -56435,7 +56380,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Anti Age & Yaşlanma Karşıtı]]></subCategory>
 <Tax>20</Tax>
-<Stock>21</Stock>
+<Stock>19</Stock>
 <Miad>2028-12-01</Miad>
 <Price>2035.66</Price>
 <Price2>2458.35</Price2>
@@ -57389,7 +57334,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>6</Stock>
 <Miad>2029-07-01</Miad>
 <Price>452.96</Price>
 <Price2>554.97</Price2>
@@ -57814,7 +57759,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>183</Stock>
+<Stock>186</Stock>
 <Miad>2028-05-01</Miad>
 <Price>550.78</Price>
 <Price2>680.04</Price2>
@@ -60801,7 +60746,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Enerji & Yorgunluk]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>15</Stock>
 <Miad>2029-06-01</Miad>
 <Price>458.91</Price>
 <Price2>561.83</Price2>
@@ -64765,7 +64710,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>27</Stock>
+<Stock>26</Stock>
 <Miad>2029-03-01</Miad>
 <Price>784.46</Price>
 <Price2>971.66</Price2>
@@ -64884,7 +64829,7 @@
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
 <Stock>4</Stock>
-<Miad>2029-03-01</Miad>
+<Miad>2029-10-01</Miad>
 <Price>208.16</Price>
 <Price2>272.51</Price2>
 <Price3>272.51</Price3>
@@ -65122,7 +65067,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>32</Stock>
 <Miad>2028-09-01</Miad>
 <Price>217.60</Price>
 <Price2>283.40</Price2>
@@ -65803,7 +65748,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>35</Stock>
+<Stock>34</Stock>
 <Miad>2030-12-01</Miad>
 <Price>97.33</Price>
 <Price2>149.56</Price2>
@@ -67086,7 +67031,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>21</Stock>
 <Miad>2029-06-01</Miad>
 <Price>152.91</Price>
 <Price2>208.76</Price2>
@@ -67717,7 +67662,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2028-06-01</Miad>
 <Price>240.46</Price>
 <Price2>309.78</Price2>
@@ -68984,7 +68929,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Temizleyici]]></subCategory>
 <Tax>10</Tax>
-<Stock>17</Stock>
+<Stock>18</Stock>
 <Miad>2027-09-01</Miad>
 <Price>549.86</Price>
 <Price2>678.96</Price2>
@@ -69511,7 +69456,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2029-06-01</Miad>
 <Price>636.65</Price>
 <Price2>766.91</Price2>
@@ -69681,7 +69626,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2029-10-01</Miad>
 <Price>412.16</Price>
 <Price2>507.89</Price2>
@@ -69767,7 +69712,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>89</Stock>
+<Stock>87</Stock>
 <Miad>2029-09-01</Miad>
 <Price>441.91</Price>
 <Price2>542.22</Price2>
@@ -69907,7 +69852,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>19</Stock>
 <Miad>2029-08-01</Miad>
 <Price>318.66</Price>
 <Price2>400.01</Price2>
@@ -70039,7 +69984,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>38</Stock>
+<Stock>40</Stock>
 <Miad>2029-02-01</Miad>
 <Price>241.09</Price>
 <Price2>310.50</Price2>
@@ -70430,7 +70375,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>29</Stock>
 <Miad>2029-03-01</Miad>
 <Price>804.08</Price>
 <Price2>960.10</Price2>
@@ -71867,7 +71812,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>34</Stock>
+<Stock>33</Stock>
 <Miad>2027-09-01</Miad>
 <Price>474.30</Price>
 <Price2>579.59</Price2>
@@ -73702,7 +73647,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Ananas Ekstresi (Bromelain)]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>8</Stock>
 <Miad>2029-07-01</Miad>
 <Price>282.96</Price>
 <Price2>358.81</Price2>
@@ -85432,7 +85377,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Yarabandı]]></subCategory>
 <Tax>10</Tax>
-<Stock>85</Stock>
+<Stock>87</Stock>
 <Miad>2028-11-01</Miad>
 <Price>50.15</Price>
 <Price2>94.37</Price2>
@@ -86155,7 +86100,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>19</Stock>
 <Miad>2029-04-01</Miad>
 <Price>1317.41</Price>
 <Price2>1552.39</Price2>
@@ -86713,7 +86658,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kadın Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>19</Stock>
 <Miad>2029-11-01</Miad>
 <Price>1763.75</Price>
 <Price2>2067.39</Price2>
@@ -86853,7 +86798,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>12</Stock>
 <Miad>2029-11-01</Miad>
 <Price>148.66</Price>
 <Price2>203.86</Price2>
@@ -87443,7 +87388,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>18</Stock>
 <Miad>2029-12-01</Miad>
 <Price>1372.66</Price>
 <Price2>1616.14</Price2>
@@ -87844,7 +87789,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>20</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2029-10-01</Miad>
 <Price>407.91</Price>
 <Price2>524.24</Price2>
@@ -89085,7 +89030,7 @@
 <mainCategory><![CDATA[Kişisel Bakım]]></mainCategory>
 <category><![CDATA[Sporcu Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>25</Stock>
+<Stock>21</Stock>
 <Miad>2028-12-01</Miad>
 <Price>2005.91</Price>
 <Price2>2382.34</Price2>
