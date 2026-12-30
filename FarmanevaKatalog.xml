@@ -47929,7 +47929,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2027-02-01</Miad>
 <Price>653.09</Price>
 <Price2>785.88</Price2>
@@ -60057,15 +60057,15 @@
 <Tax>20</Tax>
 <Stock>1</Stock>
 <Miad></Miad>
-<Price>416.50</Price>
-<Price2>534.44</Price2>
-<Price3>534.44</Price3>
-<Price4>557.68</Price4>
-<Price5>547.68</Price5>
-<Price6>537.26</Price6>
-<Price7>859.90</Price7>
-<Price8>797.50</Price8>
-<Price9>537.26</Price9>
+<Price>456.36</Price>
+<Price2>581.81</Price2>
+<Price3>581.81</Price3>
+<Price4>610.30</Price4>
+<Price5>600.09</Price5>
+<Price6>587.95</Price6>
+<Price7>922.18</Price7>
+<Price8>857.53</Price8>
+<Price9>587.95</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>30188563</HepsiburadaSku>
 <SaticiStokKodu>30188563</SaticiStokKodu>
