@@ -27867,7 +27867,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>17</Stock>
 <Miad>2027-04-01</Miad>
 <Price>287.21</Price>
 <Price2>363.72</Price2>
@@ -53135,15 +53135,15 @@
 <Tax>10</Tax>
 <Stock>254</Stock>
 <Miad>2028-10-01</Miad>
-<Price>207.31</Price>
-<Price2>278.22</Price2>
-<Price3>278.22</Price3>
-<Price4>273.61</Price4>
-<Price5>265.63</Price5>
-<Price6>264.62</Price6>
-<Price7>492.53</Price7>
-<Price8>436.92</Price8>
-<Price9>264.62</Price9>
+<Price>203.06</Price>
+<Price2>273.25</Price2>
+<Price3>273.25</Price3>
+<Price4>268.14</Price4>
+<Price5>260.19</Price5>
+<Price6>259.34</Price6>
+<Price7>486.18</Price7>
+<Price8>430.78</Price8>
+<Price9>259.34</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G5Y6</HepsiburadaSku>
 <SaticiStokKodu>8698846067909</SaticiStokKodu>
@@ -53301,15 +53301,15 @@
 <Tax>20</Tax>
 <Stock>6</Stock>
 <Miad>2029-02-01</Miad>
-<Price>620.41</Price>
-<Price2>776.73</Price2>
-<Price3>776.73</Price3>
-<Price4>826.83</Price4>
-<Price5>815.81</Price5>
-<Price6>796.55</Price6>
-<Price7>1178.51</Price7>
-<Price8>1104.59</Price8>
-<Price9>796.55</Price9>
+<Price>510.00</Price>
+<Price2>645.54</Price2>
+<Price3>645.54</Price3>
+<Price4>681.10</Price4>
+<Price5>670.63</Price5>
+<Price6>656.15</Price6>
+<Price7>1005.99</Price7>
+<Price8>938.31</Price8>
+<Price9>656.15</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0FVC3</HepsiburadaSku>
 <SaticiStokKodu>850069595821</SaticiStokKodu>
@@ -53548,15 +53548,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2029-01-01</Miad>
-<Price>849.06</Price>
-<Price2>1048.42</Price2>
-<Price3>1048.42</Price3>
-<Price4>1128.64</Price4>
-<Price5>1116.48</Price5>
-<Price6>1087.31</Price6>
-<Price7>1535.78</Price7>
-<Price8>1448.95</Price8>
-<Price9>1087.31</Price9>
+<Price>671.50</Price>
+<Price2>837.44</Price2>
+<Price3>837.44</Price3>
+<Price4>894.27</Price4>
+<Price5>882.99</Price5>
+<Price6>861.52</Price6>
+<Price7>1258.34</Price7>
+<Price8>1181.54</Price8>
+<Price9>861.52</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0EALI</HepsiburadaSku>
 <SaticiStokKodu>850071952124</SaticiStokKodu>
@@ -53632,15 +53632,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>594.06</Price>
-<Price2>745.42</Price2>
-<Price3>745.42</Price3>
-<Price4>792.05</Price4>
-<Price5>781.16</Price5>
-<Price6>763.05</Price6>
-<Price7>1137.34</Price7>
-<Price8>1064.91</Price8>
-<Price9>763.05</Price9>
+<Price>573.75</Price>
+<Price2>721.29</Price2>
+<Price3>721.29</Price3>
+<Price4>765.25</Price4>
+<Price5>754.46</Price5>
+<Price6>737.22</Price6>
+<Price7>1105.60</Price7>
+<Price8>1034.32</Price8>
+<Price9>737.22</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -53885,15 +53885,15 @@
 <Tax>20</Tax>
 <Stock>62</Stock>
 <Miad>2028-01-01</Miad>
-<Price>469.96</Price>
-<Price2>597.97</Price2>
-<Price3>597.97</Price3>
-<Price4>628.25</Price4>
-<Price5>617.98</Price5>
-<Price6>605.24</Price6>
-<Price7>943.43</Price7>
-<Price8>878.01</Price8>
-<Price9>605.24</Price9>
+<Price>442.00</Price>
+<Price2>564.74</Price2>
+<Price3>564.74</Price3>
+<Price4>591.34</Price4>
+<Price5>581.21</Price5>
+<Price6>569.68</Price6>
+<Price7>899.74</Price7>
+<Price8>835.90</Price8>
+<Price9>569.68</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0G3FF</HepsiburadaSku>
 <SaticiStokKodu>850071952025</SaticiStokKodu>
@@ -54455,15 +54455,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2029-02-01</Miad>
-<Price>408.00</Price>
-<Price2>524.34</Price2>
-<Price3>524.34</Price3>
-<Price4>546.46</Price4>
-<Price5>536.50</Price5>
-<Price6>526.45</Price6>
-<Price7>846.62</Price7>
-<Price8>784.70</Price8>
-<Price9>526.45</Price9>
+<Price>348.41</Price>
+<Price2>453.54</Price2>
+<Price3>453.54</Price3>
+<Price4>467.81</Price4>
+<Price5>458.14</Price5>
+<Price6>450.67</Price6>
+<Price7>753.51</Price7>
+<Price8>694.95</Price8>
+<Price9>450.67</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099237</HepsiburadaSku>
 <SaticiStokKodu>8681511099237</SaticiStokKodu>
@@ -54701,15 +54701,15 @@
 <Tax>20</Tax>
 <Stock>24</Stock>
 <Miad>2028-04-01</Miad>
-<Price>323.00</Price>
-<Price2>423.35</Price2>
-<Price3>423.35</Price3>
-<Price4>434.27</Price4>
-<Price5>424.73</Price5>
-<Price6>418.36</Price6>
-<Price7>713.81</Price7>
-<Price8>656.69</Price8>
-<Price9>418.36</Price9>
+<Price>290.61</Price>
+<Price2>384.86</Price2>
+<Price3>384.86</Price3>
+<Price4>391.51</Price4>
+<Price5>382.14</Price5>
+<Price6>377.17</Price6>
+<Price7>663.20</Price7>
+<Price8>607.91</Price8>
+<Price9>377.17</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511099602</HepsiburadaSku>
 <SaticiStokKodu>8681511099602</SaticiStokKodu>
@@ -65848,7 +65848,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[El Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>3</Stock>
 <Miad>2027-06-01</Miad>
 <Price>391.85</Price>
 <Price2>505.15</Price2>
@@ -69105,7 +69105,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>17</Stock>
 <Miad>2029-01-01</Miad>
 <Price>310.16</Price>
 <Price2>408.09</Price2>
@@ -81773,7 +81773,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Genel Takviye Edici Gıda]]></category>
 <Tax>1</Tax>
-<Stock>18</Stock>
+<Stock>26</Stock>
 <Miad>2027-04-01</Miad>
 <Price>530.31</Price>
 <Price2>644.21</Price2>
@@ -82008,6 +82008,37 @@
 <Origin>DE</Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/3600524144630-0_l755p.jpg</Image1>
 <Description><![CDATA[<section><p><strong>L'Or&#233;al Paris Le Shadow Stick G&#246;z Far&#305; 120 Magnetic Mauve</strong> L'Or&#233;al Paris Infaillible serisinin stik g&#246;z far&#305;d&#305;r. Kremsi dokusu ve yo&#287;un pigmentiyle do&#287;aldan dikkat &#231;ekici g&#246;r&#252;n&#252;mlere kadar farkl&#305; g&#246;z makyajlar&#305; i&#231;in kullan&#305;l&#305;r.</p><h2>&#220;r&#252;n &#214;zellikleri</h2><ul><li>Stik formunda kremsi dokulu g&#246;z far&#305;d&#305;r.</li><li>120 Magnetic Mauve tonudur.</li><li>Do&#287;rudan g&#246;z kapa&#287;&#305;na s&#252;r&#252;l&#252;p parmak veya f&#305;r&#231;ayla yay&#305;l&#305;r.</li><li>Y&#252;ksek pigmentli, yo&#287;un renk verir.</li><li>Katmanlanarak renk yo&#287;unlu&#287;u art&#305;r&#305;labilir.</li><li>Kolay yay&#305;l&#305;r, p&#252;r&#252;zs&#252;z uygulama sa&#287;lar.</li><li>G&#246;z kapa&#287;&#305;nda ve g&#246;z &#231;izgisinde farkl&#305; g&#246;r&#252;n&#252;mler i&#231;in kullan&#305;labilir.</li><li>1,4 g ambalajdad&#305;r.</li></ul><h2>Neden Farmaneva?</h2><p>Farmaneva'da &#252;r&#252;nler orijinal ve &#252;retici ambalaj&#305;nda sunulur. &#220;r&#252;n bilgileri, i&#231;erik ve kullan&#305;m ayr&#305;nt&#305;lar&#305; ambalaj &#252;zerindeki bilgilerle birlikte de&#287;erlendirilmelidir. Sipari&#351;iniz &#246;zenle paketlenir ve h&#305;zl&#305; &#351;ekilde kargoya verilir; &#252;r&#252;nle ilgili sorular&#305;n&#305;z i&#231;in m&#252;&#351;teri hizmetlerimize ula&#351;abilirsiniz.</p><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Sti&#287;i do&#287;rudan g&#246;z kapa&#287;&#305;na s&#252;r&#252;n; parmak ucu veya f&#305;r&#231;a ile yay&#305;n. Daha yo&#287;un renk i&#231;in katman ekleyin. Kullan&#305;mdan sonra kapa&#287;&#305;n&#305; kapat&#305;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca harici kullan&#305;m i&#231;indir. G&#246;zle temas&#305;nda bol suyla durulay&#305;n. Cilt hassasiyeti olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>L'Or&#233;al Paris Le Shadow Stick G&#246;z Far&#305; 120 Magnetic Mauve Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[FRMNV02231]]></Product_code>
+<Barcode>30197275</Barcode>
+<Name><![CDATA[Maybelline New York Serum Etkili Ruj 107 Blind Date]]></Name>
+<Brand><![CDATA[Maybelline New York]]></Brand>
+<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
+<category><![CDATA[Makyaj]]></category>
+<subCategory><![CDATA[Dudak Makyajı]]></subCategory>
+<Tax>20</Tax>
+<Stock>2</Stock>
+<Miad></Miad>
+<Price>378.16</Price>
+<Price2>488.89</Price2>
+<Price3>488.89</Price3>
+<Price4>507.07</Price4>
+<Price5>497.26</Price5>
+<Price6>488.50</Price6>
+<Price7>799.99</Price7>
+<Price8>739.76</Price8>
+<Price9>488.50</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>30197275</HepsiburadaSku>
+<SaticiStokKodu>30197275</SaticiStokKodu>
+<Origin></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55223.png</Image1>
+<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55224.png</Image2>
+<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55259.jpg</Image3>
+<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55260.png</Image4>
+<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55415.png</Image5>
+<Description><![CDATA[<section><p><strong>Maybelline New York Serum Etkili Ruj 107 Blind Date</strong>, Maybelline New York'un hyal&#252;ronik asit ve besleyici ya&#287;lar i&#231;eren serum etkili saten biti&#351;li ruj serisinden 107 Blind Date tonudur. Tek uygulamada yo&#287;un renk veren, dudakta hafif hissedilen &#351;arap-bordo y&#246;nl&#252; bir k&#305;rm&#305;z&#305; tondur; &#252;r&#252;n ad&#305;ndaki ton numaras&#305; barkodla birebir e&#351;le&#351;ir.</p><h2>Ruj &#214;zellikleri</h2><ul><li>Hyal&#252;ronik asit ve besleyici ya&#287;lar i&#231;eren serum etkili form&#252;l.</li><li>Saten biti&#351;li, yo&#287;un renk veren stick ruj.</li><li>Tek uygulamada belirgin renk sunar.</li><li>Dudaklarda hafif bir his b&#305;rakacak &#351;ekilde tasarlanm&#305;&#351;t&#305;r.</li><li>&#220;retici, 8 saate kadar nemlendirme hissi belirtir.</li><li>Vegan form&#252;l olarak tan&#305;t&#305;l&#305;r.</li><li>Dudak konturunu belirlemek i&#231;in ayn&#305; markan&#305;n dudak kalemiyle birlikte kullan&#305;labilir.</li><li>107 Blind Date, k&#305;rm&#305;z&#305;-bordo tonlu bir renktir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Rujun ucunu duda&#287;&#305;n ortas&#305;ndan kenarlara do&#287;ru s&#252;r&#252;n, dudak &#231;izgisinden ba&#351;layarak e&#351;it &#351;ekilde yay&#305;n. Daha net bir kontur i&#231;in dudak kalemiyle &#231;er&#231;eveleyin, ard&#305;ndan rujla doldurun. Kullan&#305;mdan sonra kapa&#287;&#305;n&#305; s&#305;k&#305;ca kapat&#305;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca d&#305;&#351; kullan&#305;m i&#231;indir. G&#246;z ve yaral&#305; b&#246;lgelerle temas&#305;ndan ka&#231;&#305;n&#305;n. Cilt hassasiyeti olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>Maybelline New York Serum Etkili Ruj 107 Blind Date Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02232]]></Product_code>
@@ -89841,37 +89872,6 @@
 <Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/loreal-paris-excellence-creme-sac-boyasi-7-3-altin-kumral-55402.webp</Image4>
 <Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/loreal-paris-excellence-creme-sac-boyasi-7-3-altin-kumral-55484.webp</Image5>
 <Description><![CDATA[<section><p><strong>L'Oréal Paris Excellence Creme 7.3 Altın Kumral Saç Boyası</strong> L'Oréal Paris Excellence Creme serisinin 7.3 Altın Kumral tonudur. Hyalüronik asitle zenginleştirilmiş formüllü kalıcı krem saç boyasıdır; boya sonrası bakım şampuanı ve besleyici maske ile 3'lü bakım rutini sunar.</p><h2>Ürün Özellikleri</h2><ul><li>Ton: 7.3 Altın Kumral; kalıcı krem saç boyası.</li><li>%100 beyaz kapama belirtilir.</li><li>Hyalüronik asit ile zenginleştirilmiş formülle hazırlanmıştır.</li><li>Kutuda krem saç boyası, oksidan krem, pH dengeli boya sonrası bakım şampuanı ve parlaklık veren besleyici maske bulunur.</li><li>Boya, oksidan krem şişesine eklenerek karıştırılır.</li><li>Şampuan ve maske de hyalüronik asit içerir.</li><li>Altın yansımalı kumral tondur.</li><li>Üretici: L'Oréal Türkiye Kozmetik Tic. ve San. A.Ş.</li></ul><h2>Nasıl Kullanılır?</h2><p>Boyayı oksidan krem şişesine ekleyip karıştırın. Daha önce boyanmış saçta karışımı önce köklere masajla uygulayıp 20 dakika bekleyin, ardından kalanını saç boylarına ve uçlara sürüp 10 dakika daha bekleyin. İlk kez boyamada tüm saça yayıp 30 dakika bekleyin. Boya sonrası bakım şampuanı ve suyla durulayın, ardından maskeyi uygulayın.</p><h2>Uyarılar</h2><p>Her kullanımdan 48 saat önce alerji testi yapmak zorunludur; daha önce bu veya başka bir boyayı kullanmış olsanız bile. Kullanmadan önce kutudaki talimatı okuyun. Kaş ve kirpiklere uygulamayın. Gözle temasından kaçının; temas halinde bol suyla yıkayın. Çocukların erişemeyeceği yerde saklayın.</p><p>L'Oréal Paris Excellence Creme 7.3 Altın Kumral Saç Boyası Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[FRMNV02231]]></Product_code>
-<Barcode>30197275</Barcode>
-<Name><![CDATA[Maybelline New York Serum Etkili Ruj 107 Blind Date]]></Name>
-<Brand><![CDATA[Maybelline New York]]></Brand>
-<mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
-<category><![CDATA[Makyaj]]></category>
-<subCategory><![CDATA[Dudak Makyajı]]></subCategory>
-<Tax>20</Tax>
-<Stock>2</Stock>
-<Miad></Miad>
-<Price>378.16</Price>
-<Price2>488.89</Price2>
-<Price3>488.89</Price3>
-<Price4>507.07</Price4>
-<Price5>497.26</Price5>
-<Price6>488.50</Price6>
-<Price7>799.99</Price7>
-<Price8>739.76</Price8>
-<Price9>488.50</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku>30197275</HepsiburadaSku>
-<SaticiStokKodu>30197275</SaticiStokKodu>
-<Origin></Origin>
-<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55223.png</Image1>
-<Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55224.png</Image2>
-<Image3>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55259.jpg</Image3>
-<Image4>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55260.png</Image4>
-<Image5>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/maybelline-new-york-serum-etkili-ruj-107-blind-date-55415.png</Image5>
-<Description><![CDATA[<section><p><strong>Maybelline New York Serum Etkili Ruj 107 Blind Date</strong>, Maybelline New York'un hyal&#252;ronik asit ve besleyici ya&#287;lar i&#231;eren serum etkili saten biti&#351;li ruj serisinden 107 Blind Date tonudur. Tek uygulamada yo&#287;un renk veren, dudakta hafif hissedilen &#351;arap-bordo y&#246;nl&#252; bir k&#305;rm&#305;z&#305; tondur; &#252;r&#252;n ad&#305;ndaki ton numaras&#305; barkodla birebir e&#351;le&#351;ir.</p><h2>Ruj &#214;zellikleri</h2><ul><li>Hyal&#252;ronik asit ve besleyici ya&#287;lar i&#231;eren serum etkili form&#252;l.</li><li>Saten biti&#351;li, yo&#287;un renk veren stick ruj.</li><li>Tek uygulamada belirgin renk sunar.</li><li>Dudaklarda hafif bir his b&#305;rakacak &#351;ekilde tasarlanm&#305;&#351;t&#305;r.</li><li>&#220;retici, 8 saate kadar nemlendirme hissi belirtir.</li><li>Vegan form&#252;l olarak tan&#305;t&#305;l&#305;r.</li><li>Dudak konturunu belirlemek i&#231;in ayn&#305; markan&#305;n dudak kalemiyle birlikte kullan&#305;labilir.</li><li>107 Blind Date, k&#305;rm&#305;z&#305;-bordo tonlu bir renktir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Rujun ucunu duda&#287;&#305;n ortas&#305;ndan kenarlara do&#287;ru s&#252;r&#252;n, dudak &#231;izgisinden ba&#351;layarak e&#351;it &#351;ekilde yay&#305;n. Daha net bir kontur i&#231;in dudak kalemiyle &#231;er&#231;eveleyin, ard&#305;ndan rujla doldurun. Kullan&#305;mdan sonra kapa&#287;&#305;n&#305; s&#305;k&#305;ca kapat&#305;n.</p><h2>Uyar&#305;lar</h2><p>Yaln&#305;zca d&#305;&#351; kullan&#305;m i&#231;indir. G&#246;z ve yaral&#305; b&#246;lgelerle temas&#305;ndan ka&#231;&#305;n&#305;n. Cilt hassasiyeti olu&#351;ursa kullan&#305;m&#305; b&#305;rak&#305;n. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde, serin ve kuru ortamda saklay&#305;n.</p><p>Maybelline New York Serum Etkili Ruj 107 Blind Date Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[CC21-5011546487663]]></Product_code>
