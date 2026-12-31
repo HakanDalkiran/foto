@@ -6408,7 +6408,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>7</Stock>
+<Stock>9</Stock>
 <Miad></Miad>
 <Price>696.91</Price>
 <Price2>850.99</Price2>
@@ -11065,7 +11065,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>42</Stock>
+<Stock>44</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -13528,7 +13528,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2028-04-01</Miad>
 <Price>135.91</Price>
 <Price2>194.69</Price2>
@@ -13628,7 +13628,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad>2028-02-01</Miad>
 <Price>140.16</Price>
 <Price2>199.67</Price2>
@@ -15426,7 +15426,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>66</Stock>
+<Stock>65</Stock>
 <Miad>2027-09-01</Miad>
 <Price>849.06</Price>
 <Price2>1012.00</Price2>
@@ -17671,15 +17671,15 @@
 <Tax>1</Tax>
 <Stock>12</Stock>
 <Miad>2029-01-01</Miad>
-<Price>666.40</Price>
-<Price2>801.24</Price2>
-<Price3>801.24</Price3>
-<Price4>843.55</Price4>
-<Price5>834.67</Price5>
-<Price6>818.62</Price6>
-<Price7>1117.71</Price7>
-<Price8>1061.83</Price8>
-<Price9>818.62</Price9>
+<Price>671.33</Price>
+<Price2>806.93</Price2>
+<Price3>806.93</Price3>
+<Price4>849.74</Price4>
+<Price5>840.84</Price5>
+<Price6>824.63</Price6>
+<Price7>1124.79</Price7>
+<Price8>1068.70</Price8>
+<Price9>824.63</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL2FS</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00485</SaticiStokKodu>
@@ -32638,7 +32638,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad>2028-12-01</Miad>
 <Price>262.56</Price>
 <Price2>335.28</Price2>
@@ -34378,7 +34378,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>17</Stock>
+<Stock>16</Stock>
 <Miad>2028-07-01</Miad>
 <Price>288.06</Price>
 <Price2>364.70</Price2>
@@ -36673,7 +36673,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>203.15</Price>
 <Price2>280.94</Price2>
@@ -36703,7 +36703,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Duş Jeli]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>129.20</Price>
 <Price2>193.07</Price2>
@@ -37122,7 +37122,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Parfüm]]></subCategory>
 <Tax>20</Tax>
-<Stock>27</Stock>
+<Stock>26</Stock>
 <Miad></Miad>
 <Price>275.40</Price>
 <Price2>366.79</Price2>
@@ -40174,7 +40174,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad>2027-11-01</Miad>
 <Price>160.56</Price>
 <Price2>217.59</Price2>
@@ -44153,6 +44153,36 @@
 <Description><![CDATA[<section><p><strong>Magnimore Plus 30 Saşe</strong>, magnezyum asetil taurat, magnezyum bisglisinat ve magnezyum malat formlarını P5P (B6) ile bir araya getiren, saşe formunda pratik bir magnezyum takviyesidir. Suya karıştırarak kullanımı tercih eden yetişkinler için tasarlanmıştır. 30 saşelik ambalajı günde 1 saşe kullanımla bir aylık kullanıma uygundur.</p><h2>Öne Çıkan Özellikler</h2><ul><li>Saşe formunda, suya karıştırılarak tüketilen magnezyum takviyesi.</li><li>Üç farklı magnezyum formu (ATA-Mg, bisglisinat, malat) bir arada.</li><li>Pridoksal 5-fosfat (P5P/B6) ile zenginleştirilmiştir.</li><li>30 saşelik ambalaj.</li></ul><h2>İçerik</h2><ul><li>Magnezyum asetil taurat (ATA-Mg)</li><li>Magnezyum bisglisinat</li><li>Magnezyum malat</li><li>Pridoksal 5-fosfat (P5P / aktif B6 vitamini)</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri yetişkinler için günde 1 saşe, tercihen öğünden 2 saat sonra 1 bardak suya karıştırılarak alınması tavsiye edilir.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; normal beslenmenin yerine geçmez. Önerilen günlük porsiyonu aşmayın. Çocukların erişemeyeceği yerde, serin ve kuru ortamda saklayın. Hamilelik, emzirme döneminde veya bir rahatsızlığınız varsa kullanmadan önce doktorunuza danışın.</p><h2>Sık Sorulan Sorular</h2><p><strong>Magnimore Plus saşe kaç günlük?</strong><br>30 saşelik ambalajda günde 1 saşe kullanıldığında bir aylık kullanıma uygundur.</p><p><strong>Ne zaman kullanılmalı?</strong><br>Tercihen öğünden 2 saat sonra, 1 bardak suya karıştırılarak alınması tavsiye edilir.</p><p><strong>Hamileler kullanabilir mi?</strong><br>Hamilelik ve emzirme döneminde kullanmadan önce doktorunuza danışmanız gerekir.</p><p>Magnimore Plus 30 Saşe ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01225]]></Product_code>
+<Barcode>8680133000669</Barcode>
+<Name><![CDATA[Magnimore Plus 60 Tablet]]></Name>
+<Brand><![CDATA[Magnimore]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Magnezyum]]></subCategory>
+<Tax>1</Tax>
+<Stock>12</Stock>
+<Miad>2030-01-01</Miad>
+<Price>544.00</Price>
+<Price2>660.01</Price2>
+<Price3>660.01</Price3>
+<Price4>689.78</Price4>
+<Price5>681.36</Price5>
+<Price6>669.39</Price6>
+<Price7>942.10</Price7>
+<Price8>891.16</Price8>
+<Price9>669.39</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000GQKYYS</HepsiburadaSku>
+<SaticiStokKodu>FRMNV01225</SaticiStokKodu>
+<Origin>TR</Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/tab-ilac-magnimore-plus-60-tablet-10491.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/8680133000669-1_2tlfh.webp</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/8680133000669-2_ghus0.webp</Image3>
+<Image4>https://www.farmaneva.com/uploads/urunler/8680133000669-3_q7spk.webp</Image4>
+<Description><![CDATA[<section> <p><strong>Magnimore Plus 60 Tablet</strong>, magnezyum N-asetil taurinat (ATA-Mg), bisglisinat ve malat formlarını bir arada sunan, tablet formunda bir takviye edici gıdadır. Üç farklı magnezyum kaynağı tek tablette bulunur; tablet başına her formdan 35 mg magnezyum gelir. Günlük rutininizde magnezyum desteği arayanlar için pratik bir seçenektir.</p> <h2>Öne Çıkan Özellikler</h2> <ul> <li>ATA-Mg (magnezyum N-asetil taurinat) formunda 35 mg magnezyum</li> <li>Bisglisinat formunda 35 mg magnezyum</li> <li>Malat formunda 35 mg magnezyum</li> <li>Tablet başına toplam 105 mg magnezyum</li> <li>Günde 1 veya 2 tablet kullanım önerisi</li> <li>60 tabletlik ambalaj</li> <li>11 yaş ve üzeri için uygundur</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>11 yaş ve üzeri bireyler için günde 1 veya 2 tablet, sabah ve akşam öğünlerinden sonra, bir bardak su ile alınması önerilir. Ambalajdaki kullanım talimatını esas alın.</p> <h2>Uyarılar</h2> <p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez.</p> <h2>Sık Sorulan Sorular</h2> <h3>Günde kaç tablet alınır?</h3> <p>Günde 1 veya 2 tablet, öğünlerden sonra alınması önerilir.</p> <h3>Kaç tablet içerir?</h3> <p>Kutuda 60 tablet bulunur.</p> <p>Magnimore Plus 60 Tablet ürününü Farmaneva'da bulabilirsiniz.</p> </section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01226]]></Product_code>
 <Barcode>8680133002861</Barcode>
 <Name><![CDATA[Magnimore Plus 90 Tablet]]></Name>
@@ -44476,7 +44506,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>347</Stock>
+<Stock>344</Stock>
 <Miad>2028-02-01</Miad>
 <Price>827.67</Price>
 <Price2>999.00</Price2>
@@ -53648,15 +53678,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54807,7 +54837,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>86</Stock>
+<Stock>92</Stock>
 <Miad>2028-06-01</Miad>
 <Price>1044.57</Price>
 <Price2>1237.58</Price2>
@@ -67861,7 +67891,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>61</Stock>
+<Stock>60</Stock>
 <Miad>2030-08-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
@@ -68567,7 +68597,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2029-04-01</Miad>
 <Price>446.16</Price>
 <Price2>547.12</Price2>
@@ -72664,7 +72694,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>186</Stock>
+<Stock>187</Stock>
 <Miad>2028-11-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -74205,9 +74235,9 @@
 <Tax>1</Tax>
 <Stock>45</Stock>
 <Miad></Miad>
-<Price>123.59</Price>
-<Price2>164.13</Price2>
-<Price3>164.13</Price3>
+<Price>123.58</Price>
+<Price2>164.12</Price2>
+<Price3>164.12</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74234,9 +74264,9 @@
 <Tax>1</Tax>
 <Stock>14</Stock>
 <Miad></Miad>
-<Price>128.35</Price>
-<Price2>169.48</Price2>
-<Price3>169.48</Price3>
+<Price>128.34</Price>
+<Price2>169.47</Price2>
+<Price3>169.47</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -74651,7 +74681,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>213</Stock>
+<Stock>212</Stock>
 <Miad></Miad>
 <Price>576.49</Price>
 <Price2>673.20</Price2>
@@ -74813,7 +74843,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>437</Stock>
+<Stock>434</Stock>
 <Miad></Miad>
 <Price>262.41</Price>
 <Price2>330.53</Price2>
@@ -75012,7 +75042,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>8</Stock>
+<Stock>7</Stock>
 <Miad></Miad>
 <Price>991.02</Price>
 <Price2>1163.65</Price2>
@@ -77259,9 +77289,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>154.53</Price>
-<Price2>207.17</Price2>
-<Price3>207.17</Price3>
+<Price>154.45</Price>
+<Price2>207.08</Price2>
+<Price3>207.08</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77451,7 +77481,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Koenzim Q10]]></category>
 <Tax>1</Tax>
-<Stock>170</Stock>
+<Stock>169</Stock>
 <Miad></Miad>
 <Price>260.43</Price>
 <Price2>317.94</Price2>
@@ -78342,7 +78372,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>18</Stock>
+<Stock>16</Stock>
 <Miad></Miad>
 <Price>345.91</Price>
 <Price2>426.00</Price2>
@@ -78539,9 +78569,9 @@
 <Tax>20</Tax>
 <Stock>125</Stock>
 <Miad></Miad>
-<Price>208.74</Price>
-<Price2>269.16</Price2>
-<Price3>269.16</Price3>
+<Price>207.75</Price>
+<Price2>268.03</Price2>
+<Price3>268.03</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -80949,7 +80979,7 @@
 <category><![CDATA[Kadın Hijyen Ürünleri]]></category>
 <subCategory><![CDATA[Genital Bölge Temizliği]]></subCategory>
 <Tax>20</Tax>
-<Stock>67</Stock>
+<Stock>66</Stock>
 <Miad></Miad>
 <Price>104.11</Price>
 <Price2>149.52</Price2>
@@ -81087,7 +81117,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Saç Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>39</Stock>
+<Stock>38</Stock>
 <Miad></Miad>
 <Price>424.91</Price>
 <Price2>544.44</Price2>
@@ -85040,7 +85070,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>102</Stock>
+<Stock>90</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>254.26</Price2>
@@ -85660,7 +85690,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>368</Stock>
+<Stock>366</Stock>
 <Miad></Miad>
 <Price>162.92</Price>
 <Price2>216.76</Price2>
@@ -85906,7 +85936,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>268</Stock>
+<Stock>267</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -86270,7 +86300,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>183.89</Price>
 <Price2>240.74</Price2>
@@ -86744,15 +86774,15 @@
 <Tax>20</Tax>
 <Stock>10</Stock>
 <Miad></Miad>
-<Price>144.49</Price>
-<Price2>211.24</Price2>
-<Price3>211.24</Price3>
-<Price4>198.64</Price4>
-<Price5>190.00</Price5>
-<Price6>191.37</Price6>
-<Price7>434.88</Price7>
-<Price8>373.75</Price8>
-<Price9>191.37</Price9>
+<Price>144.41</Price>
+<Price2>211.14</Price2>
+<Price3>211.14</Price3>
+<Price4>198.53</Price4>
+<Price5>189.89</Price5>
+<Price6>191.26</Price6>
+<Price7>434.76</Price7>
+<Price8>373.63</Price8>
+<Price9>191.26</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000VEQ96T</HepsiburadaSku>
 <SaticiStokKodu>FRMNV02369</SaticiStokKodu>
@@ -86852,7 +86882,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>67</Stock>
+<Stock>62</Stock>
 <Miad></Miad>
 <Price>86.97</Price>
 <Price2>129.92</Price2>
@@ -87198,7 +87228,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>247</Stock>
+<Stock>243</Stock>
 <Miad></Miad>
 <Price>420.23</Price>
 <Price2>497.56</Price2>
@@ -87602,7 +87632,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>23</Stock>
 <Miad></Miad>
 <Price>427.41</Price>
 <Price2>505.63</Price2>
@@ -87682,7 +87712,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>62</Stock>
+<Stock>60</Stock>
 <Miad></Miad>
 <Price>514.30</Price>
 <Price2>610.46</Price2>
@@ -89094,7 +89124,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>177</Stock>
+<Stock>157</Stock>
 <Miad></Miad>
 <Price>128.95</Price>
 <Price2>170.16</Price2>
@@ -89121,7 +89151,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>25</Stock>
+<Stock>23</Stock>
 <Miad></Miad>
 <Price>394.61</Price>
 <Price2>468.76</Price2>
