@@ -5365,7 +5365,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Kepek Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>336.51</Price>
 <Price2>439.40</Price2>
@@ -40522,7 +40522,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
 <Price>220.00</Price>
 <Price2>300.96</Price2>
@@ -96878,7 +96878,7 @@
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Yüz Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2026-12-01</Miad>
 <Price>8550.00</Price>
 <Price2>10838.40</Price2>
