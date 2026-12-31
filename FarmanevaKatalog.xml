@@ -231,17 +231,17 @@
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <subCategory><![CDATA[Spacer]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
-<Price>1788.32</Price>
-<Price2>2127.79</Price2>
-<Price3>2127.79</Price3>
-<Price4>2306.27</Price4>
-<Price5>2291.43</Price5>
-<Price6>2230.56</Price6>
-<Price7>2852.24</Price7>
-<Price8>2734.02</Price8>
-<Price9>2230.56</Price9>
+<Price>2082.50</Price>
+<Price2>2471.94</Price2>
+<Price3>2471.94</Price3>
+<Price4>2684.49</Price4>
+<Price5>2668.37</Price5>
+<Price6>2596.37</Price6>
+<Price7>3291.32</Price7>
+<Price8>3159.13</Price8>
+<Price9>2596.37</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKZKE</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00007</SaticiStokKodu>
@@ -37767,17 +37767,17 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>32</Stock>
 <Miad></Miad>
-<Price>117.89</Price>
-<Price2>179.64</Price2>
-<Price3>179.64</Price3>
-<Price4>163.54</Price4>
-<Price5>155.03</Price5>
-<Price6>157.55</Price6>
-<Price7>393.34</Price7>
-<Price8>333.70</Price8>
-<Price9>157.54</Price9>
+<Price>100.22</Price>
+<Price2>158.64</Price2>
+<Price3>158.64</Price3>
+<Price4>140.21</Price4>
+<Price5>131.79</Price5>
+<Price6>135.07</Price6>
+<Price7>365.71</Price7>
+<Price8>307.08</Price8>
+<Price9>135.07</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKY4X</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01042</SaticiStokKodu>
@@ -38613,7 +38613,7 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>18</Stock>
 <Miad></Miad>
 <Price>112.11</Price>
 <Price2>172.76</Price2>
@@ -38662,17 +38662,17 @@
 <category><![CDATA[Duş & Banyo Ürünleri]]></category>
 <subCategory><![CDATA[Sabun]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>20</Stock>
 <Miad></Miad>
-<Price>152.00</Price>
-<Price2>220.16</Price2>
-<Price3>220.16</Price3>
-<Price4>208.55</Price4>
-<Price5>199.87</Price5>
-<Price6>200.92</Price6>
-<Price7>446.62</Price7>
-<Price8>385.06</Price8>
-<Price9>200.92</Price9>
+<Price>129.20</Price>
+<Price2>193.07</Price2>
+<Price3>193.07</Price3>
+<Price4>178.46</Price4>
+<Price5>169.89</Price5>
+<Price6>171.92</Price6>
+<Price7>410.99</Price7>
+<Price8>350.72</Price8>
+<Price9>171.92</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQLFXW</HepsiburadaSku>
 <SaticiStokKodu>FRMNV01061</SaticiStokKodu>
@@ -72726,7 +72726,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>11</Stock>
 <Miad>2028-10-01</Miad>
 <Price>206.47</Price>
 <Price2>270.56</Price2>
