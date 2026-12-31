@@ -131,9 +131,9 @@
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <subCategory><![CDATA[Spacer]]></subCategory>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>1189.15</Price>
+<Price>1189.14</Price>
 <Price2>1426.84</Price2>
 <Price3>1426.84</Price3>
 <Price4>1535.93</Price4>
@@ -141,7 +141,7 @@
 <Price6>1485.51</Price6>
 <Price7>1957.96</Price7>
 <Price8>1868.16</Price8>
-<Price9>1485.51</Price9>
+<Price9>1485.50</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQKSM5</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00004</SaticiStokKodu>
@@ -791,7 +791,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Multivitamin]]></subCategory>
 <Tax>1</Tax>
-<Stock>38</Stock>
+<Stock>37</Stock>
 <Miad>2027-08-01</Miad>
 <Price>180.97</Price>
 <Price2>241.14</Price2>
@@ -6408,7 +6408,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>13</Stock>
+<Stock>11</Stock>
 <Miad></Miad>
 <Price>696.91</Price>
 <Price2>850.99</Price2>
@@ -6840,7 +6840,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>71</Stock>
+<Stock>69</Stock>
 <Miad>2027-03-01</Miad>
 <Price>226.01</Price>
 <Price2>308.10</Price2>
@@ -11065,7 +11065,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Yüz İçin Güneş Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>45</Stock>
+<Stock>44</Stock>
 <Miad></Miad>
 <Price>276.16</Price>
 <Price2>367.69</Price2>
@@ -20800,7 +20800,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>12</Stock>
+<Stock>13</Stock>
 <Miad>2028-02-01</Miad>
 <Price>671.41</Price>
 <Price2>807.02</Price2>
@@ -20878,7 +20878,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad>2028-10-01</Miad>
 <Price>599.22</Price>
 <Price2>723.72</Price2>
@@ -20981,7 +20981,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>39</Stock>
+<Stock>38</Stock>
 <Miad>2029-03-01</Miad>
 <Price>537.12</Price>
 <Price2>652.07</Price2>
@@ -25043,7 +25043,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>23</Stock>
+<Stock>24</Stock>
 <Miad>2028-01-01</Miad>
 <Price>781.91</Price>
 <Price2>934.52</Price2>
@@ -31042,7 +31042,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>2889.91</Price>
 <Price2>3473.38</Price2>
@@ -33227,7 +33227,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>2</Stock>
 <Miad>2029-05-01</Miad>
 <Price>171.70</Price>
 <Price2>230.44</Price2>
@@ -34803,7 +34803,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>7</Stock>
+<Stock>5</Stock>
 <Miad>2030-07-01</Miad>
 <Price>687.56</Price>
 <Price2>825.65</Price2>
@@ -35521,7 +35521,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Erkek Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad>2027-09-01</Miad>
 <Price>369.73</Price>
 <Price2>458.93</Price2>
@@ -38497,7 +38497,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>23</Stock>
+<Stock>22</Stock>
 <Miad></Miad>
 <Price>118.92</Price>
 <Price2>180.86</Price2>
@@ -39332,7 +39332,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>183</Stock>
+<Stock>181</Stock>
 <Miad>2029-04-01</Miad>
 <Price>55.08</Price>
 <Price2>100.13</Price2>
@@ -39386,7 +39386,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>8</Stock>
+<Stock>6</Stock>
 <Miad>2029-02-01</Miad>
 <Price>49.64</Price>
 <Price2>93.77</Price2>
@@ -44503,7 +44503,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>349</Stock>
+<Stock>346</Stock>
 <Miad>2028-02-01</Miad>
 <Price>827.67</Price>
 <Price2>999.00</Price2>
@@ -47901,9 +47901,9 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Göz Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2027-10-01</Miad>
-<Price>654.47</Price>
+<Price>654.46</Price>
 <Price2>787.47</Price2>
 <Price3>787.47</Price3>
 <Price4>828.56</Price4>
@@ -47911,7 +47911,7 @@
 <Price6>804.08</Price6>
 <Price7>1100.60</Price7>
 <Price8>1045.19</Price8>
-<Price9>804.08</Price9>
+<Price9>804.06</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0E8I5</HepsiburadaSku>
 <SaticiStokKodu>8681738150025</SaticiStokKodu>
@@ -53675,15 +53675,15 @@
 <Tax>20</Tax>
 <Stock>7</Stock>
 <Miad>2028-09-01</Miad>
-<Price>573.75</Price>
-<Price2>721.29</Price2>
-<Price3>721.29</Price3>
-<Price4>765.25</Price4>
-<Price5>754.46</Price5>
-<Price6>737.22</Price6>
-<Price7>1105.60</Price7>
-<Price8>1034.32</Price8>
-<Price9>737.22</Price9>
+<Price>594.06</Price>
+<Price2>745.42</Price2>
+<Price3>745.42</Price3>
+<Price4>792.05</Price4>
+<Price5>781.16</Price5>
+<Price6>763.05</Price6>
+<Price7>1137.34</Price7>
+<Price8>1064.91</Price8>
+<Price9>763.05</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000H0DXK5</HepsiburadaSku>
 <SaticiStokKodu>850069595807</SaticiStokKodu>
@@ -54834,7 +54834,7 @@
 <category><![CDATA[Beslenme]]></category>
 <subCategory><![CDATA[Bebek Maması]]></subCategory>
 <Tax>1</Tax>
-<Stock>100</Stock>
+<Stock>98</Stock>
 <Miad>2028-06-01</Miad>
 <Price>1044.57</Price>
 <Price2>1237.58</Price2>
@@ -55224,7 +55224,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>6</Stock>
 <Miad>2029-03-01</Miad>
 <Price>3272.50</Price>
 <Price2>3808.23</Price2>
@@ -57711,7 +57711,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>6</Stock>
+<Stock>7</Stock>
 <Miad>2032-09-01</Miad>
 <Price>13.17</Price>
 <Price2>51.10</Price2>
@@ -65775,7 +65775,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>33</Stock>
+<Stock>34</Stock>
 <Miad>2030-12-01</Miad>
 <Price>97.33</Price>
 <Price2>149.56</Price2>
@@ -67058,7 +67058,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>19</Stock>
+<Stock>20</Stock>
 <Miad>2029-06-01</Miad>
 <Price>152.91</Price>
 <Price2>208.76</Price2>
@@ -67572,7 +67572,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>26</Stock>
+<Stock>24</Stock>
 <Miad>2029-11-01</Miad>
 <Price>456.36</Price>
 <Price2>569.58</Price2>
@@ -68594,7 +68594,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>9</Stock>
+<Stock>8</Stock>
 <Miad>2029-04-01</Miad>
 <Price>446.16</Price>
 <Price2>547.12</Price2>
@@ -69483,7 +69483,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>6</Stock>
 <Miad>2029-06-01</Miad>
 <Price>636.65</Price>
 <Price2>766.91</Price2>
@@ -69879,7 +69879,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>20</Stock>
+<Stock>21</Stock>
 <Miad>2029-08-01</Miad>
 <Price>318.66</Price>
 <Price2>400.01</Price2>
@@ -71088,7 +71088,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>31</Stock>
 <Miad>2029-06-01</Miad>
 <Price>500.56</Price>
 <Price2>609.89</Price2>
@@ -71839,7 +71839,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>32</Stock>
+<Stock>33</Stock>
 <Miad>2027-09-01</Miad>
 <Price>474.30</Price>
 <Price2>579.59</Price2>
@@ -72691,7 +72691,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>188</Stock>
+<Stock>186</Stock>
 <Miad>2028-11-01</Miad>
 <Price>254.06</Price>
 <Price2>325.47</Price2>
@@ -73057,7 +73057,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>526.91</Price>
 <Price2>665.63</Price2>
@@ -73086,9 +73086,9 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Dudak Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>568.56</Price>
+<Price>568.55</Price>
 <Price2>715.12</Price2>
 <Price3>715.12</Price3>
 <Price4>758.39</Price4>
@@ -73096,7 +73096,7 @@
 <Price6>730.62</Price6>
 <Price7>1097.49</Price7>
 <Price8>1026.51</Price8>
-<Price9>730.62</Price9>
+<Price9>730.61</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3600524108045</HepsiburadaSku>
 <SaticiStokKodu>3600524108045</SaticiStokKodu>
@@ -74091,7 +74091,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Cilt Serumu]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2028-12-01</Miad>
 <Price>2018.75</Price>
 <Price2>2438.26</Price2>
@@ -74815,9 +74815,9 @@
 <Tax>20</Tax>
 <Stock>40</Stock>
 <Miad></Miad>
-<Price>225.25</Price>
-<Price2>288.04</Price2>
-<Price3>288.04</Price3>
+<Price>233.75</Price>
+<Price2>297.75</Price2>
+<Price3>297.75</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -78763,9 +78763,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>283.05</Price>
-<Price2>354.13</Price2>
-<Price3>354.13</Price3>
+<Price>340.00</Price>
+<Price2>419.25</Price2>
+<Price3>419.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -83289,7 +83289,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>18</Stock>
+<Stock>17</Stock>
 <Miad></Miad>
 <Price>1189.15</Price>
 <Price2>1426.84</Price2>
@@ -86576,7 +86576,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-04-01</Miad>
 <Price>607.66</Price>
 <Price2>733.46</Price2>
@@ -86799,7 +86799,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad>2030-03-01</Miad>
 <Price>157.16</Price>
 <Price2>213.66</Price2>
@@ -86826,7 +86826,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>22</Stock>
+<Stock>21</Stock>
 <Miad>2029-11-01</Miad>
 <Price>148.66</Price>
 <Price2>203.86</Price2>
@@ -87121,7 +87121,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>222</Stock>
+<Stock>221</Stock>
 <Miad>2030-03-01</Miad>
 <Price>209.01</Price>
 <Price2>273.49</Price2>
@@ -87845,7 +87845,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>1</Stock>
 <Miad>2029-09-01</Miad>
 <Price>415.56</Price>
 <Price2>533.33</Price2>
@@ -87872,7 +87872,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>20</Tax>
-<Stock>11</Stock>
+<Stock>10</Stock>
 <Miad>2029-02-01</Miad>
 <Price>344.16</Price>
 <Price2>448.49</Price2>
@@ -91491,9 +91491,9 @@
 <Tax>10</Tax>
 <Stock>2</Stock>
 <Miad>2028-05-01</Miad>
-<Price>4229.10</Price>
-<Price2>5362.65</Price2>
-<Price3>5362.65</Price3>
+<Price>4137.30</Price>
+<Price2>5255.02</Price2>
+<Price3>5255.02</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -91543,11 +91543,11 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>7650.00</Price>
-<Price2>9148.99</Price2>
-<Price3>9148.99</Price3>
+<Price>8550.00</Price>
+<Price2>10201.87</Price2>
+<Price3>10201.87</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -92208,7 +92208,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>5355.00</Price>
 <Price2>6684.21</Price2>
@@ -92518,7 +92518,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Bit ve Sirke Önleyiciler]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>0</Stock>
 <Miad>2027-09-01</Miad>
 <Price>5175.00</Price>
 <Price2>6791.68</Price2>
@@ -92694,7 +92694,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Nebulizatör]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>5850.00</Price>
 <Price2>7043.23</Price2>
@@ -92774,7 +92774,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2027-04-01</Miad>
 <Price>4950.00</Price>
 <Price2>5974.08</Price2>
@@ -92960,9 +92960,9 @@
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2027-12-01</Miad>
-<Price>6210.00</Price>
-<Price2>8707.84</Price2>
-<Price3>8707.84</Price3>
+<Price>6651.00</Price>
+<Price2>9231.84</Price2>
+<Price3>9231.84</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -93360,9 +93360,9 @@
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad></Miad>
-<Price>6282.00</Price>
-<Price2>8641.73</Price2>
-<Price3>8641.73</Price3>
+<Price>6277.50</Price>
+<Price2>8635.78</Price2>
+<Price3>8635.78</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -93813,9 +93813,9 @@
 <Tax>10</Tax>
 <Stock>3</Stock>
 <Miad>2028-01-01</Miad>
-<Price>4293.00</Price>
-<Price2>5221.75</Price2>
-<Price3>5221.75</Price3>
+<Price>5373.00</Price>
+<Price2>6485.21</Price2>
+<Price3>6485.21</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -93838,7 +93838,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-01-01</Miad>
 <Price>4293.00</Price>
 <Price2>5221.75</Price2>
@@ -93891,11 +93891,11 @@
 <category><![CDATA[Hasta Bezi]]></category>
 <subCategory><![CDATA[Hasta Altı Bezi]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>3</Stock>
 <Miad>2029-01-01</Miad>
-<Price>5400.00</Price>
-<Price2>6607.27</Price2>
-<Price3>6607.27</Price3>
+<Price>5940.00</Price>
+<Price2>7239.00</Price2>
+<Price3>7239.00</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -93945,9 +93945,9 @@
 <Tax>10</Tax>
 <Stock>50</Stock>
 <Miad></Miad>
-<Price>4950.00</Price>
-<Price2>6990.30</Price2>
-<Price3>6990.30</Price3>
+<Price>5076.00</Price>
+<Price2>7137.70</Price2>
+<Price3>7137.70</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -94158,11 +94158,11 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Hasta Bezi]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>2</Stock>
 <Miad>2029-01-01</Miad>
-<Price>5580.00</Price>
-<Price2>7107.86</Price2>
-<Price3>7107.86</Price3>
+<Price>6741.00</Price>
+<Price2>8466.08</Price2>
+<Price3>8466.08</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -95875,7 +95875,7 @@
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <subCategory><![CDATA[Çocuk Omega 3 / Balık Yağı]]></subCategory>
 <Tax>1</Tax>
-<Stock>16</Stock>
+<Stock>0</Stock>
 <Miad>2028-11-01</Miad>
 <Price>5913.00</Price>
 <Price2>7085.21</Price2>
@@ -95903,9 +95903,9 @@
 <Tax>1</Tax>
 <Stock>16</Stock>
 <Miad>2028-11-01</Miad>
-<Price>5373.00</Price>
-<Price2>6380.21</Price2>
-<Price3>6380.21</Price3>
+<Price>5805.00</Price>
+<Price2>6878.66</Price2>
+<Price3>6878.66</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -96010,9 +96010,9 @@
 <Tax>1</Tax>
 <Stock>10</Stock>
 <Miad>2028-03-01</Miad>
-<Price>5580.00</Price>
-<Price2>6700.99</Price2>
-<Price3>6700.99</Price3>
+<Price>5173.65</Price>
+<Price2>6231.96</Price2>
+<Price3>6231.96</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -96744,9 +96744,9 @@
 <Tax>10</Tax>
 <Stock>2</Stock>
 <Miad></Miad>
-<Price>4212.00</Price>
-<Price2>5217.47</Price2>
-<Price3>5217.47</Price3>
+<Price>4680.00</Price>
+<Price2>5764.97</Price2>
+<Price3>5764.97</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -96902,7 +96902,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>6750.00</Price>
 <Price2>8096.11</Price2>
@@ -96929,11 +96929,11 @@
 <mainCategory><![CDATA[Cilt Bakımı]]></mainCategory>
 <category><![CDATA[Yüz Bakımı]]></category>
 <Tax>20</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad>2026-12-01</Miad>
-<Price>5940.00</Price>
-<Price2>7737.16</Price2>
-<Price3>7737.16</Price3>
+<Price>8550.00</Price>
+<Price2>10838.40</Price2>
+<Price3>10838.40</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -97306,7 +97306,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>6</Stock>
 <Miad>2030-04-01</Miad>
 <Price>7425.00</Price>
 <Price2>8976.25</Price2>
@@ -97353,9 +97353,9 @@
 <Tax>10</Tax>
 <Stock>10</Stock>
 <Miad>2029-06-01</Miad>
-<Price>5490.00</Price>
-<Price2>6622.08</Price2>
-<Price3>6622.08</Price3>
+<Price>5445.00</Price>
+<Price2>6569.44</Price2>
+<Price3>6569.44</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -97448,7 +97448,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
 <Price>6210.00</Price>
 <Price2>8108.44</Price2>
@@ -97610,7 +97610,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2031-03-01</Miad>
 <Price>3856.95</Price>
 <Price2>5043.09</Price2>
@@ -97978,9 +97978,9 @@
 <Tax>1</Tax>
 <Stock>2</Stock>
 <Miad>2028-08-01</Miad>
-<Price>5940.00</Price>
-<Price2>7116.37</Price2>
-<Price3>7116.37</Price3>
+<Price>6570.00</Price>
+<Price2>7843.28</Price2>
+<Price3>7843.28</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -98452,9 +98452,9 @@
 <Tax>1</Tax>
 <Stock>16</Stock>
 <Miad>2028-08-01</Miad>
-<Price>5373.00</Price>
-<Price2>6462.15</Price2>
-<Price3>6462.15</Price3>
+<Price>5805.00</Price>
+<Price2>6960.60</Price2>
+<Price3>6960.60</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -98633,9 +98633,9 @@
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad>2028-05-01</Miad>
-<Price>3498.30</Price>
-<Price2>4477.70</Price2>
-<Price3>4477.70</Price3>
+<Price>3960.00</Price>
+<Price2>5026.65</Price2>
+<Price3>5026.65</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -98827,8 +98827,8 @@
 <Stock>5</Stock>
 <Miad>2028-02-01</Miad>
 <Price>7110.00</Price>
-<Price2>8733.03</Price2>
-<Price3>8733.03</Price3>
+<Price2>9161.32</Price2>
+<Price3>9161.32</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -98966,9 +98966,9 @@
 <Tax>10</Tax>
 <Stock>6</Stock>
 <Miad></Miad>
-<Price>5625.00</Price>
-<Price2>6870.49</Price2>
-<Price3>6870.49</Price3>
+<Price>6525.00</Price>
+<Price2>7923.37</Price2>
+<Price3>7923.37</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -99045,7 +99045,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>6</Stock>
 <Miad>2028-01-01</Miad>
 <Price>6525.00</Price>
 <Price2>8074.42</Price2>
@@ -99141,7 +99141,7 @@
 <mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
 <category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2028-05-01</Miad>
 <Price>5397.75</Price>
 <Price2>7056.06</Price2>
@@ -99412,9 +99412,9 @@
 <Tax>20</Tax>
 <Stock>25</Stock>
 <Miad>2028-02-01</Miad>
-<Price>5994.00</Price>
-<Price2>7443.48</Price2>
-<Price3>7443.48</Price3>
+<Price>7200.00</Price>
+<Price2>8876.46</Price2>
+<Price3>8876.46</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -99671,9 +99671,9 @@
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad></Miad>
-<Price>4833.00</Price>
-<Price2>6202.79</Price2>
-<Price3>6202.79</Price3>
+<Price>4722.30</Price>
+<Price2>6071.25</Price2>
+<Price3>6071.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -99744,9 +99744,9 @@
 <Tax>20</Tax>
 <Stock>10</Stock>
 <Miad></Miad>
-<Price>5400.00</Price>
-<Price2>6737.68</Price2>
-<Price3>6737.68</Price3>
+<Price>5348.70</Price>
+<Price2>6676.49</Price2>
+<Price3>6676.49</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -99991,7 +99991,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Vücut Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2029-04-01</Miad>
 <Price>5040.00</Price>
 <Price2>6209.67</Price2>
@@ -100019,7 +100019,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Vücut Losyonu]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2028-01-01</Miad>
 <Price>4023.00</Price>
 <Price2>5240.33</Price2>
@@ -100091,7 +100091,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>5580.00</Price>
 <Price2>7107.86</Price2>
@@ -100208,9 +100208,9 @@
 <Tax>10</Tax>
 <Stock>5</Stock>
 <Miad></Miad>
-<Price>7650.00</Price>
-<Price2>9239.47</Price2>
-<Price3>9239.47</Price3>
+<Price>6699.60</Price>
+<Price2>8128.10</Price2>
+<Price3>8128.10</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -100284,9 +100284,9 @@
 <Tax>20</Tax>
 <Stock>0</Stock>
 <Miad></Miad>
-<Price>4833.00</Price>
-<Price2>5963.71</Price2>
-<Price3>5963.71</Price3>
+<Price>5670.00</Price>
+<Price2>6958.25</Price2>
+<Price3>6958.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -101467,11 +101467,11 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2027-08-01</Miad>
-<Price>6657.30</Price>
-<Price2>7943.66</Price2>
-<Price3>7943.66</Price3>
+<Price>5687.10</Price>
+<Price2>6824.45</Price2>
+<Price3>6824.45</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -101575,9 +101575,9 @@
 <Tax>10</Tax>
 <Stock>10</Stock>
 <Miad>2028-06-01</Miad>
-<Price>4049.10</Price>
-<Price2>5152.07</Price2>
-<Price3>5152.07</Price3>
+<Price>5175.00</Price>
+<Price2>6469.34</Price2>
+<Price3>6469.34</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -101601,9 +101601,9 @@
 <Tax>10</Tax>
 <Stock>1</Stock>
 <Miad>2028-08-01</Miad>
-<Price>4455.00</Price>
-<Price2>5627.04</Price2>
-<Price3>5627.04</Price3>
+<Price>5175.00</Price>
+<Price2>6469.34</Price2>
+<Price3>6469.34</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -101678,7 +101678,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2029-02-01</Miad>
 <Price>6660.00</Price>
 <Price2>7944.42</Price2>
@@ -101851,11 +101851,11 @@
 <mainCategory><![CDATA[Ev & Yaşam]]></mainCategory>
 <category><![CDATA[Haşere & Kemirgen Kontrolü]]></category>
 <Tax>10</Tax>
-<Stock>500</Stock>
+<Stock>10</Stock>
 <Miad>2028-01-01</Miad>
-<Price>4320.00</Price>
-<Price2>5343.82</Price2>
-<Price3>5343.82</Price3>
+<Price>4406.40</Price>
+<Price2>5570.18</Price2>
+<Price3>5570.18</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -101880,9 +101880,9 @@
 <Tax>20</Tax>
 <Stock>10</Stock>
 <Miad></Miad>
-<Price>5355.00</Price>
-<Price2>7005.56</Price2>
-<Price3>7005.56</Price3>
+<Price>5350.05</Price>
+<Price2>6999.62</Price2>
+<Price3>6999.62</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102414,9 +102414,9 @@
 <Tax>20</Tax>
 <Stock>5</Stock>
 <Miad>2031-08-01</Miad>
-<Price>4302.00</Price>
-<Price2>5571.84</Price2>
-<Price3>5571.84</Price3>
+<Price>5175.00</Price>
+<Price2>6609.15</Price2>
+<Price3>6609.15</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102487,9 +102487,9 @@
 <Tax>10</Tax>
 <Stock>2</Stock>
 <Miad>2029-02-01</Miad>
-<Price>6975.00</Price>
-<Price2>8575.10</Price2>
-<Price3>8575.10</Price3>
+<Price>8325.00</Price>
+<Price2>10154.41</Price2>
+<Price3>10154.41</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102743,11 +102743,11 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad>2027-05-01</Miad>
-<Price>6291.00</Price>
-<Price2>7521.36</Price2>
-<Price3>7521.36</Price3>
+<Price>6210.00</Price>
+<Price2>7427.90</Price2>
+<Price3>7427.90</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102818,9 +102818,9 @@
 <Tax>1</Tax>
 <Stock>5</Stock>
 <Miad>2028-09-01</Miad>
-<Price>5760.00</Price>
-<Price2>6908.68</Price2>
-<Price3>6908.68</Price3>
+<Price>5748.30</Price>
+<Price2>6894.83</Price2>
+<Price3>6894.83</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102845,9 +102845,9 @@
 <Tax>1</Tax>
 <Stock>4</Stock>
 <Miad>2028-02-01</Miad>
-<Price>5292.90</Price>
-<Price2>6369.84</Price2>
-<Price3>6369.84</Price3>
+<Price>5291.10</Price>
+<Price2>6367.53</Price2>
+<Price3>6367.53</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -102897,7 +102897,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Yağlar]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad>2027-05-01</Miad>
 <Price>6255.00</Price>
 <Price2>7742.46</Price2>
@@ -103033,9 +103033,9 @@
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2028-05-01</Miad>
-<Price>4770.00</Price>
-<Price2>5837.44</Price2>
-<Price3>5837.44</Price3>
+<Price>4950.00</Price>
+<Price2>6051.32</Price2>
+<Price3>6051.32</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103117,9 +103117,9 @@
 <Tax>20</Tax>
 <Stock>4</Stock>
 <Miad>2029-01-01</Miad>
-<Price>4090.50</Price>
-<Price2>5030.05</Price2>
-<Price3>5030.05</Price3>
+<Price>4540.50</Price>
+<Price2>5564.74</Price2>
+<Price3>5564.74</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103199,7 +103199,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2030-01-01</Miad>
 <Price>6930.00</Price>
 <Price2>8397.16</Price2>
@@ -103253,11 +103253,11 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Yarabandı]]></subCategory>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2029-01-01</Miad>
-<Price>6183.00</Price>
-<Price2>7648.56</Price2>
-<Price3>7648.56</Price3>
+<Price>6399.00</Price>
+<Price2>7901.25</Price2>
+<Price3>7901.25</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103389,9 +103389,9 @@
 <Tax>10</Tax>
 <Stock>1</Stock>
 <Miad></Miad>
-<Price>6210.00</Price>
-<Price2>8108.44</Price2>
-<Price3>8108.44</Price3>
+<Price>6750.00</Price>
+<Price2>8740.17</Price2>
+<Price3>8740.17</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103512,11 +103512,11 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>5</Stock>
 <Miad>2027-10-01</Miad>
-<Price>6597.00</Price>
-<Price2>7874.43</Price2>
-<Price3>7874.43</Price3>
+<Price>6570.00</Price>
+<Price2>7843.28</Price2>
+<Price3>7843.28</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -103648,7 +103648,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Solunum Destek Ürünleri]]></category>
 <Tax>20</Tax>
-<Stock>5</Stock>
+<Stock>0</Stock>
 <Miad>2030-06-01</Miad>
 <Price>4950.00</Price>
 <Price2>6341.81</Price2>
@@ -104071,11 +104071,11 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Omega 3 / Balık Yağı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>16</Stock>
 <Miad>2028-09-01</Miad>
-<Price>4779.00</Price>
-<Price2>5694.84</Price2>
-<Price3>5694.84</Price3>
+<Price>5400.00</Price>
+<Price2>6411.36</Price2>
+<Price3>6411.36</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -104097,11 +104097,11 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Eklem & Kemik Sağlığı]]></category>
 <Tax>1</Tax>
-<Stock>0</Stock>
+<Stock>16</Stock>
 <Miad>2028-02-01</Miad>
-<Price>6075.00</Price>
-<Price2>7272.13</Price2>
-<Price3>7272.13</Price3>
+<Price>6615.00</Price>
+<Price2>7895.20</Price2>
+<Price3>7895.20</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -104180,9 +104180,9 @@
 <Tax>1</Tax>
 <Stock>10</Stock>
 <Miad>2028-01-01</Miad>
-<Price>4185.00</Price>
-<Price2>5091.40</Price2>
-<Price3>5091.40</Price3>
+<Price>4050.00</Price>
+<Price2>4935.63</Price2>
+<Price3>4935.63</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -105505,7 +105505,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Bit ve Sirke Önleyiciler]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>0</Stock>
 <Miad>2027-09-01</Miad>
 <Price>5580.00</Price>
 <Price2>7090.38</Price2>
@@ -105668,11 +105668,11 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>10</Tax>
-<Stock>2</Stock>
+<Stock>1</Stock>
 <Miad></Miad>
-<Price>5399.55</Price>
-<Price2>6516.21</Price2>
-<Price3>6516.21</Price3>
+<Price>5287.50</Price>
+<Price2>6385.18</Price2>
+<Price3>6385.18</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -105716,35 +105716,6 @@
 <Description><![CDATA[<section><p><strong>Durex Yok Ötesi XL Prezervatif 10'lu</strong>, standart Yok Ötesi modeline göre daha geniş bir kalıp arayan kullanıcılar için sunulan, şeffaf ve ekstra kayganlaştırıcılı doğal kauçuk lateks prezervatiftir. Kutuda 10 adet bulunur.</p><h2>Ürün Özellikleri</h2><ul><li>Doğal kauçuk lateksten üretilmiştir.</li><li>Nominal genişliği 57 mm'dir.</li><li>Standart Yok Ötesi modelinden daha geniş kalıba sahiptir.</li><li>Şeffaf yapıdadır.</li><li>Ekstra kayganlaştırıcılıdır.</li><li>Kutu içeriği 10 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Her ilişkide yeni bir prezervatif kullanılır. Folyo paket kesici alet veya tırnakla zarar verilmeden açılır. Prezervatif temastan önce, ucundaki hazne havası alınacak şekilde tutularak takılır ve sonuna kadar açılır. Kullanım sonrasında alt kısmından tutularak çıkarılır, sarılarak çöpe atılır.</p><h2>Uyarılar</h2><ul><li>Tek kullanımlıktır.</li><li>Doğal kauçuk lateks içerir; latekse duyarlılığı olanlar kullanmadan önce hekime danışmalıdır.</li><li>Serin ve kuru yerde, güneş ışığından uzakta saklayınız.</li><li>Son kullanma tarihi geçmiş veya ambalajı zarar görmüş ürünü kullanmayınız.</li><li>Yalnızca prezervatifle kullanıma uygun kayganlaştırıcılar tercih edilmelidir.</li></ul><p>Durex Yok Ötesi XL Prezervatif 10'lu ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
-<Product_code><![CDATA[YI50-6938799212066]]></Product_code>
-<Barcode>YI-6938799212066</Barcode>
-<Name><![CDATA[Nimo Kinesiyoloji Bandı 5x5 cm Pembe 50 Adet]]></Name>
-<Brand><![CDATA[Nimo]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Yara Bakımı]]></category>
-<subCategory><![CDATA[Bandaj]]></subCategory>
-<Tax>10</Tax>
-<Stock>1</Stock>
-<Miad>2030-07-01</Miad>
-<Price>4035.60</Price>
-<Price2>5010.99</Price2>
-<Price3>5010.99</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-0_lsb8a.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-1_8hodw.png</Image2>
-<Image3>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-2_01wwv.webp</Image3>
-<Description><![CDATA[<section><p><strong>Nimo Kinesiyoloji Bandı 5 cm x 5 m Pembe</strong>, spor ve günlük kullanımda cilde uygulanan, pamuk ağırlıklı elastik bir kinesiyoloji bandıdır. 5 cm genişliğinde ve 5 metre uzunluğunda rulo halinde, pembe renkte sunulur.</p><h2>Nimo Ürün Özellikleri</h2><ul><li>Bant ölçüsü 5 cm x 5 m</li><li>Pembe renk</li><li>%95 pamuk ve %5 spandeks kumaş</li><li>Cilde temas için akrilik tabanlı yapışkan</li><li>Hava geçirgen pamuklu yüzey</li><li>Boyuna yönde esneyen yapı</li><li>İhtiyaca göre makasla kesilebilir</li><li>Neme dayanıklı olduğu ambalajında belirtilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Uygulanacak bölgeyi temizleyip tamamen kurulayın. Bandı gereken uzunlukta kesip köşelerini yuvarlayın, arkasındaki kağıdı ayırarak cilde yapıştırın ve yapışkanın tutunması için üzerinden elinizle hafifçe sıvazlayın. Uygulama tekniği için bir fizyoterapiste ya da sağlık uzmanına danışabilirsiniz.</p><h2>Uyarılar</h2><p>Yalnızca haricen kullanım içindir.</p><ul><li>Açık yara, tahriş olmuş ya da hassas cilt üzerine uygulamayın.</li><li>Kızarıklık veya kaşıntı olursa bandı çıkarın.</li><li>Akrilik yapışkana hassasiyetiniz varsa kullanmayın.</li><li>Çocukların ulaşamayacağı, kuru bir yerde saklayın.</li></ul><p>Nimo Kinesiyoloji Bandı 5 cm x 5 m Pembe ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
-</Product>
-<Product>
 <Product_code><![CDATA[YI5-6940657923267]]></Product_code>
 <Barcode>YI-6940657923267</Barcode>
 <Name><![CDATA[Nimo 2267T Elektrikli Giyilebilir Göğüs Pompası 5 Adet]]></Name>
@@ -105755,9 +105726,9 @@
 <Tax>10</Tax>
 <Stock>4</Stock>
 <Miad></Miad>
-<Price>10214.82</Price>
-<Price2>12149.46</Price2>
-<Price3>12149.46</Price3>
+<Price>10213.92</Price>
+<Price2>12148.40</Price2>
+<Price3>12148.40</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -106166,16 +106137,16 @@
 <Product>
 <Product_code><![CDATA[YI100-8680525622905]]></Product_code>
 <Barcode>YI-8680525622905</Barcode>
-<Name><![CDATA[Batiqon Antiseptik Solüsyon 100 ml 100 Adet]]></Name>
+<Name><![CDATA[Batiqon %10 İyot Çözelti 100 ml 120 Adet]]></Name>
 <Brand><![CDATA[Aqua]]></Brand>
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>5</Stock>
+<Stock>250</Stock>
 <Miad>2027-10-01</Miad>
-<Price>4320.00</Price>
-<Price2>5666.78</Price2>
-<Price3>5666.78</Price3>
+<Price>4608.00</Price>
+<Price2>5806.03</Price2>
+<Price3>5806.03</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -106194,17 +106165,17 @@
 <Product>
 <Product_code><![CDATA[YI30-8681144604990]]></Product_code>
 <Barcode>YI-8681144604990</Barcode>
-<Name><![CDATA[Zühre Ana Kozalak Macunu 240 ml 30 Adet]]></Name>
+<Name><![CDATA[Zühre Ana Kozalak Macunu 240 ml 20 Adet]]></Name>
 <Brand><![CDATA[Zühre Ana]]></Brand>
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
+<Stock>3</Stock>
 <Miad>2028-02-01</Miad>
-<Price>5994.00</Price>
-<Price2>7178.67</Price2>
-<Price3>7178.67</Price3>
+<Price>4194.00</Price>
+<Price2>5101.78</Price2>
+<Price3>5101.78</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -106219,6 +106190,33 @@
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8681144604990-1_nss1x.webp</Image2>
 <Image3>https://www.farmaneva.com/uploads/urunler/yi-8681144604990-2_rbyv6.webp</Image3>
 <Description><![CDATA[<section><p><strong>Zühre Ana Kozalak Macunu 240 ml</strong>, servi kozalağını keçiboynuzu ve andız pekmezi, zencefil, zerdeçal, havlıcan ve karanfille bir araya getiren macun formunda bir üründür. Zühre Ana markasıyla kavanozda sunulur; kaşıkla ya da kahvaltıda ekmeğe sürülerek tüketilebilir.</p><h2>Zühre Ana Kozalak Macunu Özellikleri</h2><ul><li>Servi kozalağı ve çam sakızı içerir.</li><li>Keçiboynuzu ve andız pekmezi içerir.</li><li>Zencefil, zerdeçal, havlıcan, kebabiye ve karanfil içerir.</li><li>Beta glukan ve çinko glukonat içerir.</li><li>C vitamini (askorbik asit) ve D3 vitamini içerir.</li><li>Nane içerir.</li><li>Macun formunda, kavanozda sunulur.</li><li>Zühre Ana markasıdır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Yetişkinler için önerilen kullanım günde 2 tatlı kaşığıdır. Önerilen miktarı aşmayın; ayrıntılar ve içindekilerin tam listesi için ambalaj etiketini esas alın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır. Normal beslenmenin yerine geçmez; ilaç değildir. İçerikteki maddelerden birine alerjiniz varsa kullanmayın. Hamilelik, emzirme dönemi, bir sağlık sorunu ya da düzenli ilaç kullanımı durumunda hekiminize danışın. Serin ve kuru bir yerde, çocukların ulaşamayacağı şekilde saklayın.</p><p>Zühre Ana Kozalak Macunu 240 ml, Farmaneva'da bulabilirsiniz.</p></section><p>Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI50-8681158205985]]></Product_code>
+<Barcode>YI-8681158205985</Barcode>
+<Name><![CDATA[Chondurax Triple Action 90 Tablet 50 Adet]]></Name>
+<Brand><![CDATA[Chondurax]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Eklem & Kemik Sağlığı]]></category>
+<Tax>1</Tax>
+<Stock>1</Stock>
+<Miad>2028-06-01</Miad>
+<Price>5580.00</Price>
+<Price2>6700.99</Price2>
+<Price3>6700.99</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin>Türkiye</Origin>
+<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681158205985_eeaff454c6.jpg</Image1>
+<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681158205985_6efc36386f.webp</Image2>
+<Description><![CDATA[<section> <p><strong>Chondurax Triple Action 90 Tablet</strong>Aktif yaşam tarzını sürdürmek isteyen yetişkinler için formüle edilmiştir.</p> <h2>Chondurax Triple Action Özellikleri</h2> <ul> <li>Glukozamin sülfat, kondroitin sülfat ve MSM içeren üçlü formüldür.</li>  <li>Sodyum hyaluronat içeriğiyle formülü zenginleştirilmiştir.</li> <li>D vitamini içeriğiyle günlük beslenmeyi tamamlar.</li> <li>90 tablet ile uzun süreli kullanım imkânı sunar.</li> <li>Aktif yaşam tarzını sürdürenler için uygundur.</li> <li>Kolay yutulabilir tablet formundadır.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Günde 2 tablet, tercihen yemekle birlikte, bol su ile alınması önerilir. Düzenli kullanım için önerilen günlük dozun aşılmaması gerekir. Kullanım süresi ve dozu konusunda ürün ambalajındaki bilgiler dikkate alınmalıdır.</p> <h2>Uyarılar</h2> <p>Bu ürün bir besin takviyesidir, ilaç yerine geçmez ve dengeli beslenmenin yerini tutmaz. Hamile ve emziren kadınlar, kronik rahatsızlığı olanlar ve çocuklar kullanmadan önce hekime danışmalıdır. Kabuklu deniz ürünlerine alerjisi olanlar dikkatli olmalıdır. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır.</p> </section><p>Takviye edici gıdadır. Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI100-8681317201773]]></Product_code>
@@ -106698,9 +106696,9 @@
 <Tax>1</Tax>
 <Stock>2</Stock>
 <Miad>2028-10-01</Miad>
-<Price>5220.00</Price>
-<Price2>6285.61</Price2>
-<Price3>6285.61</Price3>
+<Price>5670.00</Price>
+<Price2>6804.83</Price2>
+<Price3>6804.83</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -106725,9 +106723,9 @@
 <Tax>1</Tax>
 <Stock>2</Stock>
 <Miad>2028-09-01</Miad>
-<Price>5220.00</Price>
-<Price2>6399.07</Price2>
-<Price3>6399.07</Price3>
+<Price>5670.00</Price>
+<Price2>6918.29</Price2>
+<Price3>6918.29</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -106795,33 +106793,6 @@
 <Origin>TR</Origin>
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8684215314644-0_d4o08.jpg</Image1>
 <Description><![CDATA[<section><p><strong>Bio Vitals Kuyruk Yağlı Bamya Tohumu ve Alabalık Yağı Masaj Kremi 210 ml</strong>, kuyruk yağı özlerini bamya tohumu ve alabalık yağı ile bir araya getiren bir masaj kremidir. 210 ml'lik ürün cam kavanoz ambalajda sunulur ve vücut bakımında masaj yaparak uygulanır.</p><h2>Bio Vitals Kuyruk Yağlı Bamya Tohumu ve Alabalık Yağı Masaj Kremi 210 ml Özellikleri</h2><ul><li>Kuyruk yağı özü içeren masaj formülü.</li><li>Bamya tohumu ve alabalık yağı ile hazırlanmıştır.</li><li>Masaj sırasında cilde kolay yayılır.</li><li>Cildi nemlendirmeye ve beslemeye yönelik bakım sunar.</li><li>210 ml hacim.</li><li>Cam kavanoz ambalaj ve kutulu sunum.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kremden bir miktar alın ve masaj hareketleriyle cilde uygulayın. Kolay yayılan yapısı masaj sırasında uygulamayı rahatlatır; kullanım sıklığı ve diğer ayrıntılar için ambalaj üzerindeki açıklamaları okuyun.</p><h2>Uyarılar</h2><ul><li>Cilde uygulanan bir masaj kremidir.</li><li>Kullanmadan önce ambalajdaki içerik listesini ve açıklamaları okuyun.</li><li>İçeriğindeki bileşenlere karşı hassasiyetiniz varsa kullanmadan önce sağlık uzmanına danışın.</li></ul><p>Masaj ve vücut bakımında kavanoz krem arayanlar Bio Vitals Kuyruk Yağlı Bamya Tohumu ve Alabalık Yağı Masaj Kremi 210 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[YI100-8684408000064]]></Product_code>
-<Barcode>YI-8684408000064</Barcode>
-<Name><![CDATA[Elipse Kulak Tıkacı Poliüretan Köpük 100 Adet]]></Name>
-<Brand><![CDATA[Elipse]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
-<Tax>20</Tax>
-<Stock>1</Stock>
-<Miad></Miad>
-<Price>5389.20</Price>
-<Price2>6724.61</Price2>
-<Price3>6724.61</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8684408000064-0_wbayq.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/yi-8684408000064-1_z3o0u.webp</Image2>
-<Description><![CDATA[<section><p><strong>Elipse Kulak Tıkacı Poliüretan Köpük</strong> dış ortam seslerinin kulak kanalına ulaşmasını azaltmaya yardımcı olmak için tasarlanmış, yavaş geri genişleyen yumuşak poliüretan köpükten üretilmiş kulak tıkacıdır. Askı delikli pratik kutusunda bir çift tıkaç bulunur.</p><h2>Elipse Köpük Kulak Tıkacı Özellikleri</h2><ul><li>Yavaş geri genişleyen yumuşak poliüretan köpük</li><li>Kulağa yerleştirildikten sonra genişleyerek kulak kanalına uyum sağlayan form</li><li>Gürültülü ortamlarda, uyurken veya dinlenirken kullanıma uygun</li><li>Turuncu renk, konik tıkaç biçimi</li><li>Taşıması kolay, askı delikli şeffaf pencereli kutu</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Kullanmadan önce ellerinizi temizleyin.</li><li>Tıkacı parmaklarınız arasında nazikçe sıkıştırarak inceltin.</li><li>Kulak kanalına dikkatlice yerleştirin ve köpüğün yavaşça genişlemesini bekleyin.</li><li>Çıkarırken tıkacı yavaş ve kontrollü şekilde dışarı doğru çekin.</li></ul><h2>Uyarılar</h2><ul><li>Tıkacı kulağa aşırı derecede itmeyin.</li><li>Ağrı veya rahatsızlık hissedilirse ürünü çıkarın.</li><li>Ürün belirli bir desibel değerinde ses yalıtımı beyan etmez; alarm ve uyarı seslerini duymanız gereken ortamlarda dikkatli kullanın.</li><li>Küçük parça içerir, çocukların ulaşamayacağı yerde saklayın.</li></ul><p>Gürültülü ortamlarda ve uyurken kullanmak için yumuşak köpük kulak tıkacı arayanlar Elipse Kulak Tıkacı Poliüretan Köpük ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI50-8684468262174]]></Product_code>
@@ -106933,33 +106904,6 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8684998690065-0_pv1o9.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8684998690065-1_scp63.webp</Image2>
 <Description><![CDATA[<section><p><strong>Pakdent Easywhite Dil Temizleyici Yumuşak</strong>, günlük ağız bakımında dil yüzeyini temizlemek için tasarlanmış, yumuşak temizleme yüzeyli ve uzun saplı bir dil temizleyicidir. Paketten bir adet çıkar.</p><h2>Ürün Özellikleri</h2><ul><li>Yumuşak temizleme yüzeyine sahiptir.</li><li>Uzun sapı sayesinde dilin arka kısmına rahatça ulaşır.</li><li>Hafif basınçla kullanıma uygundur.</li><li>Yıkanarak tekrar kullanılabilir.</li><li>Yetişkin kullanımı için uygundur.</li><li>Paket içeriği 1 adettir.</li><li>Türkiye'de üretilmiştir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Diş fırçalamanın ardından temizleyicinin yumuşak yüzeyi dilin arka kısmına yerleştirilir ve hafif bir basınçla öne doğru çekilir. İşlem birkaç kez tekrarlanır; her çekişten sonra başlık suyla durulanır. Kullanım bittiğinde temizleyici iyice yıkanıp kurumaya bırakılır. Dil temizliği, sabah ve akşam diş bakımı rutinine kolayca eklenebilir.</p><h2>Uyarılar</h2><ul><li>Kişisel kullanım içindir, başkasıyla paylaşmayınız.</li><li>Fazla bastırmayınız; tahriş olursa kullanıma ara veriniz.</li><li>Her kullanımdan sonra durulayıp kuru bir yerde saklayınız.</li><li>Yüzeyi yıprandığında yenisiyle değiştiriniz.</li><li>Çocukların ulaşamayacağı yerde muhafaza ediniz.</li></ul><p>Pakdent Easywhite Dil Temizleyici Yumuşak ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[YI100-8690267503554]]></Product_code>
-<Barcode>YI-8690267503554</Barcode>
-<Name><![CDATA[Star Baby Yumuşak Uçlu Nazal Burun Aspiratörü 100 Adet]]></Name>
-<Brand><![CDATA[Star Baby]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Nazal Aspiratör]]></category>
-<Tax>10</Tax>
-<Stock>1</Stock>
-<Miad>2030-03-01</Miad>
-<Price>7065.00</Price>
-<Price2>8878.06</Price2>
-<Price3>8878.06</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690267503554-0_178ds.jpg</Image1>
-<Image2>https://www.farmaneva.com/uploads/urunler/yi-8690267503554-1_audj4.jpg</Image2>
-<Description><![CDATA[<section><p><strong>Star Baby Nazal Aspiratör + 2 Yedek Uç</strong>, Star Baby markasının yumuşak uçlu nazal aspiratörüdür; ürünle birlikte 2 adet yedek uç verilir. Kutusunda Kod 287 ibaresi yer alır. Set, aspiratör ve yedek uçlarla birlikte tek kutuda sunulduğu için ek bir parça aramadan kullanıma hazırdır; uçları değiştirerek kullanmak ürünün temiz tutulmasını kolaylaştırır.</p><h2>Star Baby Nazal Aspiratör Özellikleri</h2><ul><li>Yumuşak uçlu nazal aspiratördür.</li><li>Ürünle birlikte 2 adet yedek uç gelir.</li><li>Esnek hortum yapısıyla kolay tutuş sağlar.</li><li>Üretici ambalajına göre tüm yaş grubu çocuklar ve bebekler için uygundur.</li><li>Değiştirilebilir uç yapısı hijyenik kullanıma imkan verir.</li><li>Kompakt boyutuyla taşınabilir ve saklaması kolaydır.</li><li>Star Baby markasının Kod 287 ürünüdür.</li></ul><h2>Nasıl Kullanılır?</h2><p>Aspiratörün ucunu burun deliğine nazikçe yerleştirin, diğer uçtan yavaşça emiş yaparak kullanın. Kullanımdan önce ve sonra uç kısmını temizleyin; yıpranan ya da kirlenen ucu yedek uçla değiştirin.</p><h2>Uyarılar</h2><p>Yalnızca ürün talimatında belirtilen amaçla kullanın; aşırı güçle veya uzun süre uygulamayın. Ürün kişiye özel kullanılmalıdır. Kullanım sırasında bebeği gözetimsiz bırakmayın. Çocukların ulaşamayacağı yerde saklayın.</p><p>Star Baby Nazal Aspiratör + 2 Yedek Uç Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI30-8690496000039]]></Product_code>
@@ -107163,7 +107107,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>7</Stock>
+<Stock>8</Stock>
 <Miad>2029-03-01</Miad>
 <Price>4536.00</Price>
 <Price2>5711.06</Price2>
@@ -107274,9 +107218,9 @@
 <Tax>10</Tax>
 <Stock>2</Stock>
 <Miad>2029-10-01</Miad>
-<Price>7650.00</Price>
-<Price2>9364.75</Price2>
-<Price3>9364.75</Price3>
+<Price>7101.00</Price>
+<Price2>8722.50</Price2>
+<Price3>8722.50</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -107630,9 +107574,9 @@
 <Tax>10</Tax>
 <Stock>1</Stock>
 <Miad>2030-09-01</Miad>
-<Price>4140.00</Price>
-<Price2>5258.53</Price2>
-<Price3>5258.53</Price3>
+<Price>4050.00</Price>
+<Price2>5153.24</Price2>
+<Price3>5153.24</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -107783,6 +107727,35 @@
 <Description><![CDATA[<section><p><strong>Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu</strong>, yetişkin kullanıcılar için hazırlanmış, orta (medium) beden, belden bantlı bir hasta bezidir. Bir pakette 30 adet bez bulunur. Paketin üzerinde beden "Orta Boy" olarak yazılıdır ve ıslaklık göstergesi ibaresi yer alır.</p><h2>Actual Yetişkin Hasta Bezi Orta Boy Özellikleri</h2><ul><li>Beden: orta boy (M).</li><li>Ambalajda belirtilen bel ölçüsü 85-125 cm'dir.</li><li>Islaklık göstergesi bulunur.</li><li>Unisex olarak sunulur.</li><li>Belden bantlı modeldir.</li><li>Paket içeriği 30 adettir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Bel ölçüsünü kontrol ederek bedenin uygun olduğundan emin olun. Bezi açıp arka kısmını belin altına yerleştirin, ön kısmı bacak arasından yukarı alın ve yan bantlarla belde sabitleyin. Islaklık göstergesini ve cildi düzenli olarak kontrol edip gerektiğinde bezi değiştirin. Her değişimde cildi temizleyip kurulayın.</p><h2>Uyarılar</h2><p>Ürün tek kullanımlıktır; yıkayıp yeniden kullanmayın. Ciltte kızarıklık, tahriş ya da yara oluşursa sağlık personeline danışın. Kullanılmış bezi tuvalete atmayın, kapalı çöpe atın. Plastik ambalajı çocuklardan uzak tutun. Paketi kuru ve serin bir yerde saklayın.</p><p>Orta beden bantlı yetişkin bezi arayanlar Actual Belbantlı Yetişkin Hasta Bezi Orta Boy (M) 30'lu ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[YI50-6938799212066]]></Product_code>
+<Barcode>YI-6938799212066</Barcode>
+<Name><![CDATA[Nimo Kinesiyoloji Bandı 5x5 cm Pembe 50 Adet]]></Name>
+<Brand><![CDATA[Nimo]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Yara Bakımı]]></category>
+<subCategory><![CDATA[Bandaj]]></subCategory>
+<Tax>10</Tax>
+<Stock>0</Stock>
+<Miad>2030-07-01</Miad>
+<Price>4035.60</Price>
+<Price2>5010.99</Price2>
+<Price3>5010.99</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-0_lsb8a.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-1_8hodw.png</Image2>
+<Image3>https://www.farmaneva.com/uploads/urunler/yi-6938799212066-2_01wwv.webp</Image3>
+<Description><![CDATA[<section><p><strong>Nimo Kinesiyoloji Bandı 5 cm x 5 m Pembe</strong>, spor ve günlük kullanımda cilde uygulanan, pamuk ağırlıklı elastik bir kinesiyoloji bandıdır. 5 cm genişliğinde ve 5 metre uzunluğunda rulo halinde, pembe renkte sunulur.</p><h2>Nimo Ürün Özellikleri</h2><ul><li>Bant ölçüsü 5 cm x 5 m</li><li>Pembe renk</li><li>%95 pamuk ve %5 spandeks kumaş</li><li>Cilde temas için akrilik tabanlı yapışkan</li><li>Hava geçirgen pamuklu yüzey</li><li>Boyuna yönde esneyen yapı</li><li>İhtiyaca göre makasla kesilebilir</li><li>Neme dayanıklı olduğu ambalajında belirtilir</li></ul><h2>Nasıl Kullanılır?</h2><p>Uygulanacak bölgeyi temizleyip tamamen kurulayın. Bandı gereken uzunlukta kesip köşelerini yuvarlayın, arkasındaki kağıdı ayırarak cilde yapıştırın ve yapışkanın tutunması için üzerinden elinizle hafifçe sıvazlayın. Uygulama tekniği için bir fizyoterapiste ya da sağlık uzmanına danışabilirsiniz.</p><h2>Uyarılar</h2><p>Yalnızca haricen kullanım içindir.</p><ul><li>Açık yara, tahriş olmuş ya da hassas cilt üzerine uygulamayın.</li><li>Kızarıklık veya kaşıntı olursa bandı çıkarın.</li><li>Akrilik yapışkana hassasiyetiniz varsa kullanmayın.</li><li>Çocukların ulaşamayacağı, kuru bir yerde saklayın.</li></ul><p>Nimo Kinesiyoloji Bandı 5 cm x 5 m Pembe ürününü Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[YI50-8694357340890]]></Product_code>
 <Barcode>YI-8694357340890</Barcode>
 <Name><![CDATA[Bion Likit Yedek Şişe Kokusuz 50 Adet]]></Name>
@@ -107920,6 +107893,33 @@
 <Description><![CDATA[<section><p><strong>Damla Sağlık DS02 Sentetik Alçı Altı Pamuğu 10 cm x 150 cm</strong>, alçı veya atel uygulamalarında alçının altına sarılmak üzere hazırlanmış sentetik pamuk rulodur. Rulonun genişliği 10 cm, uzunluk bilgisi 150 cm olarak belirtilir. Tekli şeffaf ambalaj içindedir.</p><h2>Damla Sağlık Alçı Altı Pamuğu Özellikleri</h2><ul><li>Sentetik elyaftan üretilmiş rulo formundadır.</li><li>Ölçüsü 10 cm x 150 cm olarak belirtilir.</li><li>Alçı ve atel altında dolgu katmanı olarak kullanılmak üzere hazırlanmıştır.</li><li>Beyaz renklidir ve rulo halinde sarılıdır.</li><li>Tek rulo halinde ambalajlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Ürün alçı veya atel uygulamasını yapan sağlık personeli tarafından kullanılmalıdır.</li><li>Ruloyu ambalajından çıkarıp uygulanacak bölgeye katlar halinde ve kırışıksız sarın.</li><li>Gerekli kat sayısını uygulama bölgesine göre belirleyin ve ardından alçı ya da atel uygulamasına geçin.</li></ul><h2>Uyarılar</h2><ul><li>Ambalajı açılmış veya hasar görmüş ruloyu kullanmadan önce kontrol edin.</li><li>Kuru, temiz ve doğrudan güneş almayan bir yerde saklayın.</li><li>Son kullanma tarihini ve ambalaj üzerindeki bilgileri kullanımdan önce okuyun.</li></ul><p>Alçı uygulaması hazırlığınız için 10 cm genişliğindeki Damla Sağlık sentetik pamuk rulosunu Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[YI100-8684408000064]]></Product_code>
+<Barcode>YI-8684408000064</Barcode>
+<Name><![CDATA[Elipse Kulak Tıkacı Poliüretan Köpük 100 Adet]]></Name>
+<Brand><![CDATA[Elipse]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
+<Tax>20</Tax>
+<Stock>0</Stock>
+<Miad></Miad>
+<Price>5389.20</Price>
+<Price2>6724.61</Price2>
+<Price3>6724.61</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8684408000064-0_wbayq.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8684408000064-1_z3o0u.webp</Image2>
+<Description><![CDATA[<section><p><strong>Elipse Kulak Tıkacı Poliüretan Köpük</strong> dış ortam seslerinin kulak kanalına ulaşmasını azaltmaya yardımcı olmak için tasarlanmış, yavaş geri genişleyen yumuşak poliüretan köpükten üretilmiş kulak tıkacıdır. Askı delikli pratik kutusunda bir çift tıkaç bulunur.</p><h2>Elipse Köpük Kulak Tıkacı Özellikleri</h2><ul><li>Yavaş geri genişleyen yumuşak poliüretan köpük</li><li>Kulağa yerleştirildikten sonra genişleyerek kulak kanalına uyum sağlayan form</li><li>Gürültülü ortamlarda, uyurken veya dinlenirken kullanıma uygun</li><li>Turuncu renk, konik tıkaç biçimi</li><li>Taşıması kolay, askı delikli şeffaf pencereli kutu</li></ul><h2>Nasıl Kullanılır?</h2><ul><li>Kullanmadan önce ellerinizi temizleyin.</li><li>Tıkacı parmaklarınız arasında nazikçe sıkıştırarak inceltin.</li><li>Kulak kanalına dikkatlice yerleştirin ve köpüğün yavaşça genişlemesini bekleyin.</li><li>Çıkarırken tıkacı yavaş ve kontrollü şekilde dışarı doğru çekin.</li></ul><h2>Uyarılar</h2><ul><li>Tıkacı kulağa aşırı derecede itmeyin.</li><li>Ağrı veya rahatsızlık hissedilirse ürünü çıkarın.</li><li>Ürün belirli bir desibel değerinde ses yalıtımı beyan etmez; alarm ve uyarı seslerini duymanız gereken ortamlarda dikkatli kullanın.</li><li>Küçük parça içerir, çocukların ulaşamayacağı yerde saklayın.</li></ul><p>Gürültülü ortamlarda ve uyurken kullanmak için yumuşak köpük kulak tıkacı arayanlar Elipse Kulak Tıkacı Poliüretan Köpük ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[YI30-8699721534011]]></Product_code>
 <Barcode>YI-8699721534011</Barcode>
 <Name><![CDATA[Cansın Plast Göz Pedi Desenli 50’li 30 Adet]]></Name>
@@ -107945,6 +107945,33 @@
 <Image1>https://www.farmaneva.com/uploads/urunler/yi-8699721534011-0_jdz3l.jpg</Image1>
 <Image2>https://www.farmaneva.com/uploads/urunler/yi-8699721534011-1_jtivw.webp</Image2>
 <Description><![CDATA[<section><p><strong>Cansın Plast Desenli Göz Pedi 5,7 x 7,3 cm 50'li</strong>, çocuklarda göz tembelliği ve şaşılıkta hekimin önerdiği kapama uygulamasında sağlıklı gözü kapatmak için tasarlanmış, renkli desenli yapışkanlı göz pedidir. 5,7 x 7,3 cm ölçüsündeki pedler kutuda 50 adet olarak sunulur.</p><h2>Cansın Plast Desenli Göz Pedi Özellikleri</h2><ul><li>Kutuda 50 adet göz pedi bulunur.</li><li>Her ped 5,7 x 7,3 cm ölçüsündedir.</li><li>Esnek nonwoven taşıyıcıdan üretilmiştir.</li><li>Hipoalerjenik yapışkan içerir.</li><li>Ortasındaki koyu ped ışık geçişini engeller.</li><li>Gözün anatomik yapısına uygun biçimde tasarlanmıştır.</li><li>Çocukların severek kullanması için renkli desenlidir.</li><li>X-ray geçirgendir.</li></ul><h2>Nasıl Kullanılır?</h2><p>Paketi dikkatlice açın ve pedi temiz ellerle çıkarın. Kapatılacak gözün çevresindeki cildi temizleyip kurulayın. Koruyucu kağıdı ayırın, göz kapalıyken pedi gözün üzerine yerleştirin ve kenarlarından hafifçe bastırarak yapıştırın. Kapama süresi ve sıklığı için göz hekiminizin önerisine uyun.</p><h2>Uyarılar</h2><p>Yalnız harici kullanım içindir. Bileşenlerden herhangi birine karşı aşırı duyarlılığı olanlar kullanmamalıdır. Tahriş veya kızarıklık görülürse kullanımı bırakın ve hekiminize danışın. Pedler tek kullanımlıktır, tekrar kullanmayın. Kullanım sonrası atık olarak uygun şekilde bertaraf edin. Kuru, serin yerde ve çocukların ulaşamayacağı yerde saklayın.</p><p>Çocuklar için desenli göz pedi arayanlar Cansın Plast Desenli Göz Pedi 5,7 x 7,3 cm 50'li ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[YI100-8690267503554]]></Product_code>
+<Barcode>YI-8690267503554</Barcode>
+<Name><![CDATA[Star Baby Yumuşak Uçlu Nazal Burun Aspiratörü 100 Adet]]></Name>
+<Brand><![CDATA[Star Baby]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Nazal Aspiratör]]></category>
+<Tax>10</Tax>
+<Stock>0</Stock>
+<Miad>2030-03-01</Miad>
+<Price>7065.00</Price>
+<Price2>8878.06</Price2>
+<Price3>8878.06</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8690267503554-0_178ds.jpg</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/yi-8690267503554-1_audj4.jpg</Image2>
+<Description><![CDATA[<section><p><strong>Star Baby Nazal Aspiratör + 2 Yedek Uç</strong>, Star Baby markasının yumuşak uçlu nazal aspiratörüdür; ürünle birlikte 2 adet yedek uç verilir. Kutusunda Kod 287 ibaresi yer alır. Set, aspiratör ve yedek uçlarla birlikte tek kutuda sunulduğu için ek bir parça aramadan kullanıma hazırdır; uçları değiştirerek kullanmak ürünün temiz tutulmasını kolaylaştırır.</p><h2>Star Baby Nazal Aspiratör Özellikleri</h2><ul><li>Yumuşak uçlu nazal aspiratördür.</li><li>Ürünle birlikte 2 adet yedek uç gelir.</li><li>Esnek hortum yapısıyla kolay tutuş sağlar.</li><li>Üretici ambalajına göre tüm yaş grubu çocuklar ve bebekler için uygundur.</li><li>Değiştirilebilir uç yapısı hijyenik kullanıma imkan verir.</li><li>Kompakt boyutuyla taşınabilir ve saklaması kolaydır.</li><li>Star Baby markasının Kod 287 ürünüdür.</li></ul><h2>Nasıl Kullanılır?</h2><p>Aspiratörün ucunu burun deliğine nazikçe yerleştirin, diğer uçtan yavaşça emiş yaparak kullanın. Kullanımdan önce ve sonra uç kısmını temizleyin; yıpranan ya da kirlenen ucu yedek uçla değiştirin.</p><h2>Uyarılar</h2><p>Yalnızca ürün talimatında belirtilen amaçla kullanın; aşırı güçle veya uzun süre uygulamayın. Ürün kişiye özel kullanılmalıdır. Kullanım sırasında bebeği gözetimsiz bırakmayın. Çocukların ulaşamayacağı yerde saklayın.</p><p>Star Baby Nazal Aspiratör + 2 Yedek Uç Farmaneva'da bulabilirsiniz.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[YI30-8698973762326]]></Product_code>
