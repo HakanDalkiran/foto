@@ -12150,7 +12150,7 @@
 <category><![CDATA[Saç Bakımı]]></category>
 <subCategory><![CDATA[Dökülme Önleyici Şampuan]]></subCategory>
 <Tax>20</Tax>
-<Stock>9</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>1253.66</Price>
 <Price2>1529.17</Price2>
@@ -16637,9 +16637,9 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>33</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
-<Price>144.41</Price>
+<Price>144.40</Price>
 <Price2>211.14</Price2>
 <Price3>211.14</Price3>
 <Price4>198.53</Price4>
@@ -16647,7 +16647,7 @@
 <Price6>191.26</Price6>
 <Price7>434.76</Price7>
 <Price8>373.63</Price8>
-<Price9>191.26</Price9>
+<Price9>191.25</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8681511091033</HepsiburadaSku>
 <SaticiStokKodu>8681511091033</SaticiStokKodu>
@@ -16913,7 +16913,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>86</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>118.06</Price>
 <Price2>179.83</Price2>
@@ -19455,7 +19455,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Leke Karşıtı Bakım]]></subCategory>
 <Tax>20</Tax>
-<Stock>15</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>1988.91</Price>
 <Price2>2402.80</Price2>
@@ -51630,6 +51630,34 @@
 <Description><![CDATA[<section><p><strong>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli</strong>, D3 ve K2 vitaminlerini bir arada içeren, damla formunda bir takviye edici gıdadır. 20+20 ml ikili paket hâlinde sunulur ve tablet ya da kapsül yutmak istemeyenler için pratik bir seçenektir.</p><h2>Öne Çıkan Özellikler</h2><ul><li>D3 ve K2 vitaminlerini bir arada içerir</li><li>Damla formu kolay doz ayarı sağlar</li><li>Taşıyıcı olarak zeytinyağı kullanılır</li><li>Koruyucu ve renklendirici içermez</li><li>Tatlandırıcı ve ilave şeker içermez</li><li>20+20 ml ikili paket hâlinde sunulur</li></ul><h2>Nasıl Kullanılır?</h2><p>Ambalaj üzerinde belirtilen günlük damla miktarı doğrudan ya da bir miktar su ile alınır; yağ içeren bir öğünle birlikte alınması tercih edilir. Kullanmadan önce şişeyi çalkalayın. Farklı bir kullanım için eczacınıza veya hekiminize danışın.</p><h2>Uyarılar</h2><p>Önerilen günlük kullanım miktarını aşmayın. Hamilelik, emzirme dönemi ya da düzenli ilaç kullanımında kullanmadan önce hekiminize danışın. İçerikteki maddelerden birine hassasiyetiniz varsa kullanmayın. Çocukların ulaşamayacağı, serin ve kuru bir yerde saklayın. Takviye edici gıdadır; normal beslenmenin yerine geçmez. Açıldıktan sonra kapağını sıkıca kapatın.</p><p>Ocean D3K2 Damla 20+20 ml - İkincisi %50 İndirimli ürününü Farmaneva'da bulabilirsiniz.</p></section><p>İlaç değildir; hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
+<Product_code><![CDATA[FRMNV01465]]></Product_code>
+<Barcode>850081345060</Barcode>
+<Name><![CDATA[Ocean Extramag 90 Tablet]]></Name>
+<Brand><![CDATA[Ocean]]></Brand>
+<mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
+<category><![CDATA[Mineraller]]></category>
+<subCategory><![CDATA[Magnezyum]]></subCategory>
+<Tax>1</Tax>
+<Stock>7</Stock>
+<Miad>2028-06-01</Miad>
+<Price>543.91</Price>
+<Price2>659.91</Price2>
+<Price3>659.91</Price3>
+<Price4>689.67</Price4>
+<Price5>681.25</Price5>
+<Price6>669.28</Price6>
+<Price7>941.97</Price7>
+<Price8>891.04</Price8>
+<Price9>669.28</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku>HBCV0000H0GG0Y</HepsiburadaSku>
+<SaticiStokKodu>850081345060</SaticiStokKodu>
+<Origin>TR</Origin>
+<Image1>https://www.farmaneva.com/uploads/urunler/ocean-extramag-90-tablet-11278.webp</Image1>
+<Image2>https://www.farmaneva.com/uploads/urunler/ocean-extramag-90-tablet-11279.webp</Image2>
+<Description><![CDATA[<section><p><strong>Ocean Extramag 90 Tablet</strong>, sitrat, bisglisinat ve malat olmak üzere üç farklı magnezyum formunu bir arada içeren bir takviye edici gıdadır.</p><h2>Ocean Extramag 90 Tablet Özellikleri</h2><ul><li>90 tabletlik ambalajda sunulur.</li><li>Magnezyum sitrat, magnezyum bisglisinat ve magnezyum malat içerir.</li><li>Tablet başına toplam 200 mg elementel magnezyum sağlar.</li><li>Elementel magnezyumun 100 mg'ı sitrattan, 50 mg'ı bisglisinattan, 50 mg'ı malattan gelir.</li><li>Magnezyum, normal kas fonksiyonuna katkıda bulunur.</li><li>Magnezyum, yorgunluk ve bitkinliğin azalmasına katkıda bulunur.</li><li>Magnezyum, normal sinir sistemi fonksiyonuna katkıda bulunur.</li><li>11 yaş ve üzeri bireylere yöneliktir.</li></ul><h2>Nasıl Kullanılır?</h2><p>11 yaş ve üzeri bireyler için tavsiye edilen günlük miktar, tok karnına günde 1 tablettir; bir bardak su ile alınabilir. Ambalaj üzerindeki talimatı izleyin ve önerilen günlük miktarı aşmayın.</p><h2>Uyarılar</h2><p>Takviye edici gıdadır; ilaç değildir, hastalıkların önlenmesi veya tedavisi amacıyla kullanılmaz. Normal ve dengeli beslenmenin yerine geçmez. Önerilen günlük miktarı aşmayın. Böbrek rahatsızlığı olanlar, sürekli ilaç kullananlar, hamileler ve emzirenler hekime danışmadan kullanmamalıdır. Çocukların erişemeyeceği yerde saklayın.</p><p>Sitrat, bisglisinat ve malat formlu magnezyum arayanlar Ocean Extramag'ı Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
 <Product_code><![CDATA[FRMNV01467]]></Product_code>
 <Barcode>850081345541</Barcode>
 <Name><![CDATA[Ocean Magnezyum Complex 60 Tablet]]></Name>
@@ -69436,7 +69464,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>6</Stock>
+<Stock>4</Stock>
 <Miad>2029-06-01</Miad>
 <Price>636.65</Price>
 <Price2>766.91</Price2>
@@ -74631,7 +74659,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>204</Stock>
+<Stock>203</Stock>
 <Miad></Miad>
 <Price>573.54</Price>
 <Price2>669.88</Price2>
@@ -74938,7 +74966,7 @@
 <category><![CDATA[Ağda & Epilasyon]]></category>
 <subCategory><![CDATA[Tüy Dökücü Krem]]></subCategory>
 <Tax>20</Tax>
-<Stock>14</Stock>
+<Stock>12</Stock>
 <Miad></Miad>
 <Price>226.52</Price>
 <Price2>289.49</Price2>
@@ -78322,7 +78350,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>10</Stock>
+<Stock>6</Stock>
 <Miad></Miad>
 <Price>345.91</Price>
 <Price2>426.00</Price2>
@@ -80026,7 +80054,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Çocuklar İçin Besin Takviyesi]]></category>
 <Tax>1</Tax>
-<Stock>94</Stock>
+<Stock>93</Stock>
 <Miad></Miad>
 <Price>347.90</Price>
 <Price2>416.26</Price2>
@@ -85076,7 +85104,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>74</Stock>
+<Stock>73</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>254.26</Price2>
@@ -87234,7 +87262,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Bağışıklık Sistemi Güçlendiriciler]]></category>
 <Tax>1</Tax>
-<Stock>203</Stock>
+<Stock>200</Stock>
 <Miad></Miad>
 <Price>420.23</Price>
 <Price2>497.56</Price2>
@@ -92174,7 +92202,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cinsel Sağlık Ürünleri]]></category>
 <Tax>20</Tax>
-<Stock>4</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
 <Price>4023.00</Price>
 <Price2>5001.26</Price2>
@@ -97814,7 +97842,7 @@
 <category><![CDATA[Bebek Bakımı]]></category>
 <subCategory><![CDATA[Bebek Pişik Kremi]]></subCategory>
 <Tax>20</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
 <Price>4410.00</Price>
 <Price2>5882.69</Price2>
@@ -101867,7 +101895,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tıbbi Cihaz & İlk Yardım]]></category>
 <Tax>10</Tax>
-<Stock>1</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
 <Price>5040.00</Price>
 <Price2>6311.41</Price2>
@@ -103783,7 +103811,7 @@
 <category><![CDATA[Vücut Bakımı]]></category>
 <subCategory><![CDATA[Cilt Bakım Yağları]]></subCategory>
 <Tax>20</Tax>
-<Stock>2</Stock>
+<Stock>0</Stock>
 <Miad>2027-01-01</Miad>
 <Price>6657.30</Price>
 <Price2>8552.61</Price2>
