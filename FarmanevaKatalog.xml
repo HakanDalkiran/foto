@@ -13499,7 +13499,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>18</Stock>
 <Miad>2027-10-01</Miad>
 <Price>144.41</Price>
 <Price2>204.64</Price2>
@@ -13509,7 +13509,7 @@
 <Price6>186.41</Price6>
 <Price7>398.65</Price7>
 <Price8>346.03</Price8>
-<Price9>186.41</Price9>
+<Price9>0.00</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000HCAQOT</HepsiburadaSku>
 <SaticiStokKodu>FRMNV00375</SaticiStokKodu>
@@ -89398,15 +89398,15 @@
 <Tax>20</Tax>
 <Stock>3</Stock>
 <Miad></Miad>
-<Price>531.16</Price>
-<Price2>670.68</Price2>
-<Price3>670.68</Price3>
-<Price4>709.03</Price4>
-<Price5>698.45</Price5>
-<Price6>683.06</Price6>
-<Price7>1039.06</Price7>
-<Price8>970.18</Price8>
-<Price9>683.06</Price9>
+<Price>530.18</Price>
+<Price2>669.52</Price2>
+<Price3>669.52</Price3>
+<Price4>707.73</Price4>
+<Price5>697.16</Price5>
+<Price6>681.82</Price6>
+<Price7>1037.53</Price7>
+<Price8>968.70</Price8>
+<Price9>681.82</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>30144668</HepsiburadaSku>
 <SaticiStokKodu>30144668</SaticiStokKodu>
@@ -89622,15 +89622,15 @@
 <Tax>20</Tax>
 <Stock>2</Stock>
 <Miad>2030-12-01</Miad>
-<Price>509.91</Price>
-<Price2>645.43</Price2>
-<Price3>645.43</Price3>
-<Price4>680.98</Price4>
-<Price5>670.51</Price5>
-<Price6>656.04</Price6>
-<Price7>1005.85</Price7>
-<Price8>938.18</Price8>
-<Price9>656.04</Price9>
+<Price>509.06</Price>
+<Price2>644.42</Price2>
+<Price3>644.42</Price3>
+<Price4>679.86</Price4>
+<Price5>669.39</Price5>
+<Price6>654.96</Price6>
+<Price7>1004.53</Price7>
+<Price8>936.90</Price8>
+<Price9>654.96</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>3600524244583</HepsiburadaSku>
 <SaticiStokKodu>3600524244583</SaticiStokKodu>
@@ -89638,6 +89638,32 @@
 <Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/loreal-paris-revitalift-filler-hyaluronik-asit-spf30-krem-40-ml-58229.jpg</Image1>
 <Image2>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/loreal-paris-revitalift-filler-hyaluronik-asit-spf30-krem-40-ml-58230.png</Image2>
 <Description><![CDATA[<section><p><strong>Loreal Paris Revitalift Filler Hyaluronik Asit SPF30 Krem 40 ml</strong>, hyaluronik asit ve SPF30 korumay&#305; bir arada sunan hafif yap&#305;l&#305; 40 ml y&#252;z nemlendiricisidir. G&#252;ncel ambalaj&#305;nda Revitalift Hyaluron Aqua-Fluid SPF30 ibaresi yer al&#305;r. Sabah rutininde nemlendirme ve g&#252;ne&#351; koruma ad&#305;m&#305;n&#305; tek &#252;r&#252;nde birle&#351;tirmek isteyenler i&#231;in uygundur; renk b&#305;rakmadan cilde yay&#305;l&#305;r.</p><h2>Loreal Paris Revitalift Filler Hyaluronik Asit SPF30 Krem 40 ml &#214;zellikleri</h2><ul><li>Hyaluronik asit i&#231;erir.</li><li>Niasinamid ile cildin p&#252;r&#252;zs&#252;z g&#246;r&#252;n&#252;m&#252;n&#252; destekler.</li><li>SPF30 ile UVA ve UVB &#305;&#351;&#305;nlar&#305;na kar&#351;&#305; koruma sa&#287;lar.</li><li>Cilde dolgun ve nemli bir g&#246;r&#252;n&#252;m verir.</li><li>Hafif yap&#305;l&#305;d&#305;r, h&#305;zl&#305; emilir.</li><li>Makyaj &#246;ncesi baz olarak kullan&#305;labilir.</li><li>T&#252;m cilt tonlar&#305;nda &#351;effaf g&#246;r&#252;n&#252;m sa&#287;lar.</li><li>G&#252;nl&#252;k nemlendirici olarak tek ba&#351;&#305;na da uygulanabilir.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Kullanmadan &#246;nce iyice &#231;alkalay&#305;n. Her sabah, cilt bak&#305;m rutininizin ard&#305;ndan ve makyaj&#305;n&#305;zdan &#246;nce e&#351;it &#351;ekilde uygulay&#305;n.</p><h2>Uyar&#305;lar</h2><p>G&#246;z &#231;evresinden ka&#231;&#305;n&#305;n. G&#252;ncel uyar&#305;lar i&#231;in &#252;r&#252;n ambalaj&#305;ndaki bilgileri esas al&#305;n.</p><p>G&#252;ne&#351; korumal&#305; g&#252;nl&#252;k nemlendirici arayanlar Loreal Paris Revitalift Filler Hyaluronik Asit SPF30 Krem 40 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
+</Product>
+<Product>
+<Product_code><![CDATA[CC21-8056300620891]]></Product_code>
+<Barcode>8056300620891</Barcode>
+<Name><![CDATA[Bisolnatur Kuru ve Balgamlı Öksürük, Boğaz Ağrısı Şurubu 100 ml]]></Name>
+<Brand><![CDATA[Bisolnatur]]></Brand>
+<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
+<category><![CDATA[Solunum Destek Ürünleri]]></category>
+<Tax>10</Tax>
+<Stock>500</Stock>
+<Miad></Miad>
+<Price>402.57</Price>
+<Price2>483.85</Price2>
+<Price3>483.85</Price3>
+<Price4>0.00</Price4>
+<Price5>0.00</Price5>
+<Price6>0.00</Price6>
+<Price7>0.00</Price7>
+<Price8>0.00</Price8>
+<Price9>0.00</Price9>
+<CurrencyType>TRL</CurrencyType>
+<HepsiburadaSku></HepsiburadaSku>
+<SaticiStokKodu></SaticiStokKodu>
+<Origin></Origin>
+<Image1>http://cdn1.xmlbankasi.com/p1/kekwflcbqgrv/image/data/resimler/bisolnatur-kuru-ve-balgamli-oksuruk-bogaz-agrisi-surubu-100-ml-58250.jpg</Image1>
+<Description><![CDATA[<section><p><strong>Bisolnatur Kuru ve Balgaml&#305; &#214;ks&#252;r&#252;k, Bo&#287;az A&#287;r&#305;s&#305; &#350;urubu 100 ml</strong>, bal, Hedera helix L (sarma&#351;&#305;k) ve Althaea officinalis L (hatmi) i&#231;eren bir t&#305;bbi cihazd&#305;r. Kuru ve balgaml&#305; &#246;ks&#252;r&#252;k ile bo&#287;az a&#287;r&#305;s&#305;nda &#246;ks&#252;r&#252;&#287;&#252; yat&#305;&#351;t&#305;rmaya ve bo&#287;az&#305; korumaya yard&#305;mc&#305; olur. 2 ya&#351; &#252;zeri &#231;ocuklar ve yeti&#351;kinler i&#231;in t&#252;m ailenin kullan&#305;m&#305;na uygundur.</p><h2>Bisolnatur &#350;urup &#214;zellikleri</h2><ul><li>T&#305;bbi cihazd&#305;r, 100 ml &#351;i&#351;ede sunulur.</li><li>Bal, Hedera helix L yaprak ekstresi ve Althaea officinalis L k&#246;k ekstresi i&#231;erir.</li><li>Hem kuru hem balgaml&#305; &#246;ks&#252;r&#252;kte kullan&#305;labilir.</li><li>&#214;ks&#252;r&#252;&#287;&#252; yat&#305;&#351;t&#305;rmaya ve bo&#287;az&#305; korumaya yard&#305;mc&#305; olur.</li><li>2 ya&#351; &#252;zeri &#231;ocuklar ve yeti&#351;kinler i&#231;indir.</li><li>Do&#287;al i&#231;erikli etkin maddelerle haz&#305;rlanm&#305;&#351;t&#305;r.</li></ul><h2>Nas&#305;l Kullan&#305;l&#305;r?</h2><p>Kullanmadan &#246;nce &#351;i&#351;eyi &#231;alkalay&#305;n. Tercihen &#246;&#287;&#252;n aralar&#305;nda al&#305;n.</p><ul><li>2-4 ya&#351;: g&#252;nde 2 kez 4 ml</li><li>5-6 ya&#351;: g&#252;nde 2-3 kez 4 ml</li><li>7-12 ya&#351;: g&#252;nde 2 kez 10 ml</li><li>12 ya&#351; &#252;zeri ve yeti&#351;kinler: g&#252;nde 2-3 kez 10 ml</li></ul><h2>Uyar&#305;lar</h2><p>&#214;nerilen g&#252;nl&#252;k miktar&#305; a&#351;may&#305;n. 2 ya&#351;&#305;ndan k&#252;&#231;&#252;k &#231;ocuklarda kullanmay&#305;n. &#304;&#231;eri&#287;indeki bile&#351;enlerden herhangi birine alerjiniz veya hassasiyetiniz varsa kullanmay&#305;n. K&#305;sa s&#252;rede belirgin bir rahatlama g&#246;rmezseniz doktorunuza dan&#305;&#351;&#305;n&#305;z. Hamilelik ve emzirme d&#246;neminde ya da ila&#231; kullan&#305;yorsan&#305;z kullanmadan &#246;nce doktorunuza dan&#305;&#351;&#305;n&#305;z. Ambalaj&#305; a&#231;&#305;lm&#305;&#351; veya hasarl&#305; &#252;r&#252;n&#252; ve son kullanma tarihi ge&#231;mi&#351; &#252;r&#252;n&#252; kullanmay&#305;n. A&#231;&#305;ld&#305;ktan sonra 24 hafta i&#231;inde t&#252;ketin. &#199;ocuklar&#305;n eri&#351;emeyece&#287;i yerde saklay&#305;n.</p><p>Ailece kullan&#305;labilecek bal ve bitki &#246;zl&#252; &#246;ks&#252;r&#252;k &#351;urubu arayanlar Bisolnatur 100 ml &#252;r&#252;n&#252;n&#252; Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02203]]></Product_code>
@@ -90158,32 +90184,6 @@
 <Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_794b1591ee.jpg</Image2>
 <Image3>https://raw.githubusercontent.com/HakanDalkiran/foto/main/703558833457_2d8064c9bc.jpg</Image3>
 <Description><![CDATA[<section> <p><strong>BioRLX Anti Cellulite Gel 250 ml</strong>, aloe vera, biberiye ve cadı fındığı (witch hazel) özleriyle formüle edilmiş, kalça, basen ve uyluk gibi bölgelerde masaj yoluyla uygulanan bir vücut jelidir. Cildinin görünümünü desteklemek amacıyla düzenli masaj rutini uygulamak isteyenler için tasarlanmıştır.</p> <h2>BioRLX Anti Cellulite Gel Özellikleri</h2> <ul> <li>Aloe vera özü içeren nemlendirici bir jel dokusuna sahiptir.</li> <li>Biberiye ve cadı fındığı ekstreleriyle desteklenmiştir.</li> <li>Yağlı olmayan, hızlı emilen bir formüldedir.</li> <li>250 ml'lik pompalı şişe ambalajında sunulur.</li> <li>Kalça, basen ve uyluk bölgelerinde masaj için uygundur.</li> <li>Günlük bakım rutinine kolayca eklenir.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Yeterli miktarda jel temiz cilde uygulanır ve dairesel hareketlerle cilt tamamen emene kadar masaj yapılır. Günde 1-2 kez düzenli kullanım önerilir. Açık yara ve mukoza ile temasından kaçınılmalıdır.</p> <h2>Uyarılar</h2> <p>Yalnızca harici kullanım içindir, göz ile temasından kaçınılmalıdır. Tahriş veya alerjik reaksiyon görülmesi halinde kullanıma son verilmeli ve gerekirse hekime danışılmalıdır. Hamilelik döneminde kullanmadan önce hekime danışılması önerilir. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır. Düzenli masaj rutini arayanlar BioRLX Anti Cellulite Gel'i Farmaneva'da bulabilir.</p> </section>]]></Description>
-</Product>
-<Product>
-<Product_code><![CDATA[CC21-8056300620891]]></Product_code>
-<Barcode>8056300620891</Barcode>
-<Name><![CDATA[Bisolnatur Kuru ve Balgamlı Öksürük, Boğaz Ağrısı Şurubu 100 ml]]></Name>
-<Brand><![CDATA[Bisolnatur]]></Brand>
-<mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
-<category><![CDATA[Solunum Destek Ürünleri]]></category>
-<Tax>10</Tax>
-<Stock>500</Stock>
-<Miad></Miad>
-<Price>402.57</Price>
-<Price2>483.85</Price2>
-<Price3>483.85</Price3>
-<Price4>0.00</Price4>
-<Price5>0.00</Price5>
-<Price6>0.00</Price6>
-<Price7>0.00</Price7>
-<Price8>0.00</Price8>
-<Price9>0.00</Price9>
-<CurrencyType>TRL</CurrencyType>
-<HepsiburadaSku></HepsiburadaSku>
-<SaticiStokKodu></SaticiStokKodu>
-<Origin></Origin>
-<Image1>https://cdn.myikas.com/images/8bdd317b-683a-460f-8117-9bafaf39ea44/b3b08143-fe0b-4609-9f8d-7eb359660052/image_1080.jpg</Image1>
-<Description><![CDATA[<section><p><strong>Bisolnatur Kuru ve Balgamlı Öksürük, Boğaz Ağrısı Şurubu 100 ml</strong>, bal, Hedera helix L (sarmaşık) ve Althaea officinalis L (hatmi) içeren bir tıbbi cihazdır. Kuru ve balgamlı öksürük ile boğaz ağrısında öksürüğü yatıştırmaya ve boğazı korumaya yardımcı olur. 2 yaş üzeri çocuklar ve yetişkinler için tüm ailenin kullanımına uygundur.</p><h2>Bisolnatur Şurup Özellikleri</h2><ul><li>Tıbbi cihazdır, 100 ml şişede sunulur.</li><li>Bal, Hedera helix L yaprak ekstresi ve Althaea officinalis L kök ekstresi içerir.</li><li>Hem kuru hem balgamlı öksürükte kullanılabilir.</li><li>Öksürüğü yatıştırmaya ve boğazı korumaya yardımcı olur.</li><li>2 yaş üzeri çocuklar ve yetişkinler içindir.</li><li>Doğal içerikli etkin maddelerle hazırlanmıştır.</li></ul><h2>Nasıl Kullanılır?</h2><p>Kullanmadan önce şişeyi çalkalayın. Tercihen öğün aralarında alın.</p><ul><li>2-4 yaş: günde 2 kez 4 ml</li><li>5-6 yaş: günde 2-3 kez 4 ml</li><li>7-12 yaş: günde 2 kez 10 ml</li><li>12 yaş üzeri ve yetişkinler: günde 2-3 kez 10 ml</li></ul><h2>Uyarılar</h2><p>Önerilen günlük miktarı aşmayın. 2 yaşından küçük çocuklarda kullanmayın. İçeriğindeki bileşenlerden herhangi birine alerjiniz veya hassasiyetiniz varsa kullanmayın. Kısa sürede belirgin bir rahatlama görmezseniz doktorunuza danışınız. Hamilelik ve emzirme döneminde ya da ilaç kullanıyorsanız kullanmadan önce doktorunuza danışınız. Ambalajı açılmış veya hasarlı ürünü ve son kullanma tarihi geçmiş ürünü kullanmayın. Açıldıktan sonra 24 hafta içinde tüketin. Çocukların erişemeyeceği yerde saklayın.</p><p>Ailece kullanılabilecek bal ve bitki özlü öksürük şurubu arayanlar Bisolnatur 100 ml ürününü Farmaneva'da bulabilir.</p></section>]]></Description>
 </Product>
 <Product>
 <Product_code><![CDATA[FRMNV02453]]></Product_code>
@@ -106244,8 +106244,7 @@
 <HepsiburadaSku></HepsiburadaSku>
 <SaticiStokKodu></SaticiStokKodu>
 <Origin>Türkiye</Origin>
-<Image1>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681158205985_eeaff454c6.jpg</Image1>
-<Image2>https://raw.githubusercontent.com/HakanDalkiran/foto/main/8681158205985_6efc36386f.webp</Image2>
+<Image1>https://www.farmaneva.com/uploads/urunler/yi-8682462921103-0_h07t8.jpg</Image1>
 <Description><![CDATA[<section> <p><strong>Chondurax Triple Action 90 Tablet</strong>Aktif yaşam tarzını sürdürmek isteyen yetişkinler için formüle edilmiştir.</p> <h2>Chondurax Triple Action Özellikleri</h2> <ul> <li>Glukozamin sülfat, kondroitin sülfat ve MSM içeren üçlü formüldür.</li>  <li>Sodyum hyaluronat içeriğiyle formülü zenginleştirilmiştir.</li> <li>D vitamini içeriğiyle günlük beslenmeyi tamamlar.</li> <li>90 tablet ile uzun süreli kullanım imkânı sunar.</li> <li>Aktif yaşam tarzını sürdürenler için uygundur.</li> <li>Kolay yutulabilir tablet formundadır.</li> </ul> <h2>Nasıl Kullanılır?</h2> <p>Günde 2 tablet, tercihen yemekle birlikte, bol su ile alınması önerilir. Düzenli kullanım için önerilen günlük dozun aşılmaması gerekir. Kullanım süresi ve dozu konusunda ürün ambalajındaki bilgiler dikkate alınmalıdır.</p> <h2>Uyarılar</h2> <p>Bu ürün bir besin takviyesidir, ilaç yerine geçmez ve dengeli beslenmenin yerini tutmaz. Hamile ve emziren kadınlar, kronik rahatsızlığı olanlar ve çocuklar kullanmadan önce hekime danışmalıdır. Kabuklu deniz ürünlerine alerjisi olanlar dikkatli olmalıdır. Çocukların erişemeyeceği, serin ve kuru bir yerde saklanmalıdır.</p> </section><p>Takviye edici gıdadır. Hastalıkların önlenmesi veya tedavi edilmesi amacıyla kullanılmaz.</p>]]></Description>
 </Product>
 <Product>
