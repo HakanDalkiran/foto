@@ -21151,7 +21151,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Medikal Krem & Sprey]]></category>
 <Tax>10</Tax>
-<Stock>0</Stock>
+<Stock>3</Stock>
 <Miad>2027-03-01</Miad>
 <Price>400.00</Price>
 <Price2>503.64</Price2>
@@ -21161,7 +21161,7 @@
 <Price6>504.23</Price6>
 <Price7>780.12</Price7>
 <Price8>727.77</Price8>
-<Price9>504.23</Price9>
+<Price9>800.00</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8680782940026</HepsiburadaSku>
 <SaticiStokKodu>8680782940026</SaticiStokKodu>
@@ -25043,16 +25043,16 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Demir]]></subCategory>
 <Tax>1</Tax>
-<Stock>24</Stock>
+<Stock>10</Stock>
 <Miad>2028-01-01</Miad>
-<Price>781.91</Price>
+<Price>679.00</Price>
 <Price2>934.52</Price2>
 <Price3>934.52</Price3>
 <Price4>988.67</Price4>
 <Price5>979.34</Price5>
 <Price6>959.45</Price6>
 <Price7>1283.44</Price7>
-<Price8>1222.88</Price8>
+<Price8>1020.00</Price8>
 <Price9>959.45</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>HBCV0000GQL10L</HepsiburadaSku>
