@@ -261,7 +261,7 @@
 <category><![CDATA[Göz Bakımı]]></category>
 <subCategory><![CDATA[Göz Damlası]]></subCategory>
 <Tax>10</Tax>
-<Stock>22</Stock>
+<Stock>19</Stock>
 <Miad>2028-04-01</Miad>
 <Price>403.75</Price>
 <Price2>508.03</Price2>
@@ -53879,7 +53879,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>61</Stock>
+<Stock>60</Stock>
 <Miad>2028-01-01</Miad>
 <Price>442.00</Price>
 <Price2>564.74</Price2>
@@ -59132,7 +59132,7 @@
 <category><![CDATA[Makyaj]]></category>
 <subCategory><![CDATA[Göz Makyajı]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>424.91</Price>
 <Price2>544.44</Price2>
@@ -71041,7 +71041,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Karaciğer & Antioksidan]]></category>
 <Tax>1</Tax>
-<Stock>30</Stock>
+<Stock>28</Stock>
 <Miad>2029-06-01</Miad>
 <Price>500.56</Price>
 <Price2>609.89</Price2>
@@ -87103,7 +87103,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[D Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>125</Stock>
+<Stock>121</Stock>
 <Miad>2030-03-01</Miad>
 <Price>151.21</Price>
 <Price2>206.80</Price2>
