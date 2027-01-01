@@ -1102,6 +1102,7 @@ FRMNV01191,Anne & Bebek > Bebek Bakımı > Bebek Burun Bakımı,5252,Anne & Bebe
 FRMNV01192,Anne & Bebek > Bebek Bakımı > Bebek Burun Bakımı,5252,Anne & Bebek,G-D
 FRMNV01193,Anne & Bebek > Bebek Bakımı > Bebek Burun Bakımı,5252,Anne & Bebek,G-B
 FRMNV01194,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-D
+FRMNV01195,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-D
 FRMNV01196,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-D
 FRMNV01197,Anne & Bebek > Bebek Bakımı > Bebek Burun Bakımı,5252,Anne & Bebek,G-A
 FRMNV01198,Kişisel Bakım > Burun Bakımı > Burun Spreyi,491,Kişisel Bakım,G-D
@@ -2600,6 +2601,36 @@ FRMNV02450,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,C
 FRMNV02451,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
 FRMNV02452,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
 CC21-8056300620891,Medikal Ürünler > Solunum Destek Ürünleri,4551,Medikal Ürünler,G-C
+FRMNV02454,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02455,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02456,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-A
+FRMNV02457,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-B
+FRMNV02458,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02459,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02460,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02461,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
+FRMNV02462,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
+FRMNV02463,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02464,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02465,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02466,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
+FRMNV02467,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
+FRMNV02468,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
+FRMNV02469,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02470,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
+FRMNV02471,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02472,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02473,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02474,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
+FRMNV02475,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02476,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02477,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-A
+FRMNV02478,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
+FRMNV02479,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-D
+FRMNV02480,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
+FRMNV02481,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-D
+FRMNV02482,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
+FRMNV02483,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-C
 FRMNV02203,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02210,Cilt Bakımı > Dudak Bakımı > Dudak Nemlendirici,482,Cilt Bakımı,G-B
 FRMNV02184,Cilt Bakımı > Yüz Bakımı > Cilt Serumu,567,Cilt Bakımı,G-D
@@ -2617,40 +2648,10 @@ FRMNV02222,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
 FRMNV02224,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 FRMNV02202,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 CC21-703558833457,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-B
-FRMNV02454,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 FRMNV02484,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-A
-FRMNV02455,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
-FRMNV02456,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-A
-FRMNV02457,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-B
-FRMNV02458,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
-FRMNV02459,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02460,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02461,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
-FRMNV02462,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-A
-FRMNV02463,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02464,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02465,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
 FRMNV02453,Cilt Bakımı > Yüz Bakımı > Anti Age & Yaşlanma Karşıtı,567,Cilt Bakımı,G-D
-FRMNV02466,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-D
-FRMNV02467,Vitamin & Takviye > Mineraller > Magnezyum,525,Vitamin & Takviye,G-A
-FRMNV02468,Cilt Bakımı > Makyaj > Yüz Makyajı (BB & CC),2571,Cilt Bakımı,G-D
-FRMNV02469,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02470,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-A
-FRMNV02471,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02472,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
-FRMNV02473,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
-FRMNV02474,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-D
-FRMNV02475,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02476,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
-FRMNV02477,Cilt Bakımı > Makyaj > Dudak Makyajı,2645,Cilt Bakımı,G-A
-FRMNV02478,Cilt Bakımı > Makyaj > Göz Makyajı,2779,Cilt Bakımı,G-D
 CC21-4006000246864,Cilt Bakımı > Güneş Bakımı > Bronzlaştırıcılar,2740,Cilt Bakımı,G-C
 CC21-8699177828023,"Vitamin & Takviye > Beyin, Hafıza, Uyku & Stres",525,Vitamin & Takviye,G-A
-FRMNV02479,Vitamin & Takviye > Vitaminler > D Vitamini,525,Vitamin & Takviye,G-D
-FRMNV02480,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
-FRMNV02481,Vitamin & Takviye > Mineraller > Demir,525,Vitamin & Takviye,G-D
-FRMNV02482,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
-FRMNV02483,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-C
 CC21-850077028496,Vitamin & Takviye > Vitaminler > B Vitamini,525,Vitamin & Takviye,G-D
 CC21-8681291340536,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-B
 CC21-8680176001432,Vitamin & Takviye > Eklem & Kemik Sağlığı,525,Vitamin & Takviye,G-C
@@ -3217,7 +3218,7 @@ YI10-8681212063544,Medikal Ürünler > Hasta Bezi,517,Medikal Ürünler,G-B
 YI30-8681291340512,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-A
 YI30-8681291342073,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-C
 YI100-8681317201773,Kişisel Bakım > Ağız & Diş Bakımı > Diş Macunu,1360,Kişisel Bakım,G-D
-YI30-8681379100694,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-C
+YI30-8681379100694,Cilt Bakımı > Vücut Bakımı > Cilt Bakım Yağları,6104,Cilt Bakımı,G-A
 YI50-8681438468253,Vitamin & Takviye > Vitaminler > Multivitamin,525,Vitamin & Takviye,G-A
 YI50-8681438468352,Vitamin & Takviye > Bitkisel Ürünler > Şurup,525,Vitamin & Takviye,G-A
 YI50-8681438468512,Vitamin & Takviye > Bağışıklık Sistemi Güçlendiriciler,525,Vitamin & Takviye,G-A
@@ -3245,7 +3246,7 @@ YI30-8683249000264,Medikal Ürünler > Yara Bakımı > Bandaj,509,Medikal Ürün
 YI50-8683249000806,Medikal Ürünler > Göz Pedi & Göz Bandı,509,Medikal Ürünler,G-C
 YI30-8683930619096,Vitamin & Takviye > Çocuklar İçin Besin Takviyesi,525,Vitamin & Takviye,G-C
 YI100-8683930619188,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-D
-YI30-8683989410002,Kişisel Bakım > Organik & Doğal,2915,Kişisel Bakım,G-A
+YI30-8683989410002,Ev & Yaşam > Haşere & Kemirgen Kontrolü,536,Ev & Yaşam,G-A
 YI50-8684008381006,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
 YI50-8684008381013,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-C
 YI50-8684008381020,Vitamin & Takviye > Bitkisel Ürünler > Bitkisel Takviyeler,525,Vitamin & Takviye,G-A
