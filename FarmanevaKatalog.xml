@@ -74331,7 +74331,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>10</Stock>
 <Miad></Miad>
 <Price>49.70</Price>
 <Price2>81.08</Price2>
@@ -74942,9 +74942,9 @@
 <Tax>20</Tax>
 <Stock>4</Stock>
 <Miad></Miad>
-<Price>1010.89</Price>
-<Price2>1186.37</Price2>
-<Price3>1186.37</Price3>
+<Price>993.00</Price>
+<Price2>1165.91</Price2>
+<Price3>1165.91</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -75985,7 +75985,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Cilt & Yara Problem Ürünleri]]></category>
 <Tax>10</Tax>
-<Stock>112</Stock>
+<Stock>111</Stock>
 <Miad></Miad>
 <Price>228.62</Price>
 <Price2>286.74</Price2>
@@ -76040,7 +76040,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Fırçası]]></subCategory>
 <Tax>20</Tax>
-<Stock>127</Stock>
+<Stock>79</Stock>
 <Miad></Miad>
 <Price>336.89</Price>
 <Price2>415.69</Price2>
@@ -76471,9 +76471,9 @@
 <Tax>1</Tax>
 <Stock>21</Stock>
 <Miad></Miad>
-<Price>182.90</Price>
-<Price2>230.80</Price2>
-<Price3>230.80</Price3>
+<Price>182.89</Price>
+<Price2>230.79</Price2>
+<Price3>230.79</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -77826,7 +77826,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Ateş Ölçer]]></category>
 <Tax>10</Tax>
-<Stock>17</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>1406.51</Price>
 <Price2>1621.45</Price2>
@@ -78107,7 +78107,7 @@
 <category><![CDATA[Deodorant & Parfüm]]></category>
 <subCategory><![CDATA[Kolonya]]></subCategory>
 <Tax>20</Tax>
-<Stock>142</Stock>
+<Stock>141</Stock>
 <Miad></Miad>
 <Price>248.44</Price>
 <Price2>314.55</Price2>
@@ -78270,7 +78270,7 @@
 <category><![CDATA[Güneş Bakımı]]></category>
 <subCategory><![CDATA[Güneş Losyon & Sprey]]></subCategory>
 <Tax>20</Tax>
-<Stock>6</Stock>
+<Stock>5</Stock>
 <Miad></Miad>
 <Price>345.91</Price>
 <Price2>426.00</Price2>
@@ -78634,7 +78634,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>34</Stock>
+<Stock>33</Stock>
 <Miad></Miad>
 <Price>128.92</Price>
 <Price2>177.89</Price2>
@@ -82231,7 +82231,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Probiyotik]]></category>
 <Tax>1</Tax>
-<Stock>287</Stock>
+<Stock>285</Stock>
 <Miad></Miad>
 <Price>393.62</Price>
 <Price2>467.65</Price2>
@@ -85024,7 +85024,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>73</Stock>
+<Stock>51</Stock>
 <Miad></Miad>
 <Price>197.81</Price>
 <Price2>247.56</Price2>
@@ -85781,7 +85781,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Çinko]]></subCategory>
 <Tax>1</Tax>
-<Stock>162</Stock>
+<Stock>158</Stock>
 <Miad></Miad>
 <Price>172.95</Price>
 <Price2>219.61</Price2>
@@ -85890,7 +85890,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>98</Stock>
+<Stock>77</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -86836,7 +86836,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>53</Stock>
+<Stock>50</Stock>
 <Miad></Miad>
 <Price>86.97</Price>
 <Price2>129.92</Price2>
@@ -87318,7 +87318,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>440</Stock>
+<Stock>423</Stock>
 <Miad></Miad>
 <Price>286.72</Price>
 <Price2>352.58</Price2>
@@ -87454,7 +87454,7 @@
 <category><![CDATA[Yara Bakımı]]></category>
 <subCategory><![CDATA[Bandaj]]></subCategory>
 <Tax>10</Tax>
-<Stock>208</Stock>
+<Stock>206</Stock>
 <Miad></Miad>
 <Price>98.26</Price>
 <Price2>139.03</Price2>
@@ -87534,7 +87534,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Kolajen]]></category>
 <Tax>1</Tax>
-<Stock>136</Stock>
+<Stock>132</Stock>
 <Miad></Miad>
 <Price>944.30</Price>
 <Price2>1086.63</Price2>
@@ -87640,7 +87640,7 @@
 <category><![CDATA[Ağız & Diş Bakımı]]></category>
 <subCategory><![CDATA[Diş Macunu]]></subCategory>
 <Tax>20</Tax>
-<Stock>418</Stock>
+<Stock>413</Stock>
 <Miad></Miad>
 <Price>203.77</Price>
 <Price2>263.47</Price2>
@@ -87668,9 +87668,9 @@
 <Tax>10</Tax>
 <Stock>24</Stock>
 <Miad></Miad>
-<Price>514.30</Price>
-<Price2>610.46</Price2>
-<Price3>610.46</Price3>
+<Price>514.19</Price>
+<Price2>610.33</Price2>
+<Price3>610.33</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
