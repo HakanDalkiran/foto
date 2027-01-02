@@ -12807,7 +12807,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[Efervesan Tablet]]></subCategory>
 <Tax>1</Tax>
-<Stock>15</Stock>
+<Stock>17</Stock>
 <Miad>2028-01-01</Miad>
 <Price>327.16</Price>
 <Price2>409.81</Price2>
@@ -67761,7 +67761,7 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>58</Stock>
+<Stock>59</Stock>
 <Miad>2030-08-01</Miad>
 <Price>569.41</Price>
 <Price2>689.33</Price2>
@@ -71740,7 +71740,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[B Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>33</Stock>
+<Stock>32</Stock>
 <Miad>2027-09-01</Miad>
 <Price>474.30</Price>
 <Price2>579.59</Price2>
@@ -72644,7 +72644,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Bitkisel Takviyeler]]></subCategory>
 <Tax>1</Tax>
-<Stock>11</Stock>
+<Stock>12</Stock>
 <Miad>2028-10-01</Miad>
 <Price>206.47</Price>
 <Price2>270.56</Price2>
@@ -74496,7 +74496,7 @@
 <category><![CDATA[Vitaminler]]></category>
 <subCategory><![CDATA[C Vitamini]]></subCategory>
 <Tax>1</Tax>
-<Stock>148</Stock>
+<Stock>141</Stock>
 <Miad></Miad>
 <Price>111.82</Price>
 <Price2>150.90</Price2>
@@ -74940,7 +74940,7 @@
 <category><![CDATA[Yüz Bakımı]]></category>
 <subCategory><![CDATA[Yüz Temizleme]]></subCategory>
 <Tax>20</Tax>
-<Stock>3</Stock>
+<Stock>2</Stock>
 <Miad></Miad>
 <Price>993.00</Price>
 <Price2>1165.91</Price2>
@@ -78026,9 +78026,9 @@
 <Tax>20</Tax>
 <Stock>500</Stock>
 <Miad></Miad>
-<Price>193.82</Price>
-<Price2>252.10</Price2>
-<Price3>252.10</Price3>
+<Price>193.32</Price>
+<Price2>251.53</Price2>
+<Price3>251.53</Price3>
 <Price4>0.00</Price4>
 <Price5>0.00</Price5>
 <Price6>0.00</Price6>
@@ -85644,7 +85644,7 @@
 <category><![CDATA[Dudak Bakımı]]></category>
 <subCategory><![CDATA[Dudak Nemlendirici]]></subCategory>
 <Tax>20</Tax>
-<Stock>326</Stock>
+<Stock>319</Stock>
 <Miad></Miad>
 <Price>162.92</Price>
 <Price2>216.76</Price2>
@@ -85890,7 +85890,7 @@
 <category><![CDATA[Bitkisel Ürünler]]></category>
 <subCategory><![CDATA[Pastiller]]></subCategory>
 <Tax>1</Tax>
-<Stock>52</Stock>
+<Stock>48</Stock>
 <Miad></Miad>
 <Price>308.14</Price>
 <Price2>371.57</Price2>
@@ -87318,7 +87318,7 @@
 <category><![CDATA[Burun Bakımı]]></category>
 <subCategory><![CDATA[Burun Spreyi]]></subCategory>
 <Tax>10</Tax>
-<Stock>421</Stock>
+<Stock>419</Stock>
 <Miad></Miad>
 <Price>286.72</Price>
 <Price2>352.58</Price2>
@@ -87666,7 +87666,7 @@
 <mainCategory><![CDATA[Medikal Ürünler]]></mainCategory>
 <category><![CDATA[Tansiyon Aleti]]></category>
 <Tax>10</Tax>
-<Stock>24</Stock>
+<Stock>0</Stock>
 <Miad></Miad>
 <Price>514.19</Price>
 <Price2>610.33</Price2>
