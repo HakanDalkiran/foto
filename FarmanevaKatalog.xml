@@ -55708,17 +55708,17 @@
 <category><![CDATA[Mineraller]]></category>
 <subCategory><![CDATA[Magnezyum]]></subCategory>
 <Tax>1</Tax>
-<Stock>1</Stock>
-<Miad>2027-07-01</Miad>
-<Price>296.56</Price>
-<Price2>374.51</Price2>
-<Price3>374.51</Price3>
-<Price4>378.92</Price4>
-<Price5>371.44</Price5>
-<Price6>367.72</Price6>
-<Price7>587.10</Price7>
-<Price8>546.15</Price8>
-<Price9>367.72</Price9>
+<Stock>3</Stock>
+<Miad>2029-02-01</Miad>
+<Price>313.15</Price>
+<Price2>393.65</Price2>
+<Price3>393.65</Price3>
+<Price4>399.76</Price4>
+<Price5>392.22</Price5>
+<Price6>387.94</Price6>
+<Price7>610.90</Price7>
+<Price8>569.29</Price8>
+<Price9>387.94</Price9>
 <CurrencyType>TRL</CurrencyType>
 <HepsiburadaSku>8683229900355</HepsiburadaSku>
 <SaticiStokKodu>8683229900355</SaticiStokKodu>
@@ -69356,7 +69356,7 @@
 <mainCategory><![CDATA[Vitamin & Takviye]]></mainCategory>
 <category><![CDATA[Sindirim & Enzim]]></category>
 <Tax>1</Tax>
-<Stock>4</Stock>
+<Stock>3</Stock>
 <Miad>2029-06-01</Miad>
 <Price>636.65</Price>
 <Price2>766.91</Price2>
